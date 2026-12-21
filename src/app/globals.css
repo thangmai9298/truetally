@@ -1,0 +1,156 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+:root {
+  --bg-canvas: #f8f9fa;
+  --bg-surface: #ffffff;
+  --bg-muted: #eef2f6;
+  --border-subtle: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+  --brand-navy: #1e3a5f;
+  --brand-navy-dark: #152a45;
+  --brand-amber: #b45309;
+  --brand-amber-soft: #fef3c7;
+}
+
+@theme inline {
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-muted: var(--bg-muted);
+  --color-border-subtle: var(--border-subtle);
+  --color-border-strong: var(--border-strong);
+  --color-ink: var(--text-primary);
+  --color-ink-muted: var(--text-secondary);
+  --color-navy: var(--brand-navy);
+  --color-navy-dark: var(--brand-navy-dark);
+  --color-amber-brand: var(--brand-amber);
+  --color-amber-soft: var(--brand-amber-soft);
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+html {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-heading {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+.lab-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(30, 58, 95, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 58, 95, 0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.lab-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 1px 2px rgba(17, 24, 39, 0.04);
+}
+
+.tally-prose {
+  --tw-prose-body: #111827;
+  --tw-prose-headings: #111827;
+  --tw-prose-lead: #4b5563;
+  --tw-prose-links: #1e3a5f;
+  --tw-prose-bold: #111827;
+  --tw-prose-counters: #1e3a5f;
+  --tw-prose-bullets: #b45309;
+  --tw-prose-hr: #e2e8f0;
+  --tw-prose-quotes: #111827;
+  --tw-prose-quote-borders: #1e3a5f;
+  --tw-prose-th-borders: #cbd5e1;
+  --tw-prose-td-borders: #e2e8f0;
+  max-width: none;
+}
+
+.tally-prose h2 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  margin-top: 2.3rem;
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.tally-prose h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  margin-top: 1.75rem;
+  margin-bottom: 0.6rem;
+}
+
+.tally-prose a {
+  text-decoration: underline;
+  text-decoration-color: rgba(30, 58, 95, 0.4);
+  text-underline-offset: 3px;
+  font-weight: 500;
+}
+
+.tally-prose a:hover {
+  color: var(--brand-amber);
+  text-decoration-color: var(--brand-amber);
+}
+
+.tally-prose blockquote {
+  background-color: var(--bg-muted);
+  border-left: 3px solid var(--brand-navy);
+  border-radius: 0 0.5rem 0.5rem 0;
+  padding: 0.85rem 1.25rem;
+  font-style: normal;
+}
+
+.tally-prose table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.625rem;
+  font-size: 0.9rem;
+}
+
+.tally-prose thead th {
+  background-color: var(--brand-navy);
+  color: #ffffff;
+  font-family: var(--font-display);
+  font-weight: 600;
+  text-align: left;
+  padding: 0.72rem 0.95rem;
+  white-space: nowrap;
+}
+
+.tally-prose tbody td {
+  padding: 0.72rem 0.95rem;
+  border-bottom: 1px solid var(--border-subtle);
+  vertical-align: top;
+}
+
+.tally-prose tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
