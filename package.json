@@ -11,6 +11,7 @@
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "validate": "node scripts/validate-content.mjs",
+    "media:commons": "node scripts/fetch-wikimedia-specs.mjs --dry-run",
     "verify": "npm run validate && npm run typecheck && npm run build"
   },
   "dependencies": {

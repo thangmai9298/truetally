@@ -1,0 +1,27 @@
+{
+  "site": "TrueTally",
+  "updatedAt": "2026-12-21",
+  "policy": "Track provenance for every external technical photo, hardware diagram, or licensed stock asset used in reviews and comparison guides.",
+  "assets": [
+    {
+      "file": "public/images/articles/herman-miller-aeron-remastered.svg",
+      "source": "TrueTally Original Lab Vector",
+      "license": "Original Studio Asset (All Rights Reserved)",
+      "attribution": "TrueTally Testing Lab",
+      "sourceUrl": "https://truetally.com/reviews/herman-miller-aeron-remastered",
+      "status": "active"
+    },
+    {
+      "file": "public/images/articles/1password.svg",
+      "source": "TrueTally Original Lab Vector",
+      "license": "Original Studio Asset (All Rights Reserved)",
+      "attribution": "TrueTally Testing Lab",
+      "sourceUrl": "https://truetally.com/reviews/1password",
+      "status": "active"
+    }
+  ],
+  "recommendedSources": [
+    { "name": "Wikimedia Commons API", "apiUrl": "https://commons.wikimedia.org/w/api.php", "license": "CC-BY / Public Domain (verify per file)" },
+    { "name": "Unsplash API", "envVar": "UNSPLASH_ACCESS_KEY", "license": "Unsplash License" }
+  ]
+}
