@@ -18,11 +18,11 @@ export function ComparisonTable({
 }: ComparisonTableProps) {
   return (
     <figure className="not-prose my-7">
-      <div className="lab-card overflow-x-auto rounded-xl">
-        <table className="w-full min-w-[540px] border-collapse text-left text-sm">
+      <div className="overflow-x-auto rounded-[4px] border border-ash bg-pure-white">
+        <table className="w-full min-w-[540px] border-collapse text-left text-[14px]">
           <thead>
-            <tr className="bg-navy text-white">
-              <th className="px-4 py-3 font-display text-xs font-semibold uppercase tracking-wider">
+            <tr className="border-b border-ash bg-cream-paper">
+              <th className="px-4 py-3 font-medium text-ink-black">
                 Specification
               </th>
               {headers.map((header, idx) => {
@@ -30,14 +30,14 @@ export function ComparisonTable({
                 return (
                   <th
                     key={header}
-                    className={`px-4 py-3 font-display text-xs font-semibold uppercase tracking-wider ${
-                      isWinner ? "bg-amber-brand text-white" : ""
+                    className={`px-4 py-3 font-medium ${
+                      isWinner ? "bg-dark-band text-pure-white" : "text-ink-black"
                     }`}
                   >
-                    <span className="inline-flex items-center gap-1.5">
+                    <span className="inline-flex items-center gap-2">
                       {header}
                       {isWinner && (
-                        <span className="rounded bg-white/20 px-1.5 py-0.5 font-mono text-[10px] font-semibold">
+                        <span className="rounded-[40px] border border-butter-highlight px-2 py-0.5 font-mono text-[10px] text-butter-highlight">
                           PICK
                         </span>
                       )}
@@ -47,13 +47,10 @@ export function ComparisonTable({
               })}
             </tr>
           </thead>
-          <tbody className="divide-y divide-border-subtle">
+          <tbody className="divide-y divide-ash">
             {rows.map((row) => (
-              <tr key={row.feature} className="hover:bg-canvas/70">
-                <th
-                  scope="row"
-                  className="px-4 py-3 font-medium text-ink"
-                >
+              <tr key={row.feature}>
+                <th scope="row" className="px-4 py-3 font-medium text-ink-black">
                   {row.feature}
                 </th>
                 {row.values.map((val, colIdx) => {
@@ -62,9 +59,7 @@ export function ComparisonTable({
                     <td
                       key={`${row.feature}-${colIdx}`}
                       className={`px-4 py-3 tabular-nums ${
-                        isWinner
-                          ? "bg-amber-soft/35 font-medium text-ink"
-                          : "text-ink-muted"
+                        isWinner ? "bg-cream-paper font-medium text-ink-black" : "text-charcoal"
                       }`}
                     >
                       {val}
@@ -77,7 +72,7 @@ export function ComparisonTable({
         </table>
       </div>
       {caption && (
-        <figcaption className="mt-2 font-mono text-[11px] text-ink-muted">
+        <figcaption className="mt-2 text-[13px] text-smoke">
           {caption}
         </figcaption>
       )}

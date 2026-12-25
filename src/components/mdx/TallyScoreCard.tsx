@@ -1,4 +1,3 @@
-import { Award } from "lucide-react";
 import { getScoreLabel } from "@/lib/site";
 import { AffiliateButton } from "./AffiliateButton";
 
@@ -34,32 +33,30 @@ export function TallyScoreCard({
 
   return (
     <aside
-      className="lab-card not-prose my-7 overflow-hidden rounded-xl border-t-4 border-t-navy"
+      className="not-prose my-7 rounded-[4px] border border-ash bg-pure-white p-5 sm:p-6"
       aria-label={`TallyScore for ${product}`}
     >
-      <div className="grid gap-6 p-5 sm:grid-cols-[170px_1fr] sm:p-6">
-        <div className="flex flex-col items-center justify-center rounded-xl bg-navy px-4 py-6 text-center text-white">
-          <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-amber-300">
+      <div className="grid gap-6 sm:grid-cols-[164px_1fr]">
+        <div className="flex flex-col items-center justify-center rounded-[4px] bg-dark-band px-4 py-6 text-center text-pure-white">
+          <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-butter-highlight">
             TallyScore
           </span>
-          <p className="mt-1 font-display text-5xl font-bold leading-none tabular-nums">
+          <p className="mt-1 font-display text-[48px] font-normal leading-none tabular-nums">
             {score.toFixed(1)}
           </p>
-          <span className="mt-1 font-mono text-xs text-slate-300">
+          <span className="mt-1 font-mono text-[11px] text-pure-white/75">
             out of 10.0
           </span>
-          <span className="mt-3 inline-flex items-center gap-1 rounded-full bg-amber-brand px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-white">
-            <Award className="h-3 w-3" aria-hidden="true" />
-            {badge}
-          </span>
+          <span className="butter-mark mx-auto mt-3" aria-hidden="true" />
+          <span className="mt-2.5 text-[12px] text-pure-white/90">{badge}</span>
         </div>
 
         <div className="flex flex-col justify-between gap-4">
           <div>
-            <h3 className="font-display text-xl font-bold text-ink">
+            <h3 className="font-display text-[24px] font-normal text-ink-black">
               {product}
             </h3>
-            <p className="mt-2 text-sm leading-relaxed text-ink-muted">
+            <p className="mt-2 text-[15px] leading-[1.5] text-charcoal">
               {verdict}
             </p>
 
@@ -69,17 +66,14 @@ export function TallyScoreCard({
                   const pct = Math.max(0, Math.min(100, metric.score * 10));
                   return (
                     <div key={metric.label}>
-                      <div className="flex items-center justify-between text-xs font-medium">
-                        <span className="text-ink">{metric.label}</span>
-                        <span className="font-mono font-semibold text-navy tabular-nums">
+                      <div className="flex items-center justify-between text-[13px]">
+                        <span className="text-ink-black">{metric.label}</span>
+                        <span className="font-mono text-ink-black tabular-nums">
                           {metric.score.toFixed(1)}
                         </span>
                       </div>
-                      <div className="mt-1 h-2 overflow-hidden rounded-full bg-muted">
-                        <div
-                          className="h-full rounded-full bg-navy"
-                          style={{ width: `${pct}%` }}
-                        />
+                      <div className="mt-1 h-1.5 bg-cream-paper">
+                        <div className="h-full bg-ink-black" style={{ width: `${pct}%` }} />
                       </div>
                     </div>
                   );
@@ -89,13 +83,13 @@ export function TallyScoreCard({
           </div>
 
           {ctaUrl && ctaLabel && (
-            <div className="border-t border-border-subtle pt-2">
+            <div className="border-t border-ash pt-2">
               <AffiliateButton
                 href={ctaUrl}
                 label={ctaLabel}
                 merchant={merchant}
                 price={price}
-                variant="secondary"
+                variant="primary"
               />
             </div>
           )}

@@ -1,18 +1,24 @@
 import type { Metadata, Viewport } from "next";
-import "@fontsource/plus-jakarta-sans/600.css";
-import "@fontsource/plus-jakarta-sans/700.css";
+import "@fontsource/source-serif-4/400.css";
+import "@fontsource/inter/200.css";
 import "@fontsource/inter/400.css";
 import "@fontsource/inter/500.css";
-import "@fontsource/inter/600.css";
 import "@fontsource/ibm-plex-mono/400.css";
 import "@fontsource/ibm-plex-mono/600.css";
 import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
-import { SITE_DESCRIPTION, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
+import { getAllArticles } from "@/lib/content";
+import {
+  SITE_DESCRIPTION,
+  SITE_NAME,
+  SITE_TAGLINE,
+  SITE_URL,
+  SILOS,
+} from "@/lib/site";
 
 export const viewport: Viewport = {
-  themeColor: "#F8F9FA",
+  themeColor: "#fbf8f6",
   width: "device-width",
   initialScale: 1,
 };
@@ -45,10 +51,17 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
+  const entries = getAllArticles().map((article) => ({
+    title: article.frontmatter.title,
+    urlPath: article.urlPath,
+    siloLabel: SILOS[article.silo].shortLabel,
+    score: article.frontmatter.tallyScore,
+  }));
+
   return (
     <html lang="en">
-      <body className="flex min-h-screen flex-col overflow-x-clip bg-canvas text-ink antialiased">
-        <Header />
+      <body className="flex min-h-screen flex-col overflow-x-clip bg-cream-paper text-ink-black antialiased">
+        <Header entries={entries} />
         <main className="flex-1">{children}</main>
         <Footer />
       </body>

@@ -1,10 +1,16 @@
 import Link from "next/link";
-import { ArrowRight, BarChart3, BookOpen, GitCompareArrows, Trophy } from "lucide-react";
 import { getAllArticles } from "@/lib/content";
-import { SITE_DESCRIPTION, SITE_NAME, SITE_TAGLINE, SILO_LIST } from "@/lib/site";
+import {
+  SITE_DESCRIPTION,
+  SITE_NAME,
+  SITE_TAGLINE,
+  SILOS,
+  SILO_LIST,
+  formatDisplayDate,
+} from "@/lib/site";
 import { buildMetadata, buildWebsiteJsonLd } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { ArticleCard } from "@/components/article/ArticleCard";
+import { CatalogFilterGrid } from "@/components/home/CatalogFilterGrid";
 
 export const metadata = buildMetadata({
   title: `${SITE_NAME} — ${SITE_TAGLINE}`,
@@ -12,201 +18,141 @@ export const metadata = buildMetadata({
   path: "/",
 });
 
-const SILO_ICONS = {
-  reviews: BarChart3,
-  best: Trophy,
-  versus: GitCompareArrows,
-  guides: BookOpen,
-};
-
 export default function HomePage() {
   const articles = getAllArticles();
-  const topScored = [...articles]
-    .sort((a, b) => b.frontmatter.tallyScore - a.frontmatter.tallyScore)
-    .slice(0, 4);
   const heroArticle =
     articles.find((a) => a.slug === "herman-miller-aeron-remastered") ||
-    topScored[0];
+    articles[0];
+
+  const catalogItems = articles.map((article) => ({
+    slug: article.slug,
+    silo: article.silo,
+    siloLabel: SILOS[article.silo].label,
+    urlPath: article.urlPath,
+    title: article.frontmatter.title,
+    description: article.frontmatter.description,
+    featuredImage: article.frontmatter.featuredImage,
+    featuredImageAlt:
+      article.frontmatter.featuredImageAlt || article.frontmatter.title,
+    tallyScore: article.frontmatter.tallyScore,
+    updatedAtLabel: formatDisplayDate(article.frontmatter.updatedAt),
+  }));
 
   return (
     <>
       <JsonLd data={buildWebsiteJsonLd()} />
 
-      {/* Analytical Hero */}
-      <section className="lab-grid-bg border-b border-border-subtle">
-        <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8 sm:py-16">
-          <div className="grid gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:items-center">
-            <div>
-              <p className="inline-flex items-center gap-2 rounded-full border border-navy/20 bg-surface px-3 py-1 font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-navy">
-                <span className="h-2 w-2 rounded-full bg-amber-brand" aria-hidden="true" />
-                Independent Testing · 10-Point Rubric
-              </p>
-
-              <h1 className="mt-4 font-display text-4xl font-bold leading-[1.08] text-ink sm:text-6xl">
-                Buy with evidence, not{" "}
-                <span className="text-navy">sponsored hype</span>.
-              </h1>
-
-              <p className="mt-4 max-w-xl text-base leading-relaxed text-ink-muted sm:text-lg">
-                Transparent benchmarks for ergonomic home-office hardware,
-                zero-knowledge security software, and personal finance apps—built
-                for US, UK, Canadian, and Australian buyers.
-              </p>
-
-              <div className="mt-7 flex flex-wrap gap-3">
-                <Link
-                  href="/reviews"
-                  className="inline-flex items-center gap-2 rounded-lg bg-navy px-5 py-3 text-sm font-semibold text-white transition hover:bg-navy-dark"
-                >
-                  Explore In-Depth Reviews
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </Link>
-                <Link
-                  href="/versus"
-                  className="inline-flex items-center gap-2 rounded-lg border border-border-strong bg-surface px-5 py-3 text-sm font-semibold text-ink transition hover:border-navy hover:text-navy"
-                >
-                  Compare Head-to-Head
-                </Link>
-              </div>
+      {/* 1. Full-Bleed Flat Hero — Bottom-left Source Serif 4 + 3px #f1f29f Butter Underline */}
+      <section className="relative w-full overflow-hidden bg-dark-band text-pure-white">
+        {heroArticle && (
+          <img
+            src={heroArticle.frontmatter.featuredImage}
+            alt=""
+            aria-hidden="true"
+            width={1200}
+            height={675}
+            className="absolute inset-0 h-full w-full object-cover opacity-20"
+          />
+        )}
+        <div className="relative mx-auto flex min-h-[420px] max-w-[1280px] flex-col justify-end px-5 py-14 sm:px-12 sm:py-16">
+          <div className="max-w-2xl">
+            <h1 className="font-display text-[38px] font-normal leading-[1.23] text-pure-white sm:text-[52px]">
+              Independent reviews, scored without hype
+            </h1>
+            <span className="butter-mark mt-4" aria-hidden="true" />
+            <p className="mt-5 text-[18px] font-extralight leading-[1.44] tracking-[0.005em] text-pure-white/92">
+              Transparent 10-point benchmarks covering ergonomic home-office
+              hardware, zero-knowledge security software, and personal finance
+              tools for US, UK, CA &amp; AU buyers.
+            </p>
+            <div className="mt-7 flex flex-wrap gap-3">
+              <Link
+                href={heroArticle ? heroArticle.urlPath : "/reviews"}
+                className="rounded-[4px] border border-pure-white px-6 py-3 text-[15px] font-normal tracking-[0.009em] text-pure-white transition hover:bg-pure-white hover:text-ink-black"
+              >
+                Read Featured Benchmark
+              </Link>
+              <Link
+                href="/versus"
+                className="rounded-[4px] px-4 py-3 text-[15px] font-normal text-pure-white underline underline-offset-4 hover:text-butter-highlight"
+              >
+                Compare head-to-head
+              </Link>
             </div>
-
-            {/* Featured Benchmark Card */}
-            {heroArticle && (
-              <Link
-                href={heroArticle.urlPath}
-                className="lab-card group block overflow-hidden rounded-2xl border-t-4 border-t-amber-brand transition hover:-translate-y-0.5 hover:border-navy/40"
-              >
-                <div className="relative aspect-[16/9] overflow-hidden bg-muted">
-                  <img
-                    src={heroArticle.frontmatter.featuredImage}
-                    alt={
-                      heroArticle.frontmatter.featuredImageAlt ||
-                      heroArticle.frontmatter.title
-                    }
-                    width={1200}
-                    height={675}
-                    className="h-full w-full object-cover transition duration-300 group-hover:scale-[1.02]"
-                    fetchPriority="high"
-                  />
-                </div>
-                <div className="p-5">
-                  <div className="flex items-center justify-between text-xs">
-                    <span className="font-mono font-semibold uppercase tracking-wider text-amber-brand">
-                      Featured Benchmark
-                    </span>
-                    <span className="rounded bg-navy px-2 py-0.5 font-mono font-bold text-white tabular-nums">
-                      {heroArticle.frontmatter.tallyScore.toFixed(1)} / 10
-                    </span>
-                  </div>
-                  <h2 className="mt-2 font-display text-xl font-bold text-ink group-hover:text-navy">
-                    {heroArticle.frontmatter.title}
-                  </h2>
-                  <p className="mt-1.5 text-sm text-ink-muted">
-                    {heroArticle.frontmatter.verdict}
-                  </p>
-                </div>
-              </Link>
-            )}
           </div>
         </div>
       </section>
 
-      {/* Top TallyScores Leaderboard Strip */}
-      <section className="border-b border-border-subtle bg-surface">
-        <div className="mx-auto max-w-6xl px-5 py-6 sm:px-8">
-          <div className="flex flex-wrap items-center justify-between gap-2 pb-4">
-            <h2 className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-navy">
-              Highest-Scoring Benchmarks
+      {/* 2. Category Filter Pills + 4-Column Catalog Grid */}
+      <section className="mx-auto max-w-[1280px] px-5 py-14 sm:px-12 sm:py-16">
+        <div className="mb-7">
+          <span className="butter-mark mb-3" aria-hidden="true" />
+          <h2 className="font-display text-[28px] font-normal leading-[1.3] text-ink-black sm:text-[32px]">
+            Browse tested benchmarks
+          </h2>
+          <p className="mt-1.5 text-[16px] font-extralight text-charcoal">
+            Filter the catalog by evaluation format—every score follows our public rubric.
+          </p>
+        </div>
+
+        <CatalogFilterGrid items={catalogItems} />
+      </section>
+
+      {/* 3. Inverted Full-Width Dark Desaturated Green Band */}
+      <section className="w-full bg-dark-band text-pure-white">
+        <div className="mx-auto flex max-w-[1280px] flex-col justify-between gap-6 px-5 py-12 sm:px-12 md:flex-row md:items-end">
+          <div className="max-w-2xl">
+            <h2 className="font-display text-[30px] font-normal leading-[1.27] text-pure-white sm:text-[38px]">
+              Buy once with verifiable specs, warranties, and cryptographic audits.
             </h2>
-            <Link
-              href="/about"
-              className="text-xs font-medium text-ink-muted hover:text-navy hover:underline"
-            >
-              How TallyScore works →
-            </Link>
+            <p className="mt-3 text-[16px] font-extralight text-pure-white/85">
+              Brands cannot pay to raise a TallyScore, preview verdicts, or remove documented drawbacks.
+            </p>
           </div>
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            {topScored.map((item) => (
-              <Link
-                key={`${item.silo}-${item.slug}`}
-                href={item.urlPath}
-                className="flex items-center justify-between gap-3 rounded-lg border border-border-subtle bg-canvas px-4 py-3 transition hover:border-navy/40"
-              >
-                <div className="min-w-0">
-                  <p className="truncate text-xs font-semibold text-ink">
-                    {item.frontmatter.title}
-                  </p>
-                  <p className="font-mono text-[10px] uppercase text-ink-muted">
-                    /{item.silo}
-                  </p>
-                </div>
-                <span className="shrink-0 rounded bg-navy px-2 py-1 font-mono text-xs font-bold text-white tabular-nums">
-                  {item.frontmatter.tallyScore.toFixed(1)}
-                </span>
-              </Link>
-            ))}
-          </div>
+          <Link
+            href="/about"
+            className="shrink-0 text-[16px] font-normal text-pure-white underline decoration-butter-highlight decoration-[2px] underline-offset-8 hover:text-butter-highlight"
+          >
+            Read our 10-point rubric
+          </Link>
         </div>
       </section>
 
-      {/* 4 Silo Cards */}
-      <section className="mx-auto max-w-6xl px-5 py-14 sm:px-8">
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      {/* 4. Four Editorial Silos Directory */}
+      <section className="mx-auto max-w-[1280px] px-5 py-14 sm:px-12 sm:py-16">
+        <div className="mb-8">
+          <span className="butter-mark mb-3" aria-hidden="true" />
+          <h2 className="font-display text-[28px] font-normal leading-[1.3] text-ink-black sm:text-[30px]">
+            Editorial catalog sections
+          </h2>
+        </div>
+
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {SILO_LIST.map((silo) => {
-            const Icon = SILO_ICONS[silo.slug];
             const count = articles.filter((a) => a.silo === silo.slug).length;
             return (
               <Link
                 key={silo.slug}
                 href={silo.path}
-                className="lab-card group flex flex-col justify-between rounded-xl p-5 transition hover:-translate-y-0.5 hover:border-navy/40"
+                className="group flex flex-col justify-between rounded-[4px] border border-ash bg-pure-white p-5 transition hover:border-ink-black"
               >
                 <div>
-                  <div className="flex items-center justify-between">
-                    <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-muted text-navy">
-                      <Icon className="h-4.5 w-4.5" aria-hidden="true" />
-                    </span>
-                    <span className="font-mono text-[11px] text-ink-muted">
-                      {count} reports
-                    </span>
-                  </div>
-                  <h2 className="mt-4 font-display text-lg font-bold text-ink group-hover:text-navy">
+                  <span className="inline-block rounded-[40px] border border-ash px-2.5 py-0.5 text-[12px] text-smoke">
+                    {count} reports
+                  </span>
+                  <h3 className="mt-4 font-display text-[22px] font-normal text-ink-black group-hover:underline group-hover:underline-offset-4">
                     {silo.label}
-                  </h2>
-                  <p className="mt-1.5 text-sm leading-relaxed text-ink-muted">
+                  </h3>
+                  <p className="mt-2 text-[14px] leading-[1.5] text-charcoal">
                     {silo.description}
                   </p>
                 </div>
-                <span className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-navy group-hover:text-amber-brand">
-                  View silo
-                  <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                <span className="mt-5 text-[14px] font-normal text-ink-black underline underline-offset-4">
+                  Explore section
                 </span>
               </Link>
             );
           })}
-        </div>
-      </section>
-
-      {/* Complete Index */}
-      <section className="mx-auto max-w-6xl px-5 pb-8 sm:px-8">
-        <div className="flex flex-wrap items-end justify-between gap-4 border-b border-border-subtle pb-4">
-          <div>
-            <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-amber-brand">
-              Full Coverage
-            </p>
-            <h2 className="mt-1 font-display text-3xl font-bold text-ink">
-              Latest Reviews, Showdowns &amp; Guides
-            </h2>
-          </div>
-          <span className="font-mono text-xs text-ink-muted">
-            {articles.length} verified articles
-          </span>
-        </div>
-
-        <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
-          {articles.map((article) => (
-            <ArticleCard key={`${article.silo}-${article.slug}`} article={article} />
-          ))}
         </div>
       </section>
     </>

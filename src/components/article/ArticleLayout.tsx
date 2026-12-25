@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CalendarDays, ChevronRight, Clock, ShieldCheck } from "lucide-react";
+import { CalendarDays, Clock } from "lucide-react";
 import type { ArticleDocument, ArticleSummary } from "@/lib/content";
 import {
   AFFILIATE_DISCLOSURE_SHORT,
@@ -17,17 +17,15 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { ProsConsBox } from "@/components/mdx/ProsConsBox";
 import { ArticleCard } from "./ArticleCard";
 
-interface ArticleLayoutProps {
-  article: ArticleDocument;
-  renderedMdx: React.ReactNode;
-  related: ArticleSummary[];
-}
-
 export function ArticleLayout({
   article,
   renderedMdx,
   related,
-}: ArticleLayoutProps) {
+}: {
+  article: ArticleDocument;
+  renderedMdx: React.ReactNode;
+  related: ArticleSummary[];
+}) {
   const { frontmatter, silo, urlPath, readingTimeMinutes } = article;
   const siloDef = SILOS[silo];
 
@@ -59,103 +57,80 @@ export function ArticleLayout({
       <JsonLd data={buildFaqJsonLd(frontmatter.faq)} />
       <JsonLd data={buildProductReviewJsonLd(schemaInput)} />
 
-      <article className="mx-auto max-w-5xl px-5 py-10 sm:px-8 sm:py-12">
-        <nav aria-label="Breadcrumb" className="mb-5">
-          <ol className="flex flex-wrap items-center gap-1.5 text-xs text-ink-muted">
+      <article className="mx-auto max-w-[1040px] px-5 py-10 sm:px-12 sm:py-14">
+        <nav aria-label="Breadcrumb" className="mb-6">
+          <ol className="flex flex-wrap items-center gap-2 text-[14px] text-smoke">
             <li>
-              <Link href="/" className="hover:text-navy">
-                Home
-              </Link>
+              <Link href="/" className="hover:text-ink-black">Home</Link>
             </li>
-            <li aria-hidden="true">
-              <ChevronRight className="h-3.5 w-3.5" />
-            </li>
+            <li aria-hidden="true">/</li>
             <li>
-              <Link href={siloDef.path} className="hover:text-navy">
-                {siloDef.label}
-              </Link>
+              <Link href={siloDef.path} className="hover:text-ink-black">{siloDef.label}</Link>
             </li>
-            <li aria-hidden="true">
-              <ChevronRight className="h-3.5 w-3.5" />
-            </li>
-            <li className="font-medium text-ink" aria-current="page">
-              {frontmatter.title}
-            </li>
+            <li aria-hidden="true">/</li>
+            <li className="text-ink-black" aria-current="page">{frontmatter.title}</li>
           </ol>
         </nav>
 
-        <header className="border-b border-border-subtle pb-8">
-          <div className="flex flex-wrap items-center gap-2.5 text-xs">
+        <header className="border-b border-ash pb-8">
+          <div className="flex flex-wrap items-center gap-3 text-[13px]">
             <Link
               href={siloDef.path}
-              className="rounded bg-navy px-2.5 py-0.5 font-mono text-[11px] font-semibold uppercase tracking-wider text-white"
+              className="rounded-[40px] border border-charcoal bg-pure-white px-3.5 py-1 text-ink-black hover:bg-ink-black hover:text-pure-white"
             >
               {siloDef.shortLabel}
             </Link>
-            <span className="font-medium text-ink-muted">
-              {frontmatter.pillar}
-            </span>
+            <span className="text-smoke">{frontmatter.pillar}</span>
           </div>
 
-          <h1 className="mt-4 font-display text-3xl font-bold leading-tight text-ink sm:text-5xl">
+          <h1 className="mt-4 font-display text-[36px] font-normal leading-[1.23] text-ink-black sm:text-[50px]">
             {frontmatter.title}
           </h1>
+          <span className="butter-mark mt-4" aria-hidden="true" />
 
-          <p className="mt-4 max-w-3xl text-lg leading-relaxed text-ink-muted">
+          <p className="mt-4 max-w-3xl text-[18px] font-extralight leading-[1.5] text-charcoal">
             {frontmatter.description}
           </p>
 
-          <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-ink-muted">
+          <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-[14px] text-smoke">
             <span className="inline-flex items-center gap-1.5">
-              <CalendarDays className="h-3.5 w-3.5 text-navy" aria-hidden="true" />
+              <CalendarDays className="h-3.5 w-3.5 text-ink-black" aria-hidden="true" />
               Updated{" "}
-              <time dateTime={frontmatter.updatedAt} className="font-medium text-ink">
+              <time dateTime={frontmatter.updatedAt} className="text-ink-black">
                 {formatDisplayDate(frontmatter.updatedAt)}
               </time>
             </span>
             <span className="inline-flex items-center gap-1.5">
-              <Clock className="h-3.5 w-3.5 text-navy" aria-hidden="true" />
+              <Clock className="h-3.5 w-3.5 text-ink-black" aria-hidden="true" />
               {readingTimeMinutes} min read
             </span>
-            <span className="font-mono text-[11px] font-semibold text-amber-brand tabular-nums">
-              TallyScore: {frontmatter.tallyScore.toFixed(1)}/10 ·{" "}
-              {getScoreLabel(frontmatter.tallyScore)}
+            <span className="rounded-[40px] border border-ash bg-pure-white px-3 py-0.5 font-mono text-[12px] text-ink-black tabular-nums">
+              TallyScore {frontmatter.tallyScore.toFixed(1)}/10 · {getScoreLabel(frontmatter.tallyScore)}
             </span>
           </div>
 
           {frontmatter.affiliateDisclosure && (
-            <div className="mt-5 flex items-start gap-2.5 rounded-lg border border-border-subtle bg-muted/70 px-4 py-3 text-xs leading-relaxed text-ink-muted">
-              <ShieldCheck
-                className="mt-0.5 h-4 w-4 shrink-0 text-navy"
-                aria-hidden="true"
-              />
-              <p>
-                <strong className="text-ink">Editorial Disclosure:</strong>{" "}
-                {AFFILIATE_DISCLOSURE_SHORT}{" "}
-                <Link
-                  href="/affiliate-disclosure"
-                  className="font-semibold text-navy underline underline-offset-2"
-                >
-                  Read policy
-                </Link>
-                .
-              </p>
-            </div>
+            <p className="mt-5 rounded-[4px] border border-ash bg-pure-white px-4 py-3 text-[13px] leading-[1.5] text-charcoal">
+              <strong className="font-medium text-ink-black">Disclosure:</strong>{" "}
+              {AFFILIATE_DISCLOSURE_SHORT}{" "}
+              <Link href="/affiliate-disclosure" className="underline underline-offset-2 text-ink-black">
+                Read policy
+              </Link>
+              .
+            </p>
           )}
 
-          {/* 16:9 Lab Hero Graphic */}
-          <figure className="lab-card mt-7 overflow-hidden rounded-xl">
+          <figure className="mt-7 rounded-[4px] border border-ash bg-pure-white p-1">
             <img
               src={frontmatter.featuredImage}
               alt={frontmatter.featuredImageAlt || frontmatter.title}
               width={1200}
               height={675}
-              className="aspect-[16/9] w-full object-cover"
+              className="aspect-[16/9] w-full rounded-[4px] object-cover"
               fetchPriority="high"
             />
           </figure>
 
-          {/* Above-the-fold quick verdict & Pros/Cons */}
           <ProsConsBox
             title={`Quick Verdict · TallyScore ${frontmatter.tallyScore.toFixed(1)}/10`}
             pros={frontmatter.pros}
@@ -164,57 +139,40 @@ export function ArticleLayout({
           />
         </header>
 
-        <div className="tally-prose prose prose-slate mx-auto mt-10 max-w-none">
+        <div className="tally-prose prose prose-neutral mx-auto mt-10 max-w-none">
           {renderedMdx}
         </div>
 
-        <div className="mt-10 flex flex-wrap items-center gap-2 border-t border-border-subtle pt-6">
-          <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-ink-muted">
-            Topics:
-          </span>
+        <div className="mt-10 flex flex-wrap items-center gap-2 border-t border-ash pt-6">
+          <span className="text-[13px] text-smoke">Topics:</span>
           {frontmatter.tags.map((tag) => (
             <span
               key={tag}
-              className="rounded border border-border-subtle bg-surface px-2.5 py-0.5 font-mono text-xs text-ink-muted"
+              className="rounded-[40px] border border-ash bg-pure-white px-3 py-1 text-[12px] text-charcoal"
             >
               {tag}
             </span>
           ))}
         </div>
 
-        {/* Structured FAQ matching FAQPage JSON-LD */}
         <section
           aria-labelledby="faq-heading"
-          className="lab-card mt-12 rounded-xl p-6 sm:p-8"
+          className="mt-12 rounded-[4px] border border-ash bg-pure-white p-6 sm:p-8"
         >
-          <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-amber-brand">
-            Verified Q&amp;A
-          </p>
-          <h2
-            id="faq-heading"
-            className="mt-1 font-display text-2xl font-bold text-ink sm:text-3xl"
-          >
+          <span className="butter-mark mb-3" aria-hidden="true" />
+          <h2 id="faq-heading" className="font-display text-[28px] font-normal text-ink-black">
             Frequently Asked Questions
           </h2>
-          <div className="mt-6 divide-y divide-border-subtle">
+          <div className="mt-5 divide-y divide-ash">
             {frontmatter.faq.map((item, idx) => (
-              <details
-                key={idx}
-                open={idx === 0}
-                className="group py-4 first:pt-0 last:pb-0"
-              >
-                <summary className="cursor-pointer list-none font-display text-base font-semibold text-ink transition hover:text-navy sm:text-lg">
+              <details key={idx} open={idx === 0} className="group py-4 first:pt-0 last:pb-0">
+                <summary className="cursor-pointer list-none font-display text-[19px] font-normal text-ink-black">
                   <span className="flex items-start justify-between gap-4">
                     <span>{item.question}</span>
-                    <span
-                      className="mt-0.5 font-mono text-sm text-amber-brand transition group-open:rotate-45"
-                      aria-hidden="true"
-                    >
-                      +
-                    </span>
+                    <span className="font-mono text-sm text-smoke group-open:rotate-45" aria-hidden="true">+</span>
                   </span>
                 </summary>
-                <p className="mt-2.5 pr-6 text-sm leading-relaxed text-ink-muted">
+                <p className="mt-2 pr-6 text-[15px] leading-[1.5] text-charcoal">
                   {item.answer}
                 </p>
               </details>
@@ -222,23 +180,17 @@ export function ArticleLayout({
           </div>
         </section>
 
-        {/* Related reports strictly inside TrueTally */}
         {related.length > 0 && (
           <section className="mt-14">
-            <div className="flex items-end justify-between gap-4 border-b border-border-subtle pb-4">
+            <div className="flex items-end justify-between border-b border-ash pb-4">
               <div>
-                <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-amber-brand">
-                  Related Benchmarks
-                </p>
-                <h2 className="mt-1 font-display text-2xl font-bold text-ink">
-                  More from TrueTally Lab
+                <span className="butter-mark mb-2" aria-hidden="true" />
+                <h2 className="font-display text-[26px] font-normal text-ink-black">
+                  More from the catalog
                 </h2>
               </div>
-              <Link
-                href={siloDef.path}
-                className="text-xs font-semibold text-navy hover:text-amber-brand hover:underline"
-              >
-                All {siloDef.label} →
+              <Link href={siloDef.path} className="text-[14px] text-ink-black underline underline-offset-4">
+                All {siloDef.label}
               </Link>
             </div>
             <div className="mt-6 grid gap-6 md:grid-cols-3">

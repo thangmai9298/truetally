@@ -1,4 +1,4 @@
-import { CheckCircle2, MinusCircle } from "lucide-react";
+import { Check, Minus } from "lucide-react";
 
 interface ProsConsBoxProps {
   title?: string;
@@ -15,27 +15,24 @@ export function ProsConsBox({
 }: ProsConsBoxProps) {
   return (
     <section
-      className="lab-card not-prose my-7 overflow-hidden rounded-xl"
+      className="not-prose my-7 rounded-[4px] border border-ash bg-pure-white"
       aria-label={title}
     >
-      <div className="border-b border-border-subtle bg-muted px-5 py-3">
-        <h3 className="font-display text-sm font-bold uppercase tracking-wider text-navy">
+      <div className="border-b border-ash bg-cream-paper px-5 py-3">
+        <h3 className="font-display text-[18px] font-normal text-ink-black">
           {title}
         </h3>
       </div>
 
-      <div className="grid gap-0 divide-y divide-border-subtle md:grid-cols-2 md:divide-x md:divide-y-0">
+      <div className="grid gap-0 divide-y divide-ash md:grid-cols-2 md:divide-x md:divide-y-0">
         <div className="p-5">
-          <p className="mb-3 text-xs font-bold uppercase tracking-wider text-emerald-700">
-            What We Liked
+          <p className="mb-3 text-[12px] font-medium uppercase tracking-[0.08em] text-ink-black">
+            Strengths
           </p>
-          <ul className="space-y-2.5 text-sm leading-relaxed text-ink">
+          <ul className="space-y-2.5 text-[15px] leading-[1.5] text-charcoal">
             {pros.map((item, idx) => (
               <li key={idx} className="flex items-start gap-2.5">
-                <CheckCircle2
-                  className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600"
-                  aria-hidden="true"
-                />
+                <Check className="mt-1 h-4 w-4 shrink-0 text-ink-black" aria-hidden="true" />
                 <span>{item}</span>
               </li>
             ))}
@@ -43,16 +40,13 @@ export function ProsConsBox({
         </div>
 
         <div className="p-5">
-          <p className="mb-3 text-xs font-bold uppercase tracking-wider text-amber-brand">
-            Trade-Offs to Watch
+          <p className="mb-3 text-[12px] font-medium uppercase tracking-[0.08em] text-smoke">
+            Trade-offs
           </p>
-          <ul className="space-y-2.5 text-sm leading-relaxed text-ink">
+          <ul className="space-y-2.5 text-[15px] leading-[1.5] text-charcoal">
             {cons.map((item, idx) => (
               <li key={idx} className="flex items-start gap-2.5">
-                <MinusCircle
-                  className="mt-0.5 h-4 w-4 shrink-0 text-amber-brand"
-                  aria-hidden="true"
-                />
+                <Minus className="mt-1 h-4 w-4 shrink-0 text-smoke" aria-hidden="true" />
                 <span>{item}</span>
               </li>
             ))}
@@ -61,10 +55,8 @@ export function ProsConsBox({
       </div>
 
       {verdict && (
-        <div className="border-t border-border-subtle bg-canvas px-5 py-3.5 text-sm text-ink-muted">
-          <strong className="font-display font-semibold text-navy">
-            Bottom Line:{" "}
-          </strong>
+        <div className="border-t border-ash bg-cream-paper px-5 py-3.5 text-[14px] text-charcoal">
+          <span className="font-medium text-ink-black">Verdict: </span>
           {verdict}
         </div>
       )}

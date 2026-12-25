@@ -18,8 +18,8 @@ export function AffiliateButton({
 }: AffiliateButtonProps) {
   const styles =
     variant === "secondary"
-      ? "bg-amber-brand text-white hover:bg-[#92400e]"
-      : "bg-navy text-white hover:bg-navy-dark";
+      ? "border border-ink-black bg-pure-white text-ink-black hover:bg-ink-black hover:text-pure-white"
+      : "bg-ink-black text-pure-white hover:bg-charcoal";
 
   return (
     <span className="not-prose my-3 inline-flex flex-col items-start gap-1">
@@ -27,17 +27,17 @@ export function AffiliateButton({
         href={href}
         target="_blank"
         rel={AFFILIATE_REL}
-        className={`inline-flex items-center gap-2 rounded-lg px-5 py-2.5 text-sm font-semibold shadow-xs transition ${styles}`}
+        className={`inline-flex items-center gap-2 rounded-[4px] px-6 py-2.5 text-[14px] font-normal tracking-[0.009em] transition ${styles}`}
       >
         <span>{label}</span>
         {price && (
-          <span className="rounded bg-white/18 px-1.5 py-0.5 font-mono text-xs tabular-nums">
+          <span className="rounded-[40px] border border-current/25 px-2 py-0.5 font-mono text-[11px] tabular-nums">
             {price}
           </span>
         )}
         <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
       </a>
-      <span className="text-[11px] text-ink-muted">
+      <span className="text-[12px] text-smoke">
         {merchant ? `${merchant} · ` : ""}Affiliate link (FTC disclosed)
       </span>
     </span>

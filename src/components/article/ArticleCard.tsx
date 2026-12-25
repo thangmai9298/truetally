@@ -1,77 +1,48 @@
 import Link from "next/link";
-import { ArrowUpRight, Clock } from "lucide-react";
 import type { ArticleSummary } from "@/lib/content";
 import { SILOS, formatDisplayDate } from "@/lib/site";
 
-interface ArticleCardProps {
-  article: ArticleSummary;
-}
-
-export function ArticleCard({ article }: ArticleCardProps) {
+export function ArticleCard({ article }: { article: ArticleSummary }) {
   const silo = SILOS[article.silo];
 
   return (
-    <article className="lab-card group flex flex-col overflow-hidden rounded-xl transition hover:-translate-y-0.5 hover:border-navy/40">
+    <article className="group flex flex-col">
       <Link
         href={article.urlPath}
-        className="relative block aspect-[16/9] overflow-hidden border-b border-border-subtle bg-muted"
+        className="block rounded-[4px] border border-ash bg-pure-white p-1 transition hover:border-charcoal"
       >
         <img
           src={article.frontmatter.featuredImage}
           alt={article.frontmatter.featuredImageAlt || article.frontmatter.title}
           width={1200}
           height={675}
-          className="h-full w-full object-cover transition duration-300 group-hover:scale-[1.02]"
+          className="aspect-[4/3] w-full rounded-[4px] object-cover"
           loading="lazy"
         />
-        <span className="absolute right-3 top-3 inline-flex items-baseline gap-0.5 rounded-lg bg-navy/95 px-2.5 py-1 font-mono text-xs font-bold text-white shadow-sm tabular-nums">
-          {article.frontmatter.tallyScore.toFixed(1)}
-          <span className="text-[9px] font-normal text-amber-300">/10</span>
-        </span>
       </Link>
 
-      <div className="flex flex-1 flex-col justify-between gap-4 p-5">
-        <div>
-          <div className="flex items-center justify-between gap-2 text-[11px]">
-            <Link
-              href={silo.path}
-              className="font-mono font-semibold uppercase tracking-wider text-amber-brand hover:underline"
-            >
-              {silo.shortLabel}
-            </Link>
-            <span className="inline-flex items-center gap-1 font-mono text-ink-muted">
-              <Clock className="h-3 w-3" aria-hidden="true" />
-              {article.readingTimeMinutes} min
-            </span>
-          </div>
-
-          <h3 className="mt-2 font-display text-lg font-bold leading-snug text-ink">
-            <Link
-              href={article.urlPath}
-              className="transition group-hover:text-navy"
-            >
-              {article.frontmatter.title}
-            </Link>
-          </h3>
-
-          <p className="mt-2 text-sm leading-relaxed text-ink-muted">
-            {article.frontmatter.description}
-          </p>
-        </div>
-
-        <div className="flex items-center justify-between border-t border-border-subtle pt-3.5 text-xs">
-          <span className="font-mono text-[11px] text-ink-muted">
-            {formatDisplayDate(article.frontmatter.updatedAt)}
-          </span>
-          <Link
-            href={article.urlPath}
-            className="inline-flex items-center gap-1 font-semibold text-navy transition group-hover:text-amber-brand"
-          >
-            Read report
-            <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-          </Link>
-        </div>
+      <div className="mt-3 flex items-center justify-between gap-2 text-[13px] text-smoke">
+        <Link href={silo.path} className="hover:text-ink-black hover:underline">
+          {silo.shortLabel}
+        </Link>
+        <span className="rounded-[40px] border border-ash bg-pure-white px-2.5 py-0.5 font-mono text-[11px] text-ink-black tabular-nums">
+          {article.frontmatter.tallyScore.toFixed(1)}/10
+        </span>
       </div>
+
+      <h3 className="mt-1.5 font-display text-[21px] font-normal leading-[1.3] text-ink-black">
+        <Link href={article.urlPath} className="hover:underline hover:underline-offset-4">
+          {article.frontmatter.title}
+        </Link>
+      </h3>
+
+      <p className="mt-1.5 line-clamp-2 text-[14px] leading-[1.5] text-charcoal">
+        {article.frontmatter.description}
+      </p>
+
+      <p className="mt-2 text-[13px] text-smoke">
+        {formatDisplayDate(article.frontmatter.updatedAt)}
+      </p>
     </article>
   );
 }

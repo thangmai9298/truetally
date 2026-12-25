@@ -8,32 +8,33 @@ import {
 
 export function Footer() {
   return (
-    <footer className="mt-20 border-t border-border-subtle bg-navy-dark text-slate-200">
-      <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8">
-        <div className="grid gap-10 md:grid-cols-[1.6fr_1fr_1fr]">
+    <footer className="mt-20 border-t border-ash bg-cream-paper text-ink-black">
+      <div className="mx-auto max-w-[1280px] px-5 py-14 sm:px-12">
+        <div className="grid gap-10 md:grid-cols-[1.5fr_1fr_1fr]">
           <div>
-            <p className="font-display text-2xl font-bold text-white">
+            <p className="font-sans text-[19px] font-normal uppercase tracking-[0.26em] text-ink-black">
               {SITE_NAME}
             </p>
-            <p className="mt-3 max-w-md text-sm leading-relaxed text-slate-300">
+            <span className="butter-mark mt-2.5" aria-hidden="true" />
+            <p className="mt-4 max-w-md text-[14px] leading-[1.5] text-charcoal">
               {SITE_DESCRIPTION}
             </p>
-            <p className="mt-4 max-w-lg rounded-lg border border-white/12 bg-white/5 p-3.5 text-xs leading-relaxed text-slate-300">
-              <strong className="text-white">FTC Disclosure:</strong>{" "}
+            <p className="mt-4 max-w-lg rounded-[4px] border border-ash bg-pure-white p-4 text-[13px] leading-[1.5] text-charcoal">
+              <strong className="font-medium text-ink-black">FTC Disclosure:</strong>{" "}
               {AFFILIATE_DISCLOSURE_SHORT}
             </p>
           </div>
 
           <div>
-            <h2 className="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-amber-300">
-              Coverage Silos
+            <h2 className="font-sans text-[14px] font-medium text-ink-black">
+              Coverage
             </h2>
-            <ul className="mt-4 space-y-2.5 text-sm">
+            <ul className="mt-4 space-y-2.5 text-[14px]">
               {SILO_LIST.map((silo) => (
                 <li key={silo.slug}>
                   <Link
                     href={silo.path}
-                    className="text-slate-300 transition hover:text-white hover:underline"
+                    className="text-charcoal hover:text-ink-black hover:underline"
                   >
                     {silo.label}
                   </Link>
@@ -43,31 +44,22 @@ export function Footer() {
           </div>
 
           <div>
-            <h2 className="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-amber-300">
-              Standards &amp; Trust
+            <h2 className="font-sans text-[14px] font-medium text-ink-black">
+              Standards
             </h2>
-            <ul className="mt-4 space-y-2.5 text-sm">
+            <ul className="mt-4 space-y-2.5 text-[14px]">
               <li>
-                <Link
-                  href="/about"
-                  className="text-slate-300 transition hover:text-white hover:underline"
-                >
+                <Link href="/about" className="text-charcoal hover:text-ink-black hover:underline">
                   Scoring Methodology
                 </Link>
               </li>
               <li>
-                <Link
-                  href="/affiliate-disclosure"
-                  className="text-slate-300 transition hover:text-white hover:underline"
-                >
+                <Link href="/affiliate-disclosure" className="text-charcoal hover:text-ink-black hover:underline">
                   Affiliate Disclosure
                 </Link>
               </li>
               <li>
-                <Link
-                  href="/privacy-policy"
-                  className="text-slate-300 transition hover:text-white hover:underline"
-                >
+                <Link href="/privacy-policy" className="text-charcoal hover:text-ink-black hover:underline">
                   Privacy Policy
                 </Link>
               </li>
@@ -75,11 +67,9 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 flex flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-6 text-xs text-slate-400">
+        <div className="mt-10 flex flex-wrap items-center justify-between gap-3 border-t border-ash pt-6 text-[13px] text-smoke">
           <p>© {new Date().getFullYear()} {SITE_NAME}. Independent product &amp; software testing.</p>
-          <p className="font-mono text-[11px]">
-            US · UK · CA · AU Buying Edition
-          </p>
+          <p>US · UK · CA · AU Editorial Catalog</p>
         </div>
       </div>
     </footer>
