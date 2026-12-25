@@ -15,6 +15,7 @@ import {
 } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ProsConsBox } from "@/components/mdx/ProsConsBox";
+import { getMediaCreditForPath } from "@/lib/media";
 import { ArticleCard } from "./ArticleCard";
 
 export function ArticleLayout({
@@ -28,6 +29,7 @@ export function ArticleLayout({
 }) {
   const { frontmatter, silo, urlPath, readingTimeMinutes } = article;
   const siloDef = SILOS[silo];
+  const mediaCredit = getMediaCreditForPath(frontmatter.featuredImage);
 
   const breadcrumbs = [
     { name: "Home", path: "/" },
@@ -129,6 +131,11 @@ export function ArticleLayout({
               className="aspect-[16/9] w-full rounded-[4px] object-cover"
               fetchPriority="high"
             />
+            {mediaCredit && (
+              <figcaption className="px-2 py-1.5 text-[12px] text-smoke">
+                Photo: {mediaCredit.attribution} ({mediaCredit.license})
+              </figcaption>
+            )}
           </figure>
 
           <ProsConsBox

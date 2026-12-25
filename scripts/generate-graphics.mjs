@@ -14,6 +14,7 @@ const CARDS = [
   { slug: "steelcase-leap-v2-vs-herman-miller-aeron", silo: "VERSUS", title: "Leap V2 vs Aeron", sub: "Flagship Seating", score: "9.3", kpis: ["Foam vs Mesh", "12Y Warranty"] },
   { slug: "ergonomic-desk-setup-height-measurement-guide", silo: "GUIDE", title: "Desk Height Guide", sub: "The 90-Degree Rule", score: "9.1", kpis: ["90–100° Elbows", "20–28 in"] },
   { slug: "how-to-choose-a-zero-knowledge-password-manager-and-financial-stack", silo: "GUIDE", title: "Security Tech Stack", sub: "Zero-Knowledge Setup", score: "9.2", kpis: ["FIDO2 Keys", "TLS 1.3"] },
+  { slug: "used-herman-miller-aeron-inspection-checklist", silo: "GUIDE", title: "Used Aeron Checklist", sub: "10-Point BIFL Audit", score: "9.4", kpis: ["Dots A/B/C", "Gas Cylinder"] },
 ];
 
 for (const card of CARDS) {

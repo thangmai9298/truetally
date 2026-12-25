@@ -35,7 +35,7 @@ export function buildMetadata(input: {
 }): Metadata {
   const canonical = absoluteUrl(input.path);
   const ogImage = absoluteUrl(
-    input.image || "/images/articles/herman-miller-aeron-remastered.svg"
+    input.image || "/images/articles/herman-miller-aeron-remastered.jpg"
   );
 
   return {
