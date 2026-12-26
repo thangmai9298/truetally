@@ -49,11 +49,11 @@ export function CatalogFilterGrid({ items }: { items: CatalogItem[] }) {
   return (
     <div>
       {/* 40px-radius Category Nav Pills + Sort Toggle */}
-      <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+      <div className="flex flex-col gap-4 xl:flex-row xl:items-center xl:justify-between">
         <div
           role="tablist"
           aria-label="Filter catalog by silo"
-          className="flex items-center gap-3 overflow-x-auto pb-2 lg:pb-0"
+          className="flex flex-wrap items-center gap-2.5"
         >
           {pills.map((pill) => {
             const active = selectedSilo === pill.slug;
@@ -64,7 +64,7 @@ export function CatalogFilterGrid({ items }: { items: CatalogItem[] }) {
                 role="tab"
                 aria-selected={active}
                 onClick={() => setSelectedSilo(pill.slug)}
-                className={`whitespace-nowrap rounded-[40px] border px-6 py-3 text-[14px] font-normal tracking-[0.009em] transition ${
+                className={`whitespace-nowrap rounded-[40px] border px-5 py-2.5 text-[14px] font-normal tracking-[0.009em] transition ${
                   active
                     ? "border-ink-black bg-ink-black text-pure-white"
                     : "border-charcoal bg-pure-white text-ink-black hover:border-ink-black"

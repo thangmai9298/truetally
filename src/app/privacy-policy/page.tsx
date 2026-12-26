@@ -1,5 +1,6 @@
 import { SITE_EMAIL, SITE_NAME } from "@/lib/site";
-import { buildMetadata } from "@/lib/seo";
+import { buildMetadata, buildWebPageJsonLd } from "@/lib/seo";
+import { JsonLd } from "@/components/seo/JsonLd";
 
 export const metadata = buildMetadata({
   title: "Privacy Policy",
@@ -11,6 +12,14 @@ export const metadata = buildMetadata({
 export default function PrivacyPolicyPage() {
   return (
     <div className="mx-auto max-w-3xl px-5 py-14 sm:px-8">
+      <JsonLd
+        data={buildWebPageJsonLd({
+          path: "/privacy-policy",
+          title: "Privacy Policy",
+          description:
+            "Privacy policy for TrueTally covering static-first editorial publishing, outbound affiliate link notices, and minimal contact data handling.",
+        })}
+      />
       <p className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-amber-brand">
         Trust &amp; Legal
       </p>

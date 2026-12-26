@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { SITE_EMAIL, SITE_NAME } from "@/lib/site";
-import { buildMetadata } from "@/lib/seo";
+import { buildMetadata, buildWebPageJsonLd } from "@/lib/seo";
+import { JsonLd } from "@/components/seo/JsonLd";
 
 export const metadata = buildMetadata({
   title: "Scoring Methodology & About",
@@ -12,6 +13,15 @@ export const metadata = buildMetadata({
 export default function AboutPage() {
   return (
     <div className="mx-auto max-w-3xl px-5 py-14 sm:px-8">
+      <JsonLd
+        data={buildWebPageJsonLd({
+          path: "/about",
+          title: `About ${SITE_NAME} & TallyScore`,
+          description:
+            "How TrueTally evaluates ergonomic office chairs, zero-knowledge password managers, and personal finance apps using our transparent 10-point TallyScore rubric.",
+          type: "AboutPage",
+        })}
+      />
       <p className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-amber-brand">
         Testing Standards
       </p>

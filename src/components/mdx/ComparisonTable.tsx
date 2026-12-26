@@ -37,7 +37,7 @@ export function ComparisonTable({
                     <span className="inline-flex items-center gap-2">
                       {header}
                       {isWinner && (
-                        <span className="rounded-[40px] border border-butter-highlight px-2 py-0.5 font-mono text-[10px] text-butter-highlight">
+                        <span className="rounded-[40px] bg-butter-highlight px-2.5 py-0.5 font-mono text-[10px] font-semibold !text-ink-black">
                           PICK
                         </span>
                       )}

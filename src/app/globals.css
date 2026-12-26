@@ -154,6 +154,11 @@ h3,
   font-style: normal;
 }
 
+.tally-prose code::before,
+.tally-prose code::after {
+  content: none;
+}
+
 .tally-prose table {
   display: block;
   width: 100%;
@@ -163,6 +168,12 @@ h3,
   border: 1px solid var(--color-ash);
   border-radius: 4px;
   font-size: 14px;
+}
+
+@media (min-width: 640px) {
+  .tally-prose table {
+    display: table;
+  }
 }
 
 .tally-prose thead th {

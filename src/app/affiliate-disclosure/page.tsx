@@ -1,5 +1,6 @@
 import { SITE_NAME } from "@/lib/site";
-import { buildMetadata } from "@/lib/seo";
+import { buildMetadata, buildWebPageJsonLd } from "@/lib/seo";
+import { JsonLd } from "@/components/seo/JsonLd";
 
 export const metadata = buildMetadata({
   title: "Affiliate Disclosure",
@@ -11,6 +12,14 @@ export const metadata = buildMetadata({
 export default function AffiliateDisclosurePage() {
   return (
     <div className="mx-auto max-w-3xl px-5 py-14 sm:px-8">
+      <JsonLd
+        data={buildWebPageJsonLd({
+          path: "/affiliate-disclosure",
+          title: "Affiliate Disclosure",
+          description:
+            "Full FTC affiliate disclosure detailing how TrueTally marks commercial links with rel=sponsored and keeps every TallyScore independent of commissions.",
+        })}
+      />
       <p className="font-mono text-xs font-semibold uppercase tracking-[0.16em] text-amber-brand">
         FTC Compliance
       </p>
