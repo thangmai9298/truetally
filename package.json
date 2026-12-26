@@ -12,7 +12,9 @@
     "typecheck": "tsc --noEmit",
     "validate": "node scripts/validate-content.mjs",
     "media:commons": "node scripts/fetch-wikimedia-specs.mjs --dry-run",
-    "verify": "npm run validate && npm run typecheck && npm run build"
+    "radar:scan": "node scripts/scan-daily-radar.mjs",
+    "radar:check": "node scripts/scan-daily-radar.mjs --dry-run",
+    "verify": "npm run validate && npm run radar:check && npm run typecheck && npm run build"
   },
   "dependencies": {
     "@fontsource/ibm-plex-mono": "^5.2.5",

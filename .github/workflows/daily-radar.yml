@@ -1,0 +1,40 @@
+name: Daily Radar Scan
+
+on:
+  schedule:
+    # 01:00 UTC = 08:00 AM Asia/Ho_Chi_Minh (UTC+7)
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scan-daily-radar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Scan Google News, Google Trends, and Reddit
+        run: node scripts/scan-daily-radar.mjs
+
+      - name: Validate daily brief schema and isolation
+        run: node scripts/scan-daily-radar.mjs --dry-run
+
+      - name: Commit updated daily briefs
+        run: |
+          if git diff --quiet content/daily-briefs/ && [ -z "$(git ls-files --others --exclude-standard content/daily-briefs/)" ]; then
+            echo "No daily brief changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/daily-briefs/
+          git commit -m "chore(radar): update daily brief $(TZ=Asia/Ho_Chi_Minh date +%F)"
+          git push

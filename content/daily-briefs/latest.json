@@ -1,0 +1,513 @@
+{
+  "site": "TrueTally",
+  "domain": "truetally.com",
+  "date": "2026-12-26",
+  "scannedAt": "2026-12-26T08:05:18+07:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "summary": {
+    "total": 19,
+    "bySource": {
+      "reddit": 10,
+      "google-news": 6,
+      "google-trends": 3
+    },
+    "nicheMatches": 19
+  },
+  "sources": {
+    "reddit": {
+      "ok": true,
+      "fetched": 18,
+      "mode": "google-index",
+      "errors": [
+        "r/personalfinance: direct(HTTP 403 Blocked for https://www.reddit.com/r/personalfinance/top.json?t=day&limit=10&raw_json=1) / index(0 results)"
+      ]
+    },
+    "google-news": {
+      "ok": true,
+      "fetched": 24,
+      "errors": []
+    },
+    "google-trends": {
+      "ok": true,
+      "fetched": 20,
+      "errors": []
+    }
+  },
+  "items": [
+    {
+      "id": "reddit-idx-1325683d6b92",
+      "title": "Saying \"I don't care about privacy because I have nothing to hide\" is like saying \"I don't care if someone steals my money because I have nothing to spend it on.\"",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb3dSTVpWR0U1VE8wZEp3ekZpc0Q1bDlQY2lkUGFtTnRHalpLeTJuUTlYSHlVTkt0emhzOG1kSWFDd3NxMkZlLU5BSi1tZGcwakNnTnJDS2pUS2dnQUJxSE1kcHV3Y3JGcWR6VmdXM2xMcnpUOFRPa3AzaDIwSV9US2xvZk5GNFd5NERJSU85UFZicF9XU1ZTT3hIN0Fkc1k?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/privacy",
+      "publishedAt": "2026-12-25T17:45:30.000Z",
+      "hotScore": 91,
+      "engagement": {
+        "metric": "Trending thread · r/privacy",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Distill \"Saying \"I don't care about privacy because I have nothing to hide\" is l…\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
+      "keywords": [
+        "privacy",
+        "saying",
+        "care",
+        "because",
+        "nothing"
+      ]
+    },
+    {
+      "id": "gnews-190192a66eeb",
+      "title": "SuperMoney Review 2027: How It Compares To Rocket Money, Monarch Money, And Credit Karma",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CbWVNbWN4SF9MZHRDNTYxS0g0YWlsZi1OV2ZjOGFZbXJ1ck5PeVhZRjBWandlMU1YWGUwRXp3c0xiQkx2aFE0cTg1X3M4WGV2RVp2RVcyRWhEeDhYWjEwbjdJTWZOUQ?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · The College Investor",
+      "publishedAt": "2026-12-25T08:15:00.000Z",
+      "hotScore": 89,
+      "engagement": {
+        "metric": "Google News · The College Investor",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "reviews",
+      "rewriteAngle": "Rewrite \"SuperMoney Review 2027: How It Compares To Rocket Money, Monarch Money,…\" as a scored hands-on review highlighting failure points, real-world longevity, and dealbreakers.",
+      "keywords": [
+        "monarch",
+        "review",
+        "benchmark",
+        "supermoney",
+        "2027"
+      ]
+    },
+    {
+      "id": "reddit-idx-f269f8d822b0",
+      "title": "What do you think of this chair for both office and relaxing",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa2hhUUNWUkUwcUxPVEZzN085YVE3anNmcWlDd2I1UmJZOTAwdG5wR2NpRGxOeUtNSm0tQ0dHMDBzZy1EaTkyMkdyZXJjRy1CY0JGRTQwZnE2XzRFZ29XbldJSGZzQzY5MmZMcE5NVmF5UDM0NHhYRUlkeXloVlRKTFJSV0gtVllMS3FSRTRXVEtCTmptMVlJbWYtc3F6a3gwY1pMd29n?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/OfficeChairs",
+      "publishedAt": "2026-12-23T03:26:07.000Z",
+      "hotScore": 88,
+      "engagement": {
+        "metric": "Trending thread · r/OfficeChairs",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Turn \"What do you think of this chair for both office and relaxing\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
+      "keywords": [
+        "chair",
+        "officechairs",
+        "think",
+        "both",
+        "office"
+      ]
+    },
+    {
+      "id": "gnews-8ce9489763e7",
+      "title": "These are the best 11 office chairs for back pain that we've tested over the last 7 years",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0NTZuQktqR2o1SDhicTB6dVFvMGtVZ1czLWlFM0lVdndxY0hzQVFrZ0EwdnMxNlQ0RmtvUXNZYTlyTjNidnZsQXZncnl4djlkV241X1FZN2RxVEJaLVJ6ZnpDbG9TRnktc2c0cEoybndEVXdZdExoaDFoS2JrYXc?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · Creative Bloq",
+      "publishedAt": "2026-12-23T17:08:35.000Z",
+      "hotScore": 86,
+      "engagement": {
+        "metric": "Google News · Creative Bloq",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "best",
+      "rewriteAngle": "Turn \"These are the best 11 office chairs for back pain that we've tested ove…\" into a tiered shortlist (Best Overall, Best Value, Long-Term Pick) scored on our 10-point lab rubric.",
+      "keywords": [
+        "tested",
+        "benchmark",
+        "these",
+        "office",
+        "chairs"
+      ]
+    },
+    {
+      "id": "gnews-90b65b82a5c2",
+      "title": "Monarch Money's new AI assistant could help you save more in 2027",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLWROMEhreVFQY08wRVRuRi01SXhzNFZDazhjM0hSN291Smd6T2JkRXYxcFpQVzhlTlNuQmZzQTNmWjRyUm1QMlhnVmx4S09qVl9ZelZGNDl4YTdmbzV2UHZBMXdmeE1waDlVU0VOaE83SGhWUTBLSlJWMXkwLXlTcWlSWDJ2N0VERjV5OVRuTlg2aGFLUDlxUHRCUFFUOWQ3QXc0RWpEelM3bzgwOGdSVHZJaWRfWEJqYy1r?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · USA Today",
+      "publishedAt": "2026-12-23T21:37:00.000Z",
+      "hotScore": 86,
+      "engagement": {
+        "metric": "Google News · USA Today",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Turn \"Monarch Money's new AI assistant could help you save more in 2027\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
+      "keywords": [
+        "monarch",
+        "benchmark",
+        "money",
+        "assistant",
+        "could"
+      ]
+    },
+    {
+      "id": "reddit-idx-0da5d2de5058",
+      "title": "Why hasn't anyone made a chinese cheap clone of the aeron classic since its patents have expired?",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNnlzYXdyZjExYVdtYmtWMHNPNUQ4WFhuazh4dEZjbjA2Y2dpUHJOVVN2TGxFUXRSQktFdEtDYVpaTWZuR1VoRFZqaVhOR1dNVk5XdmpXbUNhSlpUZ3BET3JTY3hYeFJnNE9ZajQyem1pUnh6bDRiemRUSlFScEhmZ2NIeVpwUjZMbnR3XzFYaXo1bWdYZHNMX3RYZC1MVWJNOFFDSw?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/OfficeChairs",
+      "publishedAt": "2026-12-20T15:47:19.000Z",
+      "hotScore": 85,
+      "engagement": {
+        "metric": "Trending thread · r/OfficeChairs",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Turn \"Why hasn't anyone made a chinese cheap clone of the aeron classic since…\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
+      "keywords": [
+        "aeron",
+        "officechairs",
+        "hasn",
+        "anyone",
+        "made"
+      ]
+    },
+    {
+      "id": "reddit-idx-87c78d4fa872",
+      "title": "Has anyone found their \"forever\" chair that isn't steelcase or herman?",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYV9zN2NPaGg4a1BuSEZ3ekpkd0x1bmFSNGRRMnl5UEcyeHhoRFBJdXhkbFk3bGVzWlJ5aXNMWGxRbjE3V1BDdVBXY1E0bjJtamd3ZlI5c1J5ZW1jamJWTG5BS3hFdkhNWGZoVjBvZ0dOUzhGUmx0ZC1LZTFmMVNGU2RPeUZhaGVPTDljbzI0NGtTY08xa0kxcmp0Z2NSYTltMXlvcg?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/OfficeChairs",
+      "publishedAt": "2026-12-21T21:54:06.000Z",
+      "hotScore": 85,
+      "engagement": {
+        "metric": "Trending thread · r/OfficeChairs",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Turn \"Has anyone found their \"forever\" chair that isn't steelcase or herman?\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
+      "keywords": [
+        "chair",
+        "steelcase",
+        "officechairs",
+        "anyone",
+        "found"
+      ]
+    },
+    {
+      "id": "reddit-idx-2b00aad96a23",
+      "title": "Cloudflare is now openly banning people for using privacy tools???",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdjdoVktfVUo5OGtUc190dXYzRjJqeVM5WU5aY3BodlhxYWtVWV9wRWgySVhpME5jM3Exd3p0Y2Mya3R5NXJUenltbFY5Zjl2azhXV0hQeXo2ODE4VnluazNZVGpVUy1RaHFLQVZfSldBR1J5RkNKcDg2Zkw1TzlVcF85OGc1bUVLU25RaWRrUnp6RV9lUmdXdVBoaFJGU0xOZmc?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/privacy",
+      "publishedAt": "2026-12-21T13:15:44.000Z",
+      "hotScore": 85,
+      "engagement": {
+        "metric": "Trending thread · r/privacy",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Distill \"Cloudflare is now openly banning people for using privacy tools???\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
+      "keywords": [
+        "privacy",
+        "cloudflare",
+        "openly",
+        "banning",
+        "people"
+      ]
+    },
+    {
+      "id": "gnews-bcd58404aac0",
+      "title": "1Password Review 2026: A Powerful Lockbox for Your Data",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RU3QydFRzUEhOdTluc05TMHp6RU9ieW42U2VjTTlfQlRrZFlWcjkyZV9hbVp1TG5YSTZBMHJWdmNmSW9wRURQX1ZPeWY2QVRtdUg0TnQ0NA?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · All About Cookies",
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "hotScore": 83,
+      "engagement": {
+        "metric": "Google News · All About Cookies",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "reviews",
+      "rewriteAngle": "Rewrite \"1Password Review 2026: A Powerful Lockbox for Your Data\" as a scored hands-on review highlighting failure points, real-world longevity, and dealbreakers.",
+      "keywords": [
+        "1password",
+        "review",
+        "benchmark",
+        "2026",
+        "powerful"
+      ]
+    },
+    {
+      "id": "gnews-2fa5fe3f75c0",
+      "title": "YNAB review: Features, pricing and is it worth it?",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yVTM5STBmYnZVY3VuYVJCN1JoWlBEVV9TSTNlNjhYaDA3aEx4R1JhSTBfU1dRbEtYLTZnQjFuWUJHVTBVZG1CV1QzUFhTWTFLQ2tzR1BUZkxaM3Z6VWpCTGZCc2lWTE1HLS1maw?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · The State",
+      "publishedAt": "2026-12-22T14:34:00.000Z",
+      "hotScore": 83,
+      "engagement": {
+        "metric": "Google News · The State",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "reviews",
+      "rewriteAngle": "Rewrite \"YNAB review: Features, pricing and is it worth it?\" as a scored hands-on review highlighting failure points, real-world longevity, and dealbreakers.",
+      "keywords": [
+        "ynab",
+        "review",
+        "worth it",
+        "benchmark",
+        "features"
+      ]
+    },
+    {
+      "id": "reddit-idx-257d7d7d9596",
+      "title": "Are Steelcase and Herman Miller chairs really worth it in today's market?",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU3YzX29aSlFBcUU4cTNic25JWVhNR0pwdi12ekgzd0s0NUxMc0F5U2VxdFhMVmVQRTlVOGl2SnJWRFJmS0FkUmRmejNacXRGQWlZNmY5MmwzM05DTHUzdnpLVGltTUdxeWtjX0R3ejgyZHBteFB1U3NXTldONjRkbjFmTEFERnFHNHNuY1ZZbTV1ZklocWthYWRBOHVDXzgwYm1N?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/OfficeChairs",
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "hotScore": 82,
+      "engagement": {
+        "metric": "Trending thread · r/OfficeChairs",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "reviews",
+      "rewriteAngle": "Rewrite \"Are Steelcase and Herman Miller chairs really worth it in today's marke…\" as a scored hands-on review highlighting failure points, real-world longevity, and dealbreakers.",
+      "keywords": [
+        "herman miller",
+        "steelcase",
+        "worth it",
+        "officechairs",
+        "herman"
+      ]
+    },
+    {
+      "id": "reddit-idx-044499c12fbf",
+      "title": "What’s something you bought in 2026 that you use all the time?",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeDVqYURJRGNXU0ZLc1RYSGh4SkYtRXJVcGdkT2pDUHVSS3JSRUd4Mlh3NlVaOTlKeVdBNVc1aGxYYUYxX2JCRVljNXNnRmtrX2Zrd1lGMWw5SjFVMm1PMGpqS3RoZ0dfLVhlZkZuRmNNV3lxSGtHVlZSOHNXRjFyWGhOTUtvRDA0OUxoaHl4WHBfVlB6TkxGdkxsa2tWbXlnN2NkU1NR?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/BuyItForLife",
+      "publishedAt": "2026-12-25T06:35:21.000Z",
+      "hotScore": 81,
+      "engagement": {
+        "metric": "Trending thread · r/BuyItForLife",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Turn \"What’s something you bought in 2026 that you use all the time?\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
+      "keywords": [
+        "buyitforlife",
+        "something",
+        "bought",
+        "2026",
+        "time"
+      ]
+    },
+    {
+      "id": "gnews-edd87b9c67c5",
+      "title": "NordPass vs 1Password 2026: Password manager comparison",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00RVdaRXUzaWFFdFNTR0xERUdjNE01cVBYbm5uNm04OEs4TmhWWm1lUHFaaVhNMmF3bU8zRXFMclAwd3U0S2ZMd3N5Rl9pLUdodm82dDlfM0ZLRnRFbUdRbUtTek1ySmZ6azRIelhqYw?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · Cybernews",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "hotScore": 80,
+      "engagement": {
+        "metric": "Google News · Cybernews",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "versus",
+      "rewriteAngle": "Frame \"NordPass vs 1Password 2026: Password manager comparison\" as a head-to-head spec matrix with total 3-year ownership cost, warranty fine print, and a clear winner by buyer type.",
+      "keywords": [
+        "password",
+        "1password",
+        "comparison",
+        "vs",
+        "benchmark"
+      ]
+    },
+    {
+      "id": "gtrends-us-ca2d6535e1bd",
+      "title": "retirement benefits social security — On Top of a $900 COLA Increase to Social Security Benefits, 14.2 Million Retirees Will Receive a Trump-Driven \"Bonus\" in 2027",
+      "url": "https://finance.yahoo.com/economy/policy/articles/top-900-cola-increase-social-092002276.html",
+      "source": "google-trends",
+      "sourceLabel": "Google Trends (US)",
+      "publishedAt": "2026-12-26T00:40:00.000Z",
+      "hotScore": 80,
+      "engagement": {
+        "metric": "500+ searches (US)",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": "500+"
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "best",
+      "rewriteAngle": "Turn \"retirement benefits social security On Top of a $900 COLA Increase to S…\" into a tiered shortlist (Best Overall, Best Value, Long-Term Pick) scored on our 10-point lab rubric.",
+      "keywords": [
+        "security",
+        "us",
+        "trend",
+        "retirement",
+        "benefits"
+      ]
+    },
+    {
+      "id": "gtrends-us-a83f2d788bfd",
+      "title": "emanuel wilson — Seahawks vs. Rams Week 16 Inactives",
+      "url": "https://www.seahawks.com/news/seahawks-vs-rams-week-16-inactives-x2127",
+      "source": "google-trends",
+      "sourceLabel": "Google Trends (US)",
+      "publishedAt": "2026-12-26T00:40:00.000Z",
+      "hotScore": 80,
+      "engagement": {
+        "metric": "1000+ searches (US)",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": "1000+"
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "versus",
+      "rewriteAngle": "Frame \"emanuel wilson Seahawks vs. Rams Week 16 Inactives\" as a head-to-head spec matrix with total 3-year ownership cost, warranty fine print, and a clear winner by buyer type.",
+      "keywords": [
+        "vs",
+        "us",
+        "trend",
+        "emanuel",
+        "wilson"
+      ]
+    },
+    {
+      "id": "gtrends-gb-73e0e146672a",
+      "title": "timberwolves vs thunder — Oklahoma City Thunder vs Minnesota Timberwolves Prediction, Picks & Odds | NBA Friday",
+      "url": "https://www.sportsgambler.com/betting-tips/basketball/oklahoma-city-thunder-vs-minnesota-timberwolves-prediction-odds-6014371/",
+      "source": "google-trends",
+      "sourceLabel": "Google Trends (GB)",
+      "publishedAt": "2026-12-26T00:40:00.000Z",
+      "hotScore": 80,
+      "engagement": {
+        "metric": "200+ searches (GB)",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": "200+"
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "versus",
+      "rewriteAngle": "Frame \"timberwolves vs thunder Oklahoma City Thunder vs Minnesota Timberwolves…\" as a head-to-head spec matrix with total 3-year ownership cost, warranty fine print, and a clear winner by buyer type.",
+      "keywords": [
+        "vs",
+        "gb",
+        "trend",
+        "timberwolves",
+        "thunder"
+      ]
+    },
+    {
+      "id": "reddit-idx-60b4157c6b96",
+      "title": "Looking for a high quality bathrobe that’ll last me 10+ years. Any recommendations?",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZTVocVNyeVFWdmJSWXZ3TUNXNWN5T19YZy1SQkhMY09lSmJ0bk5tZktPdFU5dmM0OGtLamVBeUpSQVdNVXhqT3hQcHpmbEhjT3N6b3JsaWIwR3BHQ2JVdjVnWklFLWJBOUlKRWpZT2R6cWlZcGRZSmRybEY2RlptaUprbnZxcUVKOVJwcVVJc2ZqVjRXUVdRLTFmNlpuczlkMWZGUVlR?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/BuyItForLife",
+      "publishedAt": "2026-12-23T03:11:55.000Z",
+      "hotScore": 78,
+      "engagement": {
+        "metric": "Trending thread · r/BuyItForLife",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Turn \"Looking for a high quality bathrobe that’ll last me 10+ years. Any reco…\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
+      "keywords": [
+        "buyitforlife",
+        "looking",
+        "high",
+        "quality",
+        "bathrobe"
+      ]
+    },
+    {
+      "id": "reddit-idx-60ba5cd2f7e2",
+      "title": "Are there full body massage chairs that supports up to 400 lbs or more?",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLWUxWjU2MWlXWDlxX0oxem1EdS0yMWpHbXVqZndmczBqdk11SWlka2JFX3QteTVuV2xyS3RfNzdDNGhpSEw2djBYY0QxMUZTajdGS0R4QW5lSWVBVkRUcHV4OEp6cnAzNF9XaFVmclFzMThWV21YUkliTVJHZUdxVDFPXzB2a2RoTkNOZDF2WkxCOFYwMzNSdnJqa2pRVFhRYW9yVWRxaw?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/BuyItForLife",
+      "publishedAt": "2026-12-24T20:18:03.000Z",
+      "hotScore": 78,
+      "engagement": {
+        "metric": "Trending thread · r/BuyItForLife",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Turn \"Are there full body massage chairs that supports up to 400 lbs or more?\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
+      "keywords": [
+        "buyitforlife",
+        "full",
+        "body",
+        "massage",
+        "chairs"
+      ]
+    },
+    {
+      "id": "reddit-idx-68b76a6d4ec5",
+      "title": "Women's Black Cotton Underwear",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUzlvbHgtbWJUZDgwRzhyRm4tY2Z5WUVLZ2hDQ2oySTRfYXhxck5KWi1vb0ZIT0l4c3NyZHBuYTNiZEZlRDhxVmg5TERTS3k1M0c3bGwtSnhtQ3h2b09nUVBMTkpNMzJqQjhNUVlheTNETV9yZjBfcjdtZ2lnNzl6WXJmV0hsQ1BsNWhJOHFB?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/BuyItForLife",
+      "publishedAt": "2026-12-24T04:40:02.000Z",
+      "hotScore": 78,
+      "engagement": {
+        "metric": "Trending thread · r/BuyItForLife",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Turn \"Women's Black Cotton Underwear\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
+      "keywords": [
+        "buyitforlife",
+        "women",
+        "black",
+        "cotton",
+        "underwear"
+      ]
+    }
+  ]
+}
