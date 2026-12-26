@@ -1,0 +1,42 @@
+{
+  "site": "TrueTally",
+  "positioning": "Independent Product & Software Reviews, Head-to-Head Comparisons & Buying Checklists",
+  "updatedAt": "2026-12-26",
+  "refreshCadenceDays": 90,
+  "rules": [
+    "Every article must have a real raster featuredImage (.jpg/.jpeg/.png/.webp, >= 5 KB). Zero SVG placeholders.",
+    "Follow .agents/skills/seo-google-top3/SKILL.md: Quick Verdict + TallyScore, >=1 spec table, >=3 FAQs, 2+ same-site internal links.",
+    "All affiliate links must use rel=\"sponsored nofollow noopener\" with FTC disclosure.",
+    "ZERO cross-links to sibling sites."
+  ],
+  "silos": [
+    {
+      "slug": "reviews",
+      "label": "In-Depth Reviews",
+      "targetSharePct": 30,
+      "hubArticle": "/reviews/herman-miller-aeron-remastered",
+      "topics": ["Ergonomic Hardware", "Security Software", "Laptops & Peripherals", "Long-Term Durability"]
+    },
+    {
+      "slug": "versus",
+      "label": "Head-to-Head Versus",
+      "targetSharePct": 30,
+      "hubArticle": "/versus/steelcase-leap-v2-vs-herman-miller-aeron",
+      "topics": ["Chair Showdowns", "Budgeting Apps", "Password Managers", "3-Year Total Cost"]
+    },
+    {
+      "slug": "best",
+      "label": "Best-Of Roundups",
+      "targetSharePct": 20,
+      "hubArticle": "/best/best-ergonomic-office-chairs-under-1000",
+      "topics": ["Tiered Shortlists", "Family Security", "Under-$1000 Picks", "Value Benchmarks"]
+    },
+    {
+      "slug": "guides",
+      "label": "Buying Guides",
+      "targetSharePct": 20,
+      "hubArticle": "/guides/used-herman-miller-aeron-inspection-checklist",
+      "topics": ["Pre-Buy Checklists", "Ergonomic Sizing", "Zero-Knowledge Privacy", "Desk Setup"]
+    }
+  ]
+}

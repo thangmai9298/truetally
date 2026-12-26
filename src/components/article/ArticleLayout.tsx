@@ -18,6 +18,22 @@ import { ProsConsBox } from "@/components/mdx/ProsConsBox";
 import { getMediaCreditForPath } from "@/lib/media";
 import { ArticleCard } from "./ArticleCard";
 
+function extractTocHeadings(markdown: string): { text: string; id: string }[] {
+  const headings: { text: string; id: string }[] = [];
+  for (const line of markdown.split(/\r?\n/)) {
+    const m = line.match(/^##\s+(.+?)\s*$/);
+    if (!m) continue;
+    const text = m[1].replace(/[`*_~]/g, "").trim();
+    const id = text
+      .toLowerCase()
+      .replace(/[^\w\s-]/g, "")
+      .trim()
+      .replace(/\s+/g, "-");
+    if (text && id) headings.push({ text, id });
+  }
+  return headings;
+}
+
 export function ArticleLayout({
   article,
   renderedMdx,
@@ -30,6 +46,7 @@ export function ArticleLayout({
   const { frontmatter, silo, urlPath, readingTimeMinutes } = article;
   const siloDef = SILOS[silo];
   const mediaCredit = getMediaCreditForPath(frontmatter.featuredImage);
+  const toc = extractTocHeadings(article.content);
 
   const breadcrumbs = [
     { name: "Home", path: "/" },
@@ -146,7 +163,27 @@ export function ArticleLayout({
           />
         </header>
 
-        <div className="tally-prose prose prose-neutral mx-auto mt-10 max-w-none">
+        {toc.length >= 2 && (
+          <nav
+            aria-label="Jump to section"
+            className="mt-8 rounded-[4px] border border-ash bg-pure-white px-5 py-4"
+          >
+            <p className="text-[12px] font-medium uppercase tracking-[0.06em] text-smoke">
+              Jump to Section
+            </p>
+            <ol className="mt-2.5 grid gap-1.5 text-[14px] text-ink-black sm:grid-cols-2">
+              {toc.map((h) => (
+                <li key={h.id}>
+                  <a href={`#${h.id}`} className="hover:underline underline-offset-4">
+                    {h.text}
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </nav>
+        )}
+
+        <div className="tally-prose prose prose-neutral mx-auto mt-8 max-w-none">
           {renderedMdx}
         </div>
 

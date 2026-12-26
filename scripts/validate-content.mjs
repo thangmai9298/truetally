@@ -60,9 +60,15 @@ for (const silo of SILOS) {
     }
 
     if (typeof data.featuredImage === "string") {
-      const imgPath = path.join(PUBLIC_DIR, data.featuredImage.replace(/^\//, ""));
-      if (!fs.existsSync(imgPath)) {
+      const cleanRel = data.featuredImage.replace(/^\//, "");
+      const imgPath = path.join(PUBLIC_DIR, cleanRel);
+      const ext = path.extname(cleanRel).toLowerCase();
+      if (![".jpg", ".jpeg", ".png", ".webp"].includes(ext)) {
+        errors.push(`${label}: featuredImage must be a real raster image (.jpg/.jpeg/.png/.webp), got "${ext || "none"}".`);
+      } else if (!fs.existsSync(imgPath)) {
         errors.push(`${label}: featuredImage missing on disk at ${imgPath}.`);
+      } else if (fs.statSync(imgPath).size < 5120) {
+        errors.push(`${label}: featuredImage too small (< 5 KB) at ${imgPath}.`);
       }
     }
 

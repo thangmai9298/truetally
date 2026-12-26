@@ -22,15 +22,6 @@
       "status": "active"
     },
     {
-      "file": "public/images/articles/used-herman-miller-aeron-inspection-checklist.svg",
-      "source": "TrueTally Original Lab Vector",
-      "title": "Used Aeron 10-Point BIFL Audit",
-      "attribution": "TrueTally Testing Lab",
-      "license": "Original Studio Asset",
-      "sourceUrl": "https://truetally.com/guides/used-herman-miller-aeron-inspection-checklist",
-      "status": "active"
-    },
-    {
       "file": "public/images/radar/i-tested-five-of-the-latest-macbook-neo-competitors-theyre-sur.webp",
       "source": "The Verge Reviews",
       "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
@@ -42,6 +33,69 @@
       "sourceImageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268928_MacBook_Neo_competitors_late2026_HP_Asus_Acer_Lenovo_Dell_ADiBenedetto_0002.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "sourcePublisher": "The Verge Reviews",
       "downloadedAt": "2026-12-26",
+      "status": "active"
+    },
+    {
+      "file": "public/images/articles/best-password-managers-for-families-and-teams.jpg",
+      "source": "Wikimedia Commons",
+      "title": "Mydesk.JPG",
+      "attribution": "Kicior99",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mydesk.JPG",
+      "status": "active"
+    },
+    {
+      "file": "public/images/articles/steelcase-leap-v2-vs-herman-miller-aeron.jpg",
+      "source": "Wikimedia Commons",
+      "title": "Think Chair.jpg",
+      "attribution": "joebeone",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Think_Chair.jpg",
+      "status": "active"
+    },
+    {
+      "file": "public/images/articles/best-ergonomic-office-chairs-under-1000.jpg",
+      "source": "The Verge Reviews",
+      "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
+      "attribution": "Editorial reference image via The Verge Reviews",
+      "license": "Editorial Reference — Review Before Commercial Ad Scaling",
+      "sourceUrl": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
+      "status": "active"
+    },
+    {
+      "file": "public/images/articles/ergonomic-desk-setup-height-measurement-guide.png",
+      "source": "Lifehacker",
+      "title": "The Best VPN and Security Gifts You Can Buy for Someone Who Values Privacy",
+      "attribution": "Editorial reference image via Lifehacker",
+      "license": "Editorial Reference — Review Before Commercial Ad Scaling",
+      "sourceUrl": "https://lifehacker.com/tech/best-vpn-and-security-gifts-to-buy",
+      "status": "active"
+    },
+    {
+      "file": "public/images/articles/how-to-choose-a-zero-knowledge-password-manager-and-financial-stack.jpg",
+      "source": "The Verge Reviews",
+      "title": "I tried Apple’s new indoor security camera",
+      "attribution": "Editorial reference image via The Verge Reviews",
+      "license": "Editorial Reference — Review Before Commercial Ad Scaling",
+      "sourceUrl": "https://www.theverge.com/tech/1056241/apple-home-collection-lg-indoor-camera-hands-on",
+      "status": "active"
+    },
+    {
+      "file": "public/images/articles/used-herman-miller-aeron-inspection-checklist.jpg",
+      "source": "Ars Technica",
+      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "attribution": "Editorial reference image via Ars Technica",
+      "license": "Editorial Reference — Review Before Commercial Ad Scaling",
+      "sourceUrl": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+      "status": "active"
+    },
+    {
+      "file": "public/images/articles/ynab-vs-monarch-money.jpg",
+      "source": "The Verge Reviews",
+      "title": "First Love is the most charming synth I’ve played in a long time",
+      "attribution": "Editorial reference image via The Verge Reviews",
+      "license": "Editorial Reference — Review Before Commercial Ad Scaling",
+      "sourceUrl": "https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on",
       "status": "active"
     }
   ],
