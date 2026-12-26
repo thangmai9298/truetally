@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { ArticleSummary } from "@/lib/content";
-import { SILOS, formatDisplayDate } from "@/lib/site";
+import { SILOS, formatDisplayDate, withBasePath } from "@/lib/site";
 
 export function ArticleCard({ article }: { article: ArticleSummary }) {
   const silo = SILOS[article.silo];
@@ -12,7 +12,7 @@ export function ArticleCard({ article }: { article: ArticleSummary }) {
         className="block rounded-[4px] border border-ash bg-pure-white p-1 transition hover:border-charcoal"
       >
         <img
-          src={article.frontmatter.featuredImage}
+          src={withBasePath(article.frontmatter.featuredImage)}
           alt={article.frontmatter.featuredImageAlt || article.frontmatter.title}
           width={1200}
           height={675}

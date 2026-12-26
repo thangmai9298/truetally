@@ -6,6 +6,7 @@ import {
   SILOS,
   formatDisplayDate,
   getScoreLabel,
+  withBasePath,
 } from "@/lib/site";
 import {
   buildArticleJsonLd,
@@ -141,7 +142,7 @@ export function ArticleLayout({
 
           <figure className="mt-7 rounded-[4px] border border-ash bg-pure-white p-1">
             <img
-              src={frontmatter.featuredImage}
+              src={withBasePath(frontmatter.featuredImage)}
               alt={frontmatter.featuredImageAlt || frontmatter.title}
               width={1200}
               height={675}

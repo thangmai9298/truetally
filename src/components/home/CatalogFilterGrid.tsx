@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { SILO_LIST } from "@/lib/site";
+import { SILO_LIST, withBasePath } from "@/lib/site";
 
 export interface CatalogItem {
   slug: string;
@@ -68,7 +68,7 @@ export function CatalogFilterGrid({ items }: { items: CatalogItem[] }) {
               className="block rounded-[4px] border border-ash bg-pure-white p-1 transition hover:border-charcoal"
             >
               <img
-                src={item.featuredImage}
+                src={withBasePath(item.featuredImage)}
                 alt={item.featuredImageAlt}
                 width={1200}
                 height={675}

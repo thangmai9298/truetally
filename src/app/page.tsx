@@ -7,6 +7,7 @@ import {
   SILOS,
   SILO_LIST,
   formatDisplayDate,
+  withBasePath,
 } from "@/lib/site";
 import { buildMetadata, buildWebsiteJsonLd } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -46,7 +47,7 @@ export default function HomePage() {
       <section className="relative w-full overflow-hidden bg-dark-band text-pure-white">
         {heroArticle && (
           <img
-            src={heroArticle.frontmatter.featuredImage}
+            src={withBasePath(heroArticle.frontmatter.featuredImage)}
             alt=""
             aria-hidden="true"
             width={1200}
