@@ -15,7 +15,7 @@ import {
 } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ProsConsBox } from "@/components/mdx/ProsConsBox";
-import { getMediaCreditForPath } from "@/lib/media";
+import { formatPublicMediaCredit, getMediaCreditForPath } from "@/lib/media";
 import { ArticleCard } from "./ArticleCard";
 
 function extractTocHeadings(markdown: string): { text: string; id: string }[] {
@@ -150,7 +150,7 @@ export function ArticleLayout({
             />
             {mediaCredit && (
               <figcaption className="px-2 py-1.5 text-[12px] text-smoke">
-                Photo: {mediaCredit.attribution} ({mediaCredit.license})
+                Photo: {formatPublicMediaCredit(mediaCredit)}
               </figcaption>
             )}
           </figure>

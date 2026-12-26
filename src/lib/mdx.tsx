@@ -9,6 +9,7 @@ import { TallyScoreCard } from "@/components/mdx/TallyScoreCard";
 import { ComparisonTable } from "@/components/mdx/ComparisonTable";
 import { ProsConsBox } from "@/components/mdx/ProsConsBox";
 import { AffiliateButton } from "@/components/mdx/AffiliateButton";
+import { CustomerReviewsBox } from "@/components/mdx/CustomerReviewsBox";
 
 function SmartAnchor(props: React.AnchorHTMLAttributes<HTMLAnchorElement>) {
   const { href = "", children, ...rest } = props;
@@ -32,6 +33,7 @@ export const mdxComponents = {
   ComparisonTable,
   ProsConsBox,
   AffiliateButton,
+  CustomerReviewsBox,
 };
 
 export async function renderMdxContent(source: string) {

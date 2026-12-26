@@ -1,9 +1,11 @@
+import Link from "next/link";
 import { getScoreLabel } from "@/lib/site";
 import { AffiliateButton } from "./AffiliateButton";
 
 interface MetricItem {
   label: string;
   score: number;
+  weight?: number;
 }
 
 interface TallyScoreCardProps {
@@ -12,6 +14,7 @@ interface TallyScoreCardProps {
   award?: string;
   verdict: string;
   metrics?: MetricItem[];
+  offerId?: string;
   ctaUrl?: string;
   ctaLabel?: string;
   merchant?: string;
@@ -24,6 +27,7 @@ export function TallyScoreCard({
   award,
   verdict,
   metrics = [],
+  offerId,
   ctaUrl,
   ctaLabel,
   merchant,
@@ -66,8 +70,15 @@ export function TallyScoreCard({
                   const pct = Math.max(0, Math.min(100, metric.score * 10));
                   return (
                     <div key={metric.label}>
-                      <div className="flex items-center justify-between text-[13px]">
-                        <span className="text-ink-black">{metric.label}</span>
+                      <div className="flex items-center justify-between gap-2 text-[13px]">
+                        <span className="text-ink-black">
+                          {metric.label}
+                          {metric.weight ? (
+                            <span className="ml-1.5 font-mono text-[11px] text-smoke">
+                              ({metric.weight}%)
+                            </span>
+                          ) : null}
+                        </span>
                         <span className="font-mono text-ink-black tabular-nums">
                           {metric.score.toFixed(1)}
                         </span>
@@ -80,11 +91,22 @@ export function TallyScoreCard({
                 })}
               </div>
             )}
+
+            <p className="mt-4 text-[12px] text-smoke">
+              Weighted 10-point rubric ·{" "}
+              <Link
+                href="/about#scoring-rubric"
+                className="!text-ink-black underline underline-offset-2 hover:opacity-75"
+              >
+                How TallyScore works →
+              </Link>
+            </p>
           </div>
 
-          {ctaUrl && ctaLabel && (
+          {(offerId || ctaUrl) && ctaLabel && (
             <div className="border-t border-ash pt-2">
               <AffiliateButton
+                offerId={offerId}
                 href={ctaUrl}
                 label={ctaLabel}
                 merchant={merchant}

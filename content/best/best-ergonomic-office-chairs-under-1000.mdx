@@ -25,8 +25,9 @@ verdict: "The sub-$1,000 tier hits the sweet spot of value: either a brand-new m
 productMeta:
   name: "Best Ergonomic Office Chairs Under $1,000"
   brand: "TrueTally Shortlist"
-  price: "699.00"
+  price: "1499.00"
   priceCurrency: "USD"
+  url: "https://store.steelcase.com/seating/office-chairs/leap"
   ratingValue: 8.9
   bestRating: 10
 faq:
@@ -47,7 +48,7 @@ Spending $1,800+ on a desk chair is rarely necessary for healthy posture. Betwee
   highlightCol={2}
   caption="Market pricing fluctuates by region (US/UK/CA/AU) and trim configuration."
   rows={[
-    { feature: "Typical Price", values: ["$745–$925", "$899–$999", "$550–$699 (Refurb)", "$549–$649"] },
+    { feature: "Typical Price", values: ["From $935 (New)", "From $1,105 (New)", "$550–$699 Refurb ($1,499+ New)", "$549–$649"] },
     { feature: "Backrest Material", values: ["Frameless Elastomer", "Wave Mesh Suspension", "LiveBack Upholstered", "Cold-Cure Foam"] },
     { feature: "Warranty", values: ["12 Years", "12 Years (New)", "12 Years (Dealer)", "5 Years"] },
     { feature: "Weight Capacity", values: ["350 lbs", "325 lbs", "400 lbs", "290–395 lbs"] },
@@ -61,15 +62,47 @@ Spending $1,800+ on a desk chair is rarely necessary for healthy posture. Betwee
   award="Best Value Under $1,000"
   verdict="Delivers 400-lb commercial durability, LiveBack spine contouring, and a full seat-depth slider at roughly half the price of a brand-new flagship."
   metrics={[
-    { label: "Lumbar & LiveBack", score: 9.3 },
-    { label: "Build Longevity", score: 9.1 },
-    { label: "Breathability", score: 8.1 },
-    { label: "Price-to-Ergonomics", score: 9.5 },
+    { label: "Lumbar & LiveBack", score: 9.3, weight: 35 },
+    { label: "Breathability & Comfort", score: 8.2, weight: 25 },
+    { label: "Build Longevity", score: 9.0, weight: 20 },
+    { label: "Price-to-Ergonomics", score: 9.5, weight: 20 },
   ]}
-  ctaUrl="https://www.steelcase.com/products/office-chairs/leap/"
-  ctaLabel="Explore Steelcase Leap Specifications"
-  merchant="Steelcase"
-  price="From $550 refurb"
+  offerId="steelcase-leap-v2"
+  ctaLabel="View Official Steelcase Leap (New Retail)"
+/>
+
+<div className="flex flex-wrap gap-3">
+  <AffiliateButton
+    offerId="haworth-fern"
+    label="Check Haworth Fern Official"
+    variant="secondary"
+  />
+  <AffiliateButton
+    offerId="herman-miller-sayl"
+    label="Browse Herman Miller Chairs"
+    variant="secondary"
+  />
+</div>
+
+<CustomerReviewsBox
+  product="Steelcase Leap V2 (Certified Refurbished)"
+  consensusSummary="r/OfficeChairs treats the Leap V2 as the safest blind buy thanks to LiveBack flexibility, 4D armrests, and forgiving foam cushions—noting heat retention and fabric maintenance."
+  reviews={[
+    {
+      source: "Reddit · r/OfficeChairs",
+      reviewer: "Blind-buy comparison",
+      sentiment: "Praise",
+      quote: "Leap V2 is widely recommended as the safer blind buy because its flexible shell and upholstered cushion accommodate almost any body shape or sitting habit.",
+      sourceUrl: "https://www.reddit.com/r/OfficeChairs/comments/1krf345/leap_v2_vs_herman_miller_aeron_best_blind_buy/"
+    },
+    {
+      source: "Reddit · r/OfficeChairs",
+      reviewer: "Leap vs Aeron owner",
+      sentiment: "Trade-off",
+      quote: "Older used foam cushions can soften over time, and fabric traps more warmth than mesh—choose a refurbisher that replaces worn seat foam.",
+      sourceUrl: "https://www.reddit.com/r/OfficeChairs/comments/1yomxn2/steelcase_leap_v2_or_herman_miller_aeron_classic/"
+    }
+  ]}
 />
 
 ## How to Decide Quickly

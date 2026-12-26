@@ -25,8 +25,9 @@ verdict: "Buy the Herman Miller Aeron if you sit upright and run warm; buy the S
 productMeta:
   name: "Steelcase Leap V2 vs Herman Miller Aeron Remastered"
   brand: "Steelcase / Herman Miller"
-  price: "1399.00"
+  price: "1499.00"
   priceCurrency: "USD"
+  url: "https://store.steelcase.com/seating/office-chairs/leap"
   ratingValue: 9.3
   bestRating: 10
 faq:
@@ -47,7 +48,7 @@ The **Steelcase Leap V2** and **Herman Miller Aeron Remastered** are the two mos
   highlightCol={1}
   caption="Comparing standard US/CA/UK/AU factory configurations."
   rows={[
-    { feature: "Typical New Price", values: ["$1,100–$1,600+", "$1,500–$2,300+"] },
+    { feature: "Typical New Price", values: ["From $1,499 USD", "From $1,775 USD"] },
     { feature: "Seat Material", values: ["High-density foam + fabric", "8Z Pellicle mesh suspension"] },
     { feature: "Lumbar System", values: ["LiveBack + tension dial", "PostureFit SL pads"] },
     { feature: "Weight Capacity", values: ["400 lbs (181 kg)", "350 lbs (159 kg) Size B/C"] },
@@ -62,15 +63,47 @@ The **Steelcase Leap V2** and **Herman Miller Aeron Remastered** are the two mos
   award="Co-Benchmarks"
   verdict="Narrow victory to Aeron for pure airflow and upright discipline; Leap V2 takes the crown for all-day versatility and value on the refurbished market."
   metrics={[
-    { label: "Aeron Airflow & Posture", score: 9.7 },
-    { label: "Leap Dynamic Flexibility", score: 9.5 },
-    { label: "Leap Value (New/Refurb)", score: 9.2 },
-    { label: "Aeron Resale Liquidity", score: 9.4 },
+    { label: "Posture & Ergonomics", score: 9.5, weight: 35 },
+    { label: "Airflow vs Cushion Feel", score: 9.2, weight: 25 },
+    { label: "12Y Warranty & Resale", score: 9.3, weight: 20 },
+    { label: "Value (New & Refurb)", score: 9.1, weight: 20 },
   ]}
-  ctaUrl="https://store.hermanmiller.com/office-chairs-aeron"
-  ctaLabel="View Herman Miller Aeron Options"
-  merchant="Herman Miller"
-  price="$1,500+"
+  offerId="herman-miller-aeron"
+  ctaLabel="View Herman Miller Aeron Official"
+/>
+
+<AffiliateButton
+  offerId="steelcase-leap-v2"
+  label="Configure Steelcase Leap Official"
+  variant="secondary"
+/>
+
+<CustomerReviewsBox
+  product="Steelcase Leap V2 vs Herman Miller Aeron"
+  consensusSummary="Owners agree neither chair is universally superior: Aeron excels at cool, upright discipline while Leap V2 wins for dynamic movement, 4D armrests, and forgiving cushions."
+  reviews={[
+    {
+      source: "Reddit · r/OfficeChairs",
+      reviewer: "Long-term owner",
+      sentiment: "Mixed",
+      quote: "The Aeron forces great upright posture and never traps heat; the Leap V2 lets you shift, recline, and even tuck a leg under comfortably.",
+      sourceUrl: "https://www.reddit.com/r/OfficeChairs/comments/sb5f6n/herman_miller_aeron_or_steelcase_leap_v2_help_me/"
+    },
+    {
+      source: "Reddit · r/OfficeChairs",
+      reviewer: "Direct comparison",
+      sentiment: "Praise",
+      quote: "Leap V2 earns praise for industry-leading 4D armrests and flexible LiveBack support, while Aeron remains unmatched for airflow and resale liquidity.",
+      sourceUrl: "https://www.reddit.com/r/OfficeChairs/comments/t9j7xo/a_notsoindepth_review_of_the_steelcase_leap_v2_vs/"
+    },
+    {
+      source: "Reddit · r/OfficeChairs",
+      reviewer: "Blind-buy discussion",
+      sentiment: "Trade-off",
+      quote: "Only buy an Aeron blind if you know your exact frame size—otherwise the Leap V2's wider ergonomic fit carries lower return risk.",
+      sourceUrl: "https://www.reddit.com/r/OfficeChairs/comments/1krf345/leap_v2_vs_herman_miller_aeron_best_blind_buy/"
+    }
+  ]}
 />
 
 ## Verdict by Sitting Style

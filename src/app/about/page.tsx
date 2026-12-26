@@ -26,7 +26,16 @@ export default function AboutPage() {
           products on verifiable specs, warranty longevity, and cryptographic
           security audits.
         </p>
-        <h2>How the 10-Point TallyScore Works</h2>
+        <h2 id="scoring-rubric">How the 10-Point TallyScore Works</h2>
+        <p>
+          Every review calculates a reproducible weighted score rather than a
+          subjective gut impression:
+        </p>
+        <pre>
+          <code>
+            TallyScore = (Core Performance × 0.35) + (Build / UX × 0.25) + (Longevity / Recovery × 0.20) + (3-Year Value × 0.20)
+          </code>
+        </pre>
         <table>
           <thead>
             <tr>
@@ -58,6 +67,52 @@ export default function AboutPage() {
             </tr>
           </tbody>
         </table>
+        <h3>TallyScore Verdict Tiers</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Score Range</th>
+              <th>Verdict Tier</th>
+              <th>What It Means for Buyers</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>9.0 – 10.0</strong></td>
+              <td>Benchmark Pick</td>
+              <td>Category leader with proven long-term durability or security audits.</td>
+            </tr>
+            <tr>
+              <td><strong>8.0 – 8.9</strong></td>
+              <td>Strong Contender</td>
+              <td>Excellent fit for specific workflows or budgets with minor trade-offs.</td>
+            </tr>
+            <tr>
+              <td><strong>7.0 – 7.9</strong></td>
+              <td>Solid / Situational</td>
+              <td>Worth considering on sale or for narrow use cases.</td>
+            </tr>
+            <tr>
+              <td><strong>6.0 – 6.9</strong></td>
+              <td>Below Average</td>
+              <td>Noticeable compromises in durability, ergonomics, or pricing value.</td>
+            </tr>
+            <tr>
+              <td><strong>&lt; 6.0</strong></td>
+              <td>Not Recommended</td>
+              <td>Fails key longevity, safety, or total-ownership value thresholds.</td>
+            </tr>
+          </tbody>
+        </table>
+        <h2>Real Owner Consensus Verification</h2>
+        <p>
+          Manufacturer spec sheets rarely mention stiff front seat rims, fabric
+          heat retention, or renewal-price fatigue. Each flagship review pairs
+          official specifications and live brand pricing with attributed
+          feedback from public long-term owner discussions (such as dedicated
+          buyer communities) so both praise and real-world trade-offs stay
+          visible above the fold.
+        </p>
         <h2>Editorial Independence</h2>
         <p>
           Brands cannot pay to raise a TallyScore, preview verdicts before
