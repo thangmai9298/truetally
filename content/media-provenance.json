@@ -1,6 +1,6 @@
 {
   "site": "TrueTally",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "policy": "Track provenance for every real photograph and original lab visual.",
   "assets": [
     {
@@ -29,10 +29,32 @@
       "license": "Original Studio Asset",
       "sourceUrl": "https://truetally.com/guides/used-herman-miller-aeron-inspection-checklist",
       "status": "active"
+    },
+    {
+      "file": "public/images/radar/meeting-the-moment-a-global-fight-for-a-free-internet.jpg",
+      "source": "EFF Deeplinks",
+      "title": "Meeting the Moment: A Global Fight for a Free Internet",
+      "attribution": "Editorial reference image via EFF Deeplinks (https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet)",
+      "license": "Third-Party Editorial Reference — Review Before Commercial Ad Scaling",
+      "licenseStatus": "editorial-reference-review",
+      "sourceUrl": "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet",
+      "sourceArticleUrl": "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet",
+      "sourceImageUrl": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_international.jpg",
+      "sourcePublisher": "EFF Deeplinks",
+      "downloadedAt": "2026-12-26",
+      "status": "active"
     }
   ],
   "recommendedSources": [
-    { "name": "Wikimedia Commons API", "apiUrl": "https://commons.wikimedia.org/w/api.php", "license": "CC-BY / CC-BY-SA / Public Domain" },
-    { "name": "Openverse Commercial API", "apiUrl": "https://api.openverse.org/v1/images/", "license": "CC0 / CC-BY Commercial (OAuth recommended)" }
+    {
+      "name": "Wikimedia Commons API",
+      "apiUrl": "https://commons.wikimedia.org/w/api.php",
+      "license": "CC-BY / CC-BY-SA / Public Domain"
+    },
+    {
+      "name": "Openverse Commercial API",
+      "apiUrl": "https://api.openverse.org/v1/images/",
+      "license": "CC0 / CC-BY Commercial (OAuth recommended)"
+    }
   ]
 }

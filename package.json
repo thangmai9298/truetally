@@ -13,6 +13,7 @@
     "validate": "node scripts/validate-content.mjs",
     "media:commons": "node scripts/fetch-wikimedia-specs.mjs --dry-run",
     "radar:scan": "node scripts/scan-daily-radar.mjs",
+    "radar:prep": "node scripts/prepare-radar-publish.mjs",
     "radar:check": "node scripts/scan-daily-radar.mjs --dry-run",
     "verify": "npm run validate && npm run radar:check && npm run typecheck && npm run build"
   },

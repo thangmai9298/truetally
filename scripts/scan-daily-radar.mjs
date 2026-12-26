@@ -11,6 +11,12 @@ const SITE_CONFIG = {
   forbiddenTerms: ["ochre" + "paper", "solis" + "mode"],
   silos: ["reviews", "best", "versus", "guides"],
   defaultSilo: "guides",
+  directFeeds: [
+    { name: "The Verge Reviews", url: "https://www.theverge.com/rss/reviews/index.xml" },
+    { name: "Ars Technica", url: "https://arstechnica.com/feed/" },
+    { name: "Lifehacker", url: "https://lifehacker.com/rss" },
+    { name: "EFF Deeplinks", url: "https://www.eff.org/rss/updates.xml" },
+  ],
   googleNewsQueries: [
     "ergonomic office chair Herman Miller OR Steelcase",
     "password manager 1Password OR Bitwarden",
@@ -38,7 +44,6 @@ const SITE_CONFIG = {
     "keyboard",
     "review",
     "comparison",
-    "vs",
     "worth it",
     "warranty",
     "durable",
@@ -52,6 +57,12 @@ const SITE_CONFIG = {
     "aeron",
     "leap",
     "gesture",
+    "hardware",
+    "router",
+    "encryption",
+    "headphone",
+    "headphones",
+    "gadget",
   ],
   siloRules: [
     {
@@ -68,7 +79,7 @@ const SITE_CONFIG = {
     },
     {
       silo: "reviews",
-      keywords: ["review", "worth it", "teardown", "tested", "warranty", "used", "refurbished"],
+      keywords: ["review", "worth it", "teardown", "tested", "warranty", "used", "refurbished", "hands-on"],
       angle: (title) =>
         `Rewrite "${shortTitle(title)}" as a scored hands-on review highlighting failure points, real-world longevity, and dealbreakers.`,
     },
@@ -142,16 +153,130 @@ function decodeEntities(str) {
     .trim();
 }
 
-function extractTag(block, tagName) {
+function extractRawTag(block, tagName) {
   const escaped = escapeRegex(tagName);
   const re = new RegExp(`<${escaped}(?:\\s[^>]*)?>([\\s\\S]*?)<\\/${escaped}>`, "i");
   const m = block.match(re);
+  return m ? m[1] : "";
+}
+
+function extractTag(block, tagName) {
+  return decodeEntities(extractRawTag(block, tagName));
+}
+
+function extractLinkAttr(block) {
+  const alt = block.match(/<link[^>]*rel=["']alternate["'][^>]*href=["']([^"']+)["'][^>]*\/?>/i);
+  if (alt) return decodeEntities(alt[1]);
+  const m = block.match(/<link[^>]*href=["']([^"']+)["'][^>]*\/?>/i);
   return m ? decodeEntities(m[1]) : "";
 }
 
 function parseXmlBlocks(xml, tagName) {
   const re = new RegExp(`<${tagName}(?:\\s[^>]*)?>([\\s\\S]*?)<\\/${tagName}>`, "gi");
   return [...xml.matchAll(re)].map((m) => m[1]);
+}
+
+function isUsableImageUrl(url) {
+  if (!url || !/^https?:\/\//i.test(url)) return false;
+  const lower = url.toLowerCase();
+  const skip = ["pixel", "gravatar", "emoji", "feedburner", "scorecardresearch", "1x1", "spacer", "badge", ".svg", "doubleclick", "analytics"];
+  if (skip.some((s) => lower.includes(s))) return false;
+  return true;
+}
+
+function extractImageUrl(block) {
+  const mediaMatches = [...block.matchAll(/<media:content\b([^>]*)\/?>/gi)];
+  if (mediaMatches.length > 0) {
+    let bestUrl = null;
+    let bestWidth = -1;
+    for (const m of mediaMatches) {
+      const attrs = m[1] || "";
+      const urlM = attrs.match(/\burl=["']([^"']+)["']/i);
+      if (!urlM) continue;
+      const url = decodeEntities(urlM[1]);
+      if (!isUsableImageUrl(url)) continue;
+      const isImg = /medium=["']image["']/i.test(attrs) || /type=["']image\//i.test(attrs) || /\.(jpe?g|png|webp|gif)(\?|$)/i.test(url);
+      if (!isImg && /video/i.test(attrs)) continue;
+      const wM = attrs.match(/\bwidth=["'](\d+)["']/i);
+      const width = wM ? parseInt(wM[1], 10) : 0;
+      if (width > bestWidth) {
+        bestWidth = width;
+        bestUrl = url;
+      }
+    }
+    if (bestUrl) return bestUrl;
+  }
+
+  for (const m of block.matchAll(/<enclosure\b([^>]*)\/?>/gi)) {
+    const attrs = m[1] || "";
+    if (!/type=["']image\//i.test(attrs)) continue;
+    const urlM = attrs.match(/\burl=["']([^"']+)["']/i);
+    if (urlM) {
+      const url = decodeEntities(urlM[1]);
+      if (isUsableImageUrl(url)) return url;
+    }
+  }
+
+  const thumbM = block.match(/<media:thumbnail\b[^>]*\burl=["']([^"']+)["'][^>]*\/?>/i);
+  if (thumbM) {
+    const url = decodeEntities(thumbM[1]);
+    if (isUsableImageUrl(url)) return url;
+  }
+
+  const htPic = extractTag(block, "ht:picture");
+  if (isUsableImageUrl(htPic)) return htPic;
+
+  const htmlSources = [
+    extractRawTag(block, "content:encoded"),
+    extractRawTag(block, "content"),
+    extractRawTag(block, "description"),
+    extractRawTag(block, "summary"),
+  ];
+  for (const rawHtml of htmlSources) {
+    if (!rawHtml) continue;
+    const decoded = rawHtml
+      .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
+      .replace(/&lt;/g, "<")
+      .replace(/&gt;/g, ">")
+      .replace(/&quot;/g, '"')
+      .replace(/&#39;/g, "'")
+      .replace(/&amp;/g, "&");
+    for (const imgM of decoded.matchAll(/<img\b[^>]*\bsrc=["'](https?:\/\/[^"']+)["'][^>]*>/gi)) {
+      const url = imgM[1].trim();
+      if (isUsableImageUrl(url)) return url;
+    }
+  }
+
+  return null;
+}
+
+function extractPlainSummary(block) {
+  const candidates = [
+    extractRawTag(block, "description"),
+    extractRawTag(block, "summary"),
+    extractRawTag(block, "content:encoded"),
+  ];
+  for (const raw of candidates) {
+    if (!raw) continue;
+    const text = decodeEntities(
+      raw
+        .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
+        .replace(/<[^>]+>/g, " ")
+    );
+    const cleaned = text.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+    if (cleaned.length >= 25) {
+      return cleaned.length > 220 ? cleaned.slice(0, 217).trimEnd() + "…" : cleaned;
+    }
+  }
+  return null;
+}
+
+function getDomain(url) {
+  try {
+    return new URL(url).hostname.replace(/^www\./, "");
+  } catch {
+    return null;
+  }
 }
 
 function sleep(ms) {
@@ -262,20 +387,112 @@ function recencyBonus(isoDate) {
   return 0;
 }
 
-async function fetchText(url, extraHeaders = {}) {
+async function fetchText(url, timeoutMs = 12000, extraHeaders = {}) {
   const res = await fetch(url, {
     headers: {
       "User-Agent": SITE_CONFIG.userAgent,
-      Accept: "application/json, application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
+      Accept: "application/rss+xml, application/atom+xml, application/xml, text/xml, application/json;q=0.9, text/html;q=0.8, */*;q=0.7",
       "Accept-Language": "en-US,en;q=0.9",
       ...extraHeaders,
     },
-    signal: AbortSignal.timeout(12000),
+    signal: AbortSignal.timeout(timeoutMs),
   });
   if (!res.ok) {
     throw new Error(`HTTP ${res.status} ${res.statusText} for ${url}`);
   }
   return res.text();
+}
+
+async function fetchOgImage(articleUrl) {
+  if (!articleUrl || articleUrl.includes("news.google.com")) return null;
+  try {
+    const html = await fetchText(articleUrl, 8000, { Accept: "text/html,application/xhtml+xml;q=0.9" });
+    const slice = html.slice(0, 65000);
+    if (/cf-challenge|verify you are human|captcha/i.test(slice)) return null;
+    const og =
+      slice.match(/<meta[^>]*property=["']og:image["'][^>]*content=["']([^"']+)["']/i) ||
+      slice.match(/<meta[^>]*content=["']([^"']+)["'][^>]*property=["']og:image["']/i) ||
+      slice.match(/<meta[^>]*name=["']twitter:image(?::src)?["'][^>]*content=["']([^"']+)["']/i);
+    if (og) {
+      const candidate = decodeEntities(og[1]);
+      if (isUsableImageUrl(candidate)) return candidate;
+    }
+  } catch {
+    return null;
+  }
+  return null;
+}
+
+async function scanDirectFeeds() {
+  const collected = [];
+  const errors = [];
+  for (const feed of SITE_CONFIG.directFeeds) {
+    try {
+      const xml = await fetchText(feed.url, 12000);
+      const isAtom = /<feed[\s>]/i.test(xml) && !/<item[\s>]/i.test(xml);
+      const blocks = parseXmlBlocks(xml, isAtom ? "entry" : "item");
+      const items = [];
+      for (const block of blocks.slice(0, 8)) {
+        const rawTitle = extractTag(block, "title");
+        const link = isAtom ? extractLinkAttr(block) || extractTag(block, "id") : extractTag(block, "link") || extractLinkAttr(block);
+        const pubDateRaw = extractTag(block, "pubDate") || extractTag(block, "published") || extractTag(block, "updated");
+        if (!rawTitle || !link || !/^https?:\/\//i.test(link)) continue;
+
+        const cleanTitle = sanitizeText(rawTitle);
+        const summary = extractPlainSummary(block);
+        let imageUrl = extractImageUrl(block);
+        const publishedAt = pubDateRaw && !Number.isNaN(Date.parse(pubDateRaw))
+          ? new Date(pubDateRaw).toISOString()
+          : new Date().toISOString();
+        const matches = findNicheMatches(`${cleanTitle} ${summary || ""}`);
+        const relevance = matches.length > 0 ? "niche-match" : "macro-trend";
+        const hotScore = Math.min(98, (matches.length > 0 ? 72 : 55) + recencyBonus(publishedAt) + (imageUrl ? 8 : 0) + Math.min(10, matches.length * 3));
+        const routed = routeToSilo(`${cleanTitle} ${summary || ""}`, relevance);
+
+        items.push({
+          id: makeId("press", link),
+          title: cleanTitle,
+          url: normalizeUrl(link),
+          source: "direct-rss",
+          sourceLabel: feed.name,
+          publishedAt,
+          hotScore,
+          engagement: {
+            metric: `${feed.name}${imageUrl ? " · Image ready" : ""}`,
+            upvotes: null,
+            comments: null,
+            approxTraffic: null,
+          },
+          relevance,
+          suggestedSilo: routed.silo,
+          rewriteAngle: routed.angle,
+          keywords: buildKeywords(cleanTitle, matches, ["benchmark"]),
+          imageUrl,
+          imageSourceDomain: imageUrl ? getDomain(imageUrl) : null,
+          summary,
+        });
+      }
+
+      let ogTries = 0;
+      for (const item of items) {
+        if (!item.imageUrl && ogTries < 2) {
+          ogTries += 1;
+          const og = await fetchOgImage(item.url);
+          if (og) {
+            item.imageUrl = og;
+            item.imageSourceDomain = getDomain(og);
+            item.engagement.metric = `${feed.name} · Image ready`;
+            item.hotScore = Math.min(98, item.hotScore + 6);
+          }
+        }
+      }
+
+      collected.push(...items);
+    } catch (err) {
+      errors.push(`${feed.name}: ${err.message}`);
+    }
+  }
+  return { items: collected, ok: collected.length > 0, fetched: collected.length, errors };
 }
 
 async function fetchGoogleNewsQuery(query, extraFilter = "when:30d") {
@@ -302,6 +519,7 @@ async function scanGoogleNews() {
         if (!rawTitle || !link) continue;
 
         const cleanTitle = sanitizeText(rawTitle.replace(/\s+-\s+[^-]+$/, "").trim() || rawTitle);
+        const imageUrl = extractImageUrl(block);
         const publishedAt = pubDateRaw && !Number.isNaN(Date.parse(pubDateRaw))
           ? new Date(pubDateRaw).toISOString()
           : new Date().toISOString();
@@ -329,6 +547,9 @@ async function scanGoogleNews() {
           suggestedSilo: routed.silo,
           rewriteAngle: routed.angle,
           keywords: buildKeywords(cleanTitle, matches, ["benchmark"]),
+          imageUrl,
+          imageSourceDomain: imageUrl ? getDomain(imageUrl) : null,
+          summary: null,
         });
       }
     } catch (err) {
@@ -352,6 +573,7 @@ async function scanGoogleTrends() {
         const pubDateRaw = extractTag(block, "pubDate");
         const newsTitle = sanitizeText(extractTag(block, "ht:news_item_title"));
         const newsUrl = extractTag(block, "ht:news_item_url") || extractTag(block, "link");
+        const imageUrl = extractImageUrl(block);
         if (!trendTitle || !newsUrl) continue;
 
         const publishedAt = pubDateRaw && !Number.isNaN(Date.parse(pubDateRaw))
@@ -386,6 +608,9 @@ async function scanGoogleTrends() {
           suggestedSilo: routed.silo,
           rewriteAngle: routed.angle,
           keywords: buildKeywords(combinedText, matches, [geo.toLowerCase(), "trend"]),
+          imageUrl,
+          imageSourceDomain: imageUrl ? getDomain(imageUrl) : null,
+          summary: newsTitle || null,
         });
       }
     } catch (err) {
@@ -413,6 +638,13 @@ async function fetchSubredditJson(sub, timeframe) {
         ? `https://www.reddit.com${p.permalink}`
         : `https://www.reddit.com/r/${sub}`;
       const cleanTitle = sanitizeText(p.title);
+      const previewUrl = p.preview?.images?.[0]?.source?.url
+        ? decodeEntities(p.preview.images[0].source.url)
+        : null;
+      const directImg = /\.(jpe?g|png|webp)(\?|$)/i.test(p.url_overridden_by_dest || "")
+        ? p.url_overridden_by_dest
+        : null;
+      const imageUrl = isUsableImageUrl(directImg) ? directImg : isUsableImageUrl(previewUrl) ? previewUrl : null;
       const matches = findNicheMatches(cleanTitle);
       const hotScore = Math.min(
         100,
@@ -437,6 +669,9 @@ async function fetchSubredditJson(sub, timeframe) {
         suggestedSilo: routed.silo,
         rewriteAngle: routed.angle,
         keywords: buildKeywords(cleanTitle, matches, [sub.toLowerCase()]),
+        imageUrl,
+        imageSourceDomain: imageUrl ? getDomain(imageUrl) : null,
+        summary: p.selftext ? shortTitle(p.selftext, 200) : null,
       };
     });
 }
@@ -485,6 +720,9 @@ async function fetchSubredditViaGoogleNews(sub) {
         suggestedSilo: routed.silo,
         rewriteAngle: routed.angle,
         keywords: buildKeywords(cleanTitle, matches, [sub.toLowerCase()]),
+        imageUrl: null,
+        imageSourceDomain: null,
+        summary: null,
       };
     })
     .filter(Boolean);
@@ -549,6 +787,12 @@ function dedupeItems(items) {
 }
 
 function selectBalanced(items) {
+  const direct = dedupeItems(items.filter((i) => i.source === "direct-rss")).sort((a, b) => {
+    const aImg = a.imageUrl ? 1 : 0;
+    const bImg = b.imageUrl ? 1 : 0;
+    if (aImg !== bImg) return bImg - aImg;
+    return b.hotScore - a.hotScore;
+  });
   const reddit = dedupeItems(items.filter((i) => i.source === "reddit")).sort((a, b) => b.hotScore - a.hotScore);
   const gnews = dedupeItems(items.filter((i) => i.source === "google-news")).sort((a, b) => {
     if (a.relevance !== b.relevance) return a.relevance === "niche-match" ? -1 : 1;
@@ -557,16 +801,16 @@ function selectBalanced(items) {
   const gtrendsAll = dedupeItems(items.filter((i) => i.source === "google-trends"));
   const gtrendsNiche = gtrendsAll.filter((i) => i.relevance === "niche-match").sort((a, b) => b.hotScore - a.hotScore);
   const gtrendsMacro = gtrendsAll.filter((i) => i.relevance === "macro-trend").sort((a, b) => b.hotScore - a.hotScore);
-
-  const gtrendsPicked = [...gtrendsNiche.slice(0, 4), ...gtrendsMacro.slice(0, Math.max(0, 2 - gtrendsNiche.length))];
+  const gtrendsPicked = [...gtrendsNiche.slice(0, 3), ...gtrendsMacro.slice(0, Math.max(0, 2 - gtrendsNiche.length))];
 
   const picked = [
-    ...reddit.slice(0, 10),
-    ...gnews.slice(0, 6),
+    ...direct.slice(0, 8),
+    ...reddit.slice(0, 8),
+    ...gnews.slice(0, 5),
     ...gtrendsPicked,
   ];
 
-  return dedupeItems(picked).sort((a, b) => b.hotScore - a.hotScore).slice(0, 20);
+  return dedupeItems(picked).sort((a, b) => b.hotScore - a.hotScore).slice(0, 24);
 }
 
 function buildMarkdownBrief(feed) {
@@ -574,25 +818,26 @@ function buildMarkdownBrief(feed) {
     `# ${feed.site} Daily Radar — ${feed.date}`,
     "",
     `- **Scanned At:** ${feed.scannedAt} (${feed.timezone})`,
-    `- **Total Curated Leads:** ${feed.summary.total} (Reddit: ${feed.summary.bySource.reddit}, Google News: ${feed.summary.bySource["google-news"]}, Google Trends: ${feed.summary.bySource["google-trends"]})`,
-    `- **Direct Niche Matches:** ${feed.summary.nicheMatches}`,
+    `- **Total Curated Leads:** ${feed.summary.total} (Direct Press: ${feed.summary.bySource["direct-rss"]}, Reddit: ${feed.summary.bySource.reddit}, Google News: ${feed.summary.bySource["google-news"]}, Google Trends: ${feed.summary.bySource["google-trends"]})`,
+    `- **Leads With Source Images:** ${feed.summary.withImages} · **Direct Niche Matches:** ${feed.summary.nicheMatches}`,
     `- **Reddit Feed Mode:** ${feed.sources.reddit.mode || "n/a"}`,
-    `- **Compliance:** Headlines, metrics, links & rewrite angles only — zero full-article scraping, zero cross-site links.`,
+    `- **Compliance:** Headlines, short RSS summaries, metrics, source image URLs & rewrite angles only — zero full-article copying, zero cross-site links.`,
     "",
     "## Top Leads Table",
     "",
-    "| Score | Source | Headline | Engagement | Target Silo | Relevance |",
+    "| Score | Source | Headline | Image | Target Silo | Relevance |",
     "| --- | --- | --- | --- | --- | --- |",
   ];
 
   for (const item of feed.items) {
     const safeTitle = item.title.replace(/\|/g, "/");
     lines.push(
-      `| ${item.hotScore}/100 | ${item.sourceLabel} | [${safeTitle}](${item.url}) | ${item.engagement.metric} | \`/${item.suggestedSilo}\` | ${item.relevance} |`
+      `| ${item.hotScore}/100 | ${item.sourceLabel} | [${safeTitle}](${item.url}) | ${item.imageUrl ? "Yes" : "—"} | \`/${item.suggestedSilo}\` | ${item.relevance} |`
     );
   }
 
   const groups = [
+    { key: "direct-rss", heading: "Direct Press Feeds (With Source Images)" },
     { key: "reddit", heading: "Reddit Community Discussions" },
     { key: "google-news", heading: "Google News Industry Headlines" },
     { key: "google-trends", heading: "Google Trends Rising Queries" },
@@ -608,6 +853,8 @@ function buildMarkdownBrief(feed) {
         `- **Score:** ${item.hotScore}/100 · **Source:** ${item.sourceLabel} · **Metric:** ${item.engagement.metric}`,
         `- **Published:** ${item.publishedAt} · **Suggested Silo:** \`/${item.suggestedSilo}\` · **Relevance:** ${item.relevance}`,
         `- **Source Link:** ${item.url}`,
+        ...(item.imageUrl ? [`- **Source Image:** ${item.imageUrl}`] : []),
+        ...(item.summary ? [`- **RSS Snippet:** ${item.summary}`] : []),
         `- **Rewrite Angle:** ${item.rewriteAngle}`,
         `- **Keywords:** ${item.keywords.map((k) => `\`${k}\``).join(", ")}`,
         ""
@@ -691,7 +938,7 @@ function runDryRun() {
     process.exit(1);
   }
   console.log(
-    `[${SITE_CONFIG.name}] radar:check PASSED: ${data.items.length} leads (${data.date}), zero cross-site links.`
+    `[${SITE_CONFIG.name}] radar:check PASSED: ${data.items.length} leads (${data.date}), ${data.summary?.withImages ?? 0} with images, zero cross-site links.`
   );
 }
 
@@ -705,18 +952,19 @@ async function main() {
   const scannedAt = getIsoInTz(SITE_CONFIG.timezone);
 
   console.log(`[${SITE_CONFIG.name}] Scanning daily radar sources (${today})...`);
-  const [gnews, gtrends, reddit] = await Promise.all([
+  const [direct, gnews, gtrends, reddit] = await Promise.all([
+    scanDirectFeeds(),
     scanGoogleNews(),
     scanGoogleTrends(),
     scanReddit(),
   ]);
 
-  const allItems = [...reddit.items, ...gnews.items, ...gtrends.items];
+  const allItems = [...direct.items, ...reddit.items, ...gnews.items, ...gtrends.items];
   const selected = selectBalanced(allItems);
 
   if (selected.length === 0) {
-    console.error(`[${SITE_CONFIG.name}] radar:scan FAILED: 0 items collected from all 3 sources.`);
-    console.error({ gnews: gnews.errors, gtrends: gtrends.errors, reddit: reddit.errors });
+    console.error(`[${SITE_CONFIG.name}] radar:scan FAILED: 0 items collected from all sources.`);
+    console.error({ direct: direct.errors, gnews: gnews.errors, gtrends: gtrends.errors, reddit: reddit.errors });
     process.exit(1);
   }
 
@@ -729,13 +977,16 @@ async function main() {
     summary: {
       total: selected.length,
       bySource: {
+        "direct-rss": selected.filter((i) => i.source === "direct-rss").length,
         reddit: selected.filter((i) => i.source === "reddit").length,
         "google-news": selected.filter((i) => i.source === "google-news").length,
         "google-trends": selected.filter((i) => i.source === "google-trends").length,
       },
       nicheMatches: selected.filter((i) => i.relevance === "niche-match").length,
+      withImages: selected.filter((i) => Boolean(i.imageUrl)).length,
     },
     sources: {
+      "direct-rss": { ok: direct.ok, fetched: direct.fetched, errors: direct.errors },
       reddit: { ok: reddit.ok, fetched: reddit.fetched, mode: reddit.mode, errors: reddit.errors },
       "google-news": { ok: gnews.ok, fetched: gnews.fetched, errors: gnews.errors },
       "google-trends": { ok: gtrends.ok, fetched: gtrends.fetched, errors: gtrends.errors },
@@ -749,10 +1000,10 @@ async function main() {
   fs.writeFileSync(mdPath, buildMarkdownBrief(feed), "utf8");
 
   console.log(
-    `[${SITE_CONFIG.name}] Saved ${selected.length} leads -> ${LATEST_JSON} & ${mdPath}`
+    `[${SITE_CONFIG.name}] Saved ${selected.length} leads (${feed.summary.withImages} with images) -> ${LATEST_JSON} & ${mdPath}`
   );
   console.log(
-    `  Reddit: ${feed.summary.bySource.reddit} (${reddit.mode}) | Google News: ${feed.summary.bySource["google-news"]} | Google Trends: ${feed.summary.bySource["google-trends"]}`
+    `  Direct Press: ${feed.summary.bySource["direct-rss"]} | Reddit: ${feed.summary.bySource.reddit} (${reddit.mode}) | Google News: ${feed.summary.bySource["google-news"]} | Google Trends: ${feed.summary.bySource["google-trends"]}`
   );
 }
 

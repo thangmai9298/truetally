@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 
-export type RadarSource = "reddit" | "google-news" | "google-trends";
+export type RadarSource = "direct-rss" | "reddit" | "google-news" | "google-trends";
 
 export interface RadarItem {
   id: string;
@@ -21,6 +21,9 @@ export interface RadarItem {
   suggestedSilo: string;
   rewriteAngle: string;
   keywords: string[];
+  imageUrl?: string | null;
+  imageSourceDomain?: string | null;
+  summary?: string | null;
 }
 
 export interface RadarFeedData {
@@ -32,13 +35,16 @@ export interface RadarFeedData {
   summary: {
     total: number;
     bySource: {
+      "direct-rss"?: number;
       reddit: number;
       "google-news": number;
       "google-trends": number;
     };
     nicheMatches: number;
+    withImages?: number;
   };
   sources: {
+    "direct-rss"?: { ok: boolean; fetched: number; errors?: string[] };
     reddit: { ok: boolean; fetched: number; mode?: string; errors?: string[] };
     "google-news": { ok: boolean; fetched: number; errors?: string[] };
     "google-trends": { ok: boolean; fetched: number; errors?: string[] };

@@ -42,22 +42,26 @@ export default function RadarPage() {
         </p>
 
         {feed && (
-          <div className="mt-8 grid gap-4 border-t border-ash pt-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-8 grid gap-4 border-t border-ash pt-6 sm:grid-cols-2 lg:grid-cols-5">
             <div>
               <p className="text-[12px] uppercase tracking-[0.05em] text-smoke">Total Leads</p>
               <p className="mt-1 font-display text-[30px] text-ink-black tabular-nums">{feed.summary.total}</p>
+            </div>
+            <div>
+              <p className="text-[12px] uppercase tracking-[0.05em] text-smoke">Direct Press</p>
+              <p className="mt-1 font-display text-[30px] text-ink-black tabular-nums">{feed.summary.bySource["direct-rss"] ?? 0}</p>
+            </div>
+            <div>
+              <p className="text-[12px] uppercase tracking-[0.05em] text-smoke">With Images</p>
+              <p className="mt-1 font-display text-[30px] text-ink-black tabular-nums">{feed.summary.withImages ?? 0}</p>
             </div>
             <div>
               <p className="text-[12px] uppercase tracking-[0.05em] text-smoke">Reddit Viral</p>
               <p className="mt-1 font-display text-[30px] text-ink-black tabular-nums">{feed.summary.bySource.reddit}</p>
             </div>
             <div>
-              <p className="text-[12px] uppercase tracking-[0.05em] text-smoke">Google News</p>
-              <p className="mt-1 font-display text-[30px] text-ink-black tabular-nums">{feed.summary.bySource["google-news"]}</p>
-            </div>
-            <div>
-              <p className="text-[12px] uppercase tracking-[0.05em] text-smoke">Google Trends</p>
-              <p className="mt-1 font-display text-[30px] text-ink-black tabular-nums">{feed.summary.bySource["google-trends"]}</p>
+              <p className="text-[12px] uppercase tracking-[0.05em] text-smoke">News + Trends</p>
+              <p className="mt-1 font-display text-[30px] text-ink-black tabular-nums">{feed.summary.bySource["google-news"] + feed.summary.bySource["google-trends"]}</p>
             </div>
           </div>
         )}
