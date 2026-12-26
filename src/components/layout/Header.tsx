@@ -141,12 +141,6 @@ export function Header({ entries = [] }: { entries?: CatalogSearchEntry[] }) {
         >
           Standards
         </Link>
-        <Link
-          href="/radar"
-          className="whitespace-nowrap text-[14px] font-normal tracking-[0.009em] text-ink-black hover:underline hover:underline-offset-4"
-        >
-          Daily Radar
-        </Link>
       </nav>
     </header>
   );

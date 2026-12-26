@@ -36,6 +36,7 @@ export default function HomePage() {
     featuredImageAlt:
       article.frontmatter.featuredImageAlt || article.frontmatter.title,
     tallyScore: article.frontmatter.tallyScore,
+    updatedAt: article.frontmatter.updatedAt,
     updatedAtLabel: formatDisplayDate(article.frontmatter.updatedAt),
   }));
 

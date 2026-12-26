@@ -49,11 +49,6 @@ export function Footer() {
             </h2>
             <ul className="mt-4 space-y-2.5 text-[14px]">
               <li>
-                <Link href="/radar" className="text-charcoal hover:text-ink-black hover:underline">
-                  Daily Radar
-                </Link>
-              </li>
-              <li>
                 <Link href="/about" className="text-charcoal hover:text-ink-black hover:underline">
                   Scoring Methodology
                 </Link>
