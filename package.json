@@ -16,7 +16,8 @@
     "radar:scan": "node scripts/scan-daily-radar.mjs",
     "radar:prep": "node scripts/prepare-radar-publish.mjs",
     "radar:check": "node scripts/scan-daily-radar.mjs --dry-run",
-    "verify": "npm run validate && npm run radar:check && npm run typecheck && npm run build"
+    "verify:export": "node scripts/verify-static-invariants.mjs",
+    "verify": "npm run validate && npm run radar:check && npm run typecheck && STATIC_EXPORT=true npm run build && npm run verify:export"
   },
   "dependencies": {
     "@fontsource/ibm-plex-mono": "^5.2.5",
