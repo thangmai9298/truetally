@@ -1,8 +1,8 @@
 {
   "site": "TrueTally",
   "domain": "truetally.com",
-  "date": "2026-12-26",
-  "scannedAt": "2026-12-26T11:38:40+07:00",
+  "date": "2026-12-27",
+  "scannedAt": "2026-12-27T13:53:41+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
     "total": 23,
@@ -12,7 +12,7 @@
       "google-news": 5,
       "google-trends": 2
     },
-    "nicheMatches": 21,
+    "nicheMatches": 22,
     "withImages": 10
   },
   "sources": {
@@ -23,10 +23,9 @@
     },
     "reddit": {
       "ok": true,
-      "fetched": 12,
+      "fetched": 18,
       "mode": "google-index",
       "errors": [
-        "r/BuyItForLife: direct(HTTP 403 Blocked for https://www.reddit.com/r/BuyItForLife/top.json?t=day&limit=10&raw_json=1) / index(0 results)",
         "r/personalfinance: direct(HTTP 403 Blocked for https://www.reddit.com/r/personalfinance/top.json?t=day&limit=10&raw_json=1) / index(0 results)"
       ]
     },
@@ -42,34 +41,6 @@
     }
   },
   "items": [
-    {
-      "id": "press-59cb0a8965e8",
-      "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
-      "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
-      "source": "direct-rss",
-      "sourceLabel": "The Verge Reviews",
-      "publishedAt": "2026-12-23T13:30:00.000Z",
-      "hotScore": 98,
-      "engagement": {
-        "metric": "The Verge Reviews · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "reviews",
-      "rewriteAngle": "Rewrite \"I tested five of the latest MacBook Neo competitors — they’re surprisin…\" as a scored hands-on review highlighting failure points, real-world longevity, and dealbreakers.",
-      "keywords": [
-        "tested",
-        "laptop",
-        "benchmark",
-        "five",
-        "latest"
-      ],
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268928_MacBook_Neo_competitors_late2026_HP_Asus_Acer_Lenovo_Dell_ADiBenedetto_0002.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "imageSourceDomain": "platform.theverge.com",
-      "summary": "Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of them are actually good! When the Neo landed in March, the Windows laptops in its price ra…"
-    },
     {
       "id": "press-b8baa65d8a79",
       "title": "The Best VPN and Security Gifts You Can Buy for Someone Who Values Privacy",
@@ -99,12 +70,12 @@
       "summary": "From VPN codes to physical 2FA keys, these privacy tools make for great gifts."
     },
     {
-      "id": "press-928e2b992fcd",
-      "title": "Meeting the Moment: A Global Fight for a Free Internet",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet",
+      "id": "press-8c12046f3fab",
+      "title": "Meeting the Moment: Reclaiming Control of Your Data",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy",
       "source": "direct-rss",
       "sourceLabel": "EFF Deeplinks",
-      "publishedAt": "2026-12-25T17:01:59.000Z",
+      "publishedAt": "2026-12-26T13:46:05.000Z",
       "hotScore": 98,
       "engagement": {
         "metric": "EFF Deeplinks · Image ready",
@@ -114,17 +85,45 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "guides",
-      "rewriteAngle": "Distill \"Meeting the Moment: A Global Fight for a Free Internet The internet is…\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
+      "rewriteAngle": "Distill \"Meeting the Moment: Reclaiming Control of Your Data We know that managi…\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
       "keywords": [
         "privacy",
         "benchmark",
         "meeting",
         "moment",
-        "global"
+        "reclaiming"
       ],
-      "imageUrl": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_international.jpg",
+      "imageUrl": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_privacy.jpg",
       "imageSourceDomain": "eff.org",
-      "summary": "The internet is global, and so is EFF’s work defending people’s rights in the digital age. Free speech and digital privacy aren’t regional perks. They are fundamental rights. Whether you’re a teenager in Sydney, a blo…"
+      "summary": "We know that managing your privacy can feel overwhelming in a world where companies are hungry for every scrap of your information. And the truth is you shouldn’t have to work so hard to protect it on your own. That’s…"
+    },
+    {
+      "id": "press-59cb0a8965e8",
+      "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
+      "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
+      "source": "direct-rss",
+      "sourceLabel": "The Verge Reviews",
+      "publishedAt": "2026-12-23T13:30:00.000Z",
+      "hotScore": 95,
+      "engagement": {
+        "metric": "The Verge Reviews · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "reviews",
+      "rewriteAngle": "Rewrite \"I tested five of the latest MacBook Neo competitors — they’re surprisin…\" as a scored hands-on review highlighting failure points, real-world longevity, and dealbreakers.",
+      "keywords": [
+        "tested",
+        "laptop",
+        "benchmark",
+        "five",
+        "latest"
+      ],
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268928_MacBook_Neo_competitors_late2026_HP_Asus_Acer_Lenovo_Dell_ADiBenedetto_0002.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "imageSourceDomain": "platform.theverge.com",
+      "summary": "Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of them are actually good! When the Neo landed in March, the Windows laptops in its price ra…"
     },
     {
       "id": "press-b674bae6cf69",
@@ -155,13 +154,41 @@
       "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself."
     },
     {
+      "id": "press-928e2b992fcd",
+      "title": "Meeting the Moment: A Global Fight for a Free Internet",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet",
+      "source": "direct-rss",
+      "sourceLabel": "EFF Deeplinks",
+      "publishedAt": "2026-12-25T17:01:59.000Z",
+      "hotScore": 95,
+      "engagement": {
+        "metric": "EFF Deeplinks · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Distill \"Meeting the Moment: A Global Fight for a Free Internet The internet is…\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
+      "keywords": [
+        "privacy",
+        "benchmark",
+        "meeting",
+        "moment",
+        "global"
+      ],
+      "imageUrl": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_international.jpg",
+      "imageSourceDomain": "eff.org",
+      "summary": "The internet is global, and so is EFF’s work defending people’s rights in the digital age. Free speech and digital privacy aren’t regional perks. They are fundamental rights. Whether you’re a teenager in Sydney, a blo…"
+    },
+    {
       "id": "press-353fa4bd54d1",
       "title": "Meeting the Moment: A Secure Internet Is a Free Internet",
       "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet",
       "source": "direct-rss",
       "sourceLabel": "EFF Deeplinks",
       "publishedAt": "2026-12-23T17:50:27.000Z",
-      "hotScore": 95,
+      "hotScore": 92,
       "engagement": {
         "metric": "EFF Deeplinks · Image ready",
         "upvotes": null,
@@ -209,34 +236,6 @@
       "summary": "We are at an inflection point of extraordinary technological possibility and peril— exactly what EFF was purpose-built to tackle. All we need is you on our side. Donate TODAY Join THE MOVEMENT FOR PRIVACY &amp; FREE E…"
     },
     {
-      "id": "reddit-idx-1325683d6b92",
-      "title": "Saying \"I don't care about privacy because I have nothing to hide\" is like saying \"I don't care if someone steals my money because I have nothing to spend it on.\"",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb3dSTVpWR0U1VE8wZEp3ekZpc0Q1bDlQY2lkUGFtTnRHalpLeTJuUTlYSHlVTkt0emhzOG1kSWFDd3NxMkZlLU5BSi1tZGcwakNnTnJDS2pUS2dnQUJxSE1kcHV3Y3JGcWR6VmdXM2xMcnpUOFRPa3AzaDIwSV9US2xvZk5GNFd5NERJSU85UFZicF9XU1ZTT3hIN0Fkc1k?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/privacy",
-      "publishedAt": "2026-12-25T17:45:30.000Z",
-      "hotScore": 91,
-      "engagement": {
-        "metric": "Trending thread · r/privacy",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Distill \"Saying \"I don't care about privacy because I have nothing to hide\" is l…\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
-      "keywords": [
-        "privacy",
-        "saying",
-        "care",
-        "because",
-        "nothing"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
       "id": "press-21047be2b005",
       "title": "I tried Apple’s new indoor security camera",
       "url": "https://www.theverge.com/tech/1056241/apple-home-collection-lg-indoor-camera-hands-on",
@@ -265,32 +264,115 @@
       "summary": "I've had Apple's new Home Collection smart home devices in my hands for under 24 hours, and so far I've been impressed with how easy setup has been. Thanks to a new NFC pairing process, I didn't even need to power on…"
     },
     {
-      "id": "press-1e05c17b6537",
-      "title": "First Love is the most charming synth I’ve played in a long time",
-      "url": "https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on",
-      "source": "direct-rss",
-      "sourceLabel": "The Verge Reviews",
-      "publishedAt": "2026-12-14T15:00:00.000Z",
+      "id": "gnews-a8379445cb9d",
+      "title": "Self-hosting a password manager is one exception to my self-hosting obsession",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tRlkwcGlIRlZra19aWjEzYWdnUDh6a3NJUm9IaDlabmdTQ01QakxMaWNNUC0yZXVkWDJZdXN4LXh4VHJseXdiZ3BGMHVMeDhQZ2U3UUpIeGNOaWNvV0NVSXpXWE1zeHc2R0c4eVltWUw?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · MakeUseOf",
+      "publishedAt": "2026-12-26T15:30:16.000Z",
       "hotScore": 89,
       "engagement": {
-        "metric": "The Verge Reviews · Image ready",
+        "metric": "Google News · MakeUseOf",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "guides",
-      "rewriteAngle": "Turn \"First Love is the most charming synth I’ve played in a long time The fi…\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
+      "rewriteAngle": "Turn \"Self-hosting a password manager is one exception to my self-hosting obs…\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
       "keywords": [
-        "keyboard",
+        "password",
         "benchmark",
-        "first",
-        "love",
-        "most"
+        "self-hosting",
+        "manager",
+        "exception"
       ],
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Love-Synth-First-Love-55.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "imageSourceDomain": "platform.theverge.com",
-      "summary": "The first instrument from Reykjavik-based Love Synthesizers is a bit strange-looking. There's no keyboard, just a large touchscreen with a handful of knobs and oddly shaped buttons scattered almost haphazardly across…"
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-4c3010b6b1cb",
+      "title": "Chair for a 190cm tall guy",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWXhDTVJ1dW14VmszNW9iQW1TOXlEd3RJNW1pSUVpekswVDlLUUQzRUFyLW5HN3l5SWs1NVQ3QTM3dERRUjlwNnVMVkdWaDRwcm4zT25aQkdpWkNIem4tdUZ3Y2JtQzhqdjlSQ3FkUm42NVBPQmFQUl9Iam5STmFzQVotWFBCN3djdHc?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/OfficeChairs",
+      "publishedAt": "2026-12-25T21:12:55.000Z",
+      "hotScore": 88,
+      "engagement": {
+        "metric": "Trending thread · r/OfficeChairs",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Turn \"Chair for a 190cm tall guy\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
+      "keywords": [
+        "chair",
+        "officechairs",
+        "190cm",
+        "tall"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-632680ce4d54",
+      "title": "Sony’s Christmas Eve PlayStation privacy update: AI training and offline logging",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWUlFdENMU0d3LWEtRjNBMXZmRkhaYTNxdTdxS1RjRWRIN0dtbUQ4dVN1eXJUdW9WT0RqV1ctTkJfRTItdG1rUlc3dkJPUFZ4ck03cGZFX3AwY3BSQTVydnh3aEU4SU9ScTZya3M3dVA2b1d0ektDV29WQ2lRM0ZmOE1FMDUtTXlsVEFvU1MwUXhSNHhsZkpQUDlGY1VnUkNaQmc?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/privacy",
+      "publishedAt": "2026-12-25T07:53:51.000Z",
+      "hotScore": 88,
+      "engagement": {
+        "metric": "Trending thread · r/privacy",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Distill \"Sony’s Christmas Eve PlayStation privacy update: AI training and offlin…\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
+      "keywords": [
+        "privacy",
+        "sony",
+        "christmas",
+        "playstation",
+        "update"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-1325683d6b92",
+      "title": "Saying \"I don't care about privacy because I have nothing to hide\" is like saying \"I don't care if someone steals my money because I have nothing to spend it on.\"",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb3dSTVpWR0U1VE8wZEp3ekZpc0Q1bDlQY2lkUGFtTnRHalpLeTJuUTlYSHlVTkt0emhzOG1kSWFDd3NxMkZlLU5BSi1tZGcwakNnTnJDS2pUS2dnQUJxSE1kcHV3Y3JGcWR6VmdXM2xMcnpUOFRPa3AzaDIwSV9US2xvZk5GNFd5NERJSU85UFZicF9XU1ZTT3hIN0Fkc1k?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/privacy",
+      "publishedAt": "2026-12-25T17:45:30.000Z",
+      "hotScore": 88,
+      "engagement": {
+        "metric": "Trending thread · r/privacy",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Distill \"Saying \"I don't care about privacy because I have nothing to hide\" is l…\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
+      "keywords": [
+        "privacy",
+        "saying",
+        "care",
+        "because",
+        "nothing"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
       "id": "gnews-190192a66eeb",
@@ -299,7 +381,7 @@
       "source": "google-news",
       "sourceLabel": "Google News · The College Investor",
       "publishedAt": "2026-12-25T08:15:00.000Z",
-      "hotScore": 89,
+      "hotScore": 86,
       "engagement": {
         "metric": "Google News · The College Investor",
         "upvotes": null,
@@ -315,62 +397,6 @@
         "benchmark",
         "supermoney",
         "2027"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "gnews-8ce9489763e7",
-      "title": "These are the best 11 office chairs for back pain that we've tested over the last 7 years",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0NTZuQktqR2o1SDhicTB6dVFvMGtVZ1czLWlFM0lVdndxY0hzQVFrZ0EwdnMxNlQ0RmtvUXNZYTlyTjNidnZsQXZncnl4djlkV241X1FZN2RxVEJaLVJ6ZnpDbG9TRnktc2c0cEoybndEVXdZdExoaDFoS2JrYXc?oc=5",
-      "source": "google-news",
-      "sourceLabel": "Google News · Creative Bloq",
-      "publishedAt": "2026-12-23T17:08:35.000Z",
-      "hotScore": 86,
-      "engagement": {
-        "metric": "Google News · Creative Bloq",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "best",
-      "rewriteAngle": "Turn \"These are the best 11 office chairs for back pain that we've tested ove…\" into a tiered shortlist (Best Overall, Best Value, Long-Term Pick) scored on our 10-point lab rubric.",
-      "keywords": [
-        "tested",
-        "benchmark",
-        "these",
-        "office",
-        "chairs"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "gnews-90b65b82a5c2",
-      "title": "Monarch Money's new AI assistant could help you save more in 2027",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLWROMEhreVFQY08wRVRuRi01SXhzNFZDazhjM0hSN291Smd6T2JkRXYxcFpQVzhlTlNuQmZzQTNmWjRyUm1QMlhnVmx4S09qVl9ZelZGNDl4YTdmbzV2UHZBMXdmeE1waDlVU0VOaE83SGhWUTBLSlJWMXkwLXlTcWlSWDJ2N0VERjV5OVRuTlg2aGFLUDlxUHRCUFFUOWQ3QXc0RWpEelM3bzgwOGdSVHZJaWRfWEJqYy1r?oc=5",
-      "source": "google-news",
-      "sourceLabel": "Google News · USA Today",
-      "publishedAt": "2026-12-23T21:37:00.000Z",
-      "hotScore": 86,
-      "engagement": {
-        "metric": "Google News · USA Today",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Turn \"Monarch Money's new AI assistant could help you save more in 2027\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
-      "keywords": [
-        "monarch",
-        "benchmark",
-        "money",
-        "assistant",
-        "could"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -489,6 +515,34 @@
       "summary": null
     },
     {
+      "id": "gnews-8ce9489763e7",
+      "title": "These are the best 11 office chairs for back pain that we've tested over the last 7 years",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0NTZuQktqR2o1SDhicTB6dVFvMGtVZ1czLWlFM0lVdndxY0hzQVFrZ0EwdnMxNlQ0RmtvUXNZYTlyTjNidnZsQXZncnl4djlkV241X1FZN2RxVEJaLVJ6ZnpDbG9TRnktc2c0cEoybndEVXdZdExoaDFoS2JrYXc?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · Creative Bloq",
+      "publishedAt": "2026-12-23T17:08:35.000Z",
+      "hotScore": 83,
+      "engagement": {
+        "metric": "Google News · Creative Bloq",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "best",
+      "rewriteAngle": "Turn \"These are the best 11 office chairs for back pain that we've tested ove…\" into a tiered shortlist (Best Overall, Best Value, Long-Term Pick) scored on our 10-point lab rubric.",
+      "keywords": [
+        "tested",
+        "benchmark",
+        "these",
+        "office",
+        "chairs"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
       "id": "gnews-bcd58404aac0",
       "title": "1Password Review 2026: A Powerful Lockbox for Your Data",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RU3QydFRzUEhOdTluc05TMHp6RU9ieW42U2VjTTlfQlRrZFlWcjkyZV9hbVp1TG5YSTZBMHJWdmNmSW9wRURQX1ZPeWY2QVRtdUg0TnQ0NA?oc=5",
@@ -517,28 +571,28 @@
       "summary": null
     },
     {
-      "id": "gnews-2fa5fe3f75c0",
-      "title": "YNAB review: Features, pricing and is it worth it?",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yVTM5STBmYnZVY3VuYVJCN1JoWlBEVV9TSTNlNjhYaDA3aEx4R1JhSTBfU1dRbEtYLTZnQjFuWUJHVTBVZG1CV1QzUFhTWTFLQ2tzR1BUZkxaM3Z6VWpCTGZCc2lWTE1HLS1maw?oc=5",
+      "id": "gnews-90b65b82a5c2",
+      "title": "Monarch Money's new AI assistant could help you save more in 2027",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLWROMEhreVFQY08wRVRuRi01SXhzNFZDazhjM0hSN291Smd6T2JkRXYxcFpQVzhlTlNuQmZzQTNmWjRyUm1QMlhnVmx4S09qVl9ZelZGNDl4YTdmbzV2UHZBMXdmeE1waDlVU0VOaE83SGhWUTBLSlJWMXkwLXlTcWlSWDJ2N0VERjV5OVRuTlg2aGFLUDlxUHRCUFFUOWQ3QXc0RWpEelM3bzgwOGdSVHZJaWRfWEJqYy1r?oc=5",
       "source": "google-news",
-      "sourceLabel": "Google News · The State",
-      "publishedAt": "2026-12-22T14:34:00.000Z",
+      "sourceLabel": "Google News · USA Today",
+      "publishedAt": "2026-12-23T21:37:00.000Z",
       "hotScore": 83,
       "engagement": {
-        "metric": "Google News · The State",
+        "metric": "Google News · USA Today",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "reviews",
-      "rewriteAngle": "Rewrite \"YNAB review: Features, pricing and is it worth it?\" as a scored hands-on review highlighting failure points, real-world longevity, and dealbreakers.",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Turn \"Monarch Money's new AI assistant could help you save more in 2027\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
       "keywords": [
-        "ynab",
-        "review",
-        "worth it",
+        "monarch",
         "benchmark",
-        "features"
+        "money",
+        "assistant",
+        "could"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -573,116 +627,60 @@
       "summary": null
     },
     {
-      "id": "reddit-idx-303514fcf4df",
-      "title": "Biometric Data and Trump/530a Accounts",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTGJxcEhod1hzMXF3WlJScjAyLXBicGlrVXZ4cTV4RHY5cXVmRGdTbkM2ZS1fMXVCTTViUWhBbzlkeXZPV0tNZmpwWVN1TUNTdU51Uk1hc1NoU0dibmtXX3huWXpDT1VwaUlSNjVpd2Ywc1hGSGtndjMwYlIwVWw1RU8wdzBZZ2xxOWI3MVlGc2lEQQ?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/privacy",
-      "publishedAt": "2026-12-23T16:25:47.000Z",
-      "hotScore": 78,
+      "id": "gtrends-gb-26c223256375",
+      "title": "david suchet ludwig christmas special — Ludwig Christmas special review – not even David Suchet can save this weak, will-this-do festive aside",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/ludwig-christmas-special-review-not-even-david-suchet-can-save-it",
+      "source": "google-trends",
+      "sourceLabel": "Google Trends (GB)",
+      "publishedAt": "2026-12-27T02:00:00.000Z",
+      "hotScore": 80,
       "engagement": {
-        "metric": "Trending thread · r/privacy",
+        "metric": "10000+ searches (GB)",
         "upvotes": null,
         "comments": null,
-        "approxTraffic": null
+        "approxTraffic": "10000+"
       },
       "relevance": "niche-match",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Turn \"Biometric Data and Trump/530a Accounts\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
+      "suggestedSilo": "reviews",
+      "rewriteAngle": "Rewrite \"david suchet ludwig christmas special Ludwig Christmas special review –…\" as a scored hands-on review highlighting failure points, real-world longevity, and dealbreakers.",
       "keywords": [
-        "privacy",
-        "biometric",
-        "data",
-        "trump",
-        "530a"
+        "review",
+        "gb",
+        "trend",
+        "david",
+        "suchet"
       ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
+      "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHCehnmplMq4Drn2DoGBxOjcV2dBR5J7GS7a_7TZNGtS7dMyFyXQC9eGlzIa8",
+      "imageSourceDomain": "encrypted-tbn1.gstatic.com",
+      "summary": "Ludwig Christmas special review – not even David Suchet can save this weak, will-this-do festive aside"
     },
     {
-      "id": "reddit-idx-eeb3bc30fff9",
-      "title": "Even if you opt out, Anthropic can still use flagged Claude chats to improve its AI",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMndYOUEwaGlMZ1YtVzB5Ym1VOE5OSVNQdkkydzE5TEV0eFFudTMyeHk2SHQ5WXY5RXl0cDBXWHh6Uy1VVV9UU2FfTzJUbkdMSWtLbnFTcjM2ZC1yTDhOZVpmOGRwQVdfMXJ1Q3hBVC1jYW4zYmdnXzJNeG5lZ2JxZVRQWmU5X0oxVXo0Uk45bTh5Yk9mQ0hCZWhB?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/privacy",
-      "publishedAt": "2026-12-23T16:25:23.000Z",
-      "hotScore": 78,
-      "engagement": {
-        "metric": "Trending thread · r/privacy",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Turn \"Even if you opt out, Anthropic can still use flagged Claude chats to im…\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
-      "keywords": [
-        "privacy",
-        "even",
-        "anthropic",
-        "still",
-        "flagged"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "gtrends-us-eca4d4905eed",
-      "title": "yaxel lendeborg — Meet the men behind Podziemski’s breakout Warriors season",
-      "url": "https://www.mercurynews.com/2026/12/20/brandin-podziemski-warriors-breakout-john-justin-van-lieu-curry/",
+      "id": "gtrends-us-2ee092e90dd8",
+      "title": "snl tonight host — Is SNL New Tonight? (December 26, 2026)? Host, Musical Guest, Episode Details",
+      "url": "https://www.imdb.com/news/ni66168627/?ref_=nm_nwr_1",
       "source": "google-trends",
       "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-26T04:20:00.000Z",
+      "publishedAt": "2026-12-27T06:40:00.000Z",
       "hotScore": 64,
       "engagement": {
-        "metric": "1000+ searches (US)",
+        "metric": "200+ searches (US)",
         "upvotes": null,
         "comments": null,
-        "approxTraffic": "1000+"
+        "approxTraffic": "200+"
       },
       "relevance": "macro-trend",
       "suggestedSilo": "guides",
-      "rewriteAngle": "Macro search pulse: track \"yaxel lendeborg Meet the men behind Podziemski’s breakout Warriors seas…\" only if tying into consumer pricing, privacy risk, or hardware demand.",
+      "rewriteAngle": "Macro search pulse: track \"snl tonight host Is SNL New Tonight? (December 26, 2026)? Host, Musical…\" only if tying into consumer pricing, privacy risk, or hardware demand.",
       "keywords": [
         "us",
         "trend",
-        "yaxel",
-        "lendeborg",
-        "meet"
+        "tonight",
+        "host",
+        "december"
       ],
-      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzb0sZjFQ58NolVoKaw-XRWI1p1yogdAYlDcg5V2IetTJM7qX_BY7uFHaLQbI",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWsKZGWo4GxeriYuV2FXABIpS6ID0mfunLVYLkq5q0SOVQN4E7eNXlbfTIdLk",
       "imageSourceDomain": "encrypted-tbn0.gstatic.com",
-      "summary": "Meet the men behind Podziemski’s breakout Warriors season"
-    },
-    {
-      "id": "gtrends-us-992ddb6ca5e4",
-      "title": "saturday nfl games — CFP First Round Scores 10 Million Average Viewers across ESPN and TNT Sports",
-      "url": "https://collegefootballplayoff.com/news/2026/12/22/r1-viewership",
-      "source": "google-trends",
-      "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-26T04:20:00.000Z",
-      "hotScore": 64,
-      "engagement": {
-        "metric": "1000+ searches (US)",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": "1000+"
-      },
-      "relevance": "macro-trend",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Macro search pulse: track \"saturday nfl games CFP First Round Scores 10 Million Average Viewers ac…\" only if tying into consumer pricing, privacy risk, or hardware demand.",
-      "keywords": [
-        "us",
-        "trend",
-        "saturday",
-        "games",
-        "first"
-      ],
-      "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdF6BI9dB6_PX9IVofQpLIVc31nIabcGuOEv9i7J3U4D_He7-ntog3w4AfXMA",
-      "imageSourceDomain": "encrypted-tbn2.gstatic.com",
-      "summary": "CFP First Round Scores 10 Million Average Viewers across ESPN and TNT Sports"
+      "summary": "Is SNL New Tonight? (December 26, 2026)? Host, Musical Guest, Episode Details"
     }
   ]
 }
