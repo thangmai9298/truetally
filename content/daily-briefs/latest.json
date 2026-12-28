@@ -1,8 +1,8 @@
 {
   "site": "TrueTally",
   "domain": "truetally.com",
-  "date": "2026-12-27",
-  "scannedAt": "2026-12-27T13:53:41+07:00",
+  "date": "2026-12-28",
+  "scannedAt": "2026-12-28T14:47:29+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
     "total": 23,
@@ -42,6 +42,34 @@
   },
   "items": [
     {
+      "id": "press-7a33fa1f0d31",
+      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+      "source": "direct-rss",
+      "sourceLabel": "The Verge Reviews",
+      "publishedAt": "2026-12-27T14:00:00.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "The Verge Reviews · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Turn \"The latest Yoto Mini is my kid’s favorite (and only) gadget The Yoto Mi…\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
+      "keywords": [
+        "gadget",
+        "benchmark",
+        "latest",
+        "yoto",
+        "mini"
+      ],
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&#038;strip=all&#038;crop=13.6,11.040267362631,68.799993896484,78.639467684466",
+      "imageSourceDomain": "platform.theverge.com",
+      "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time wi…"
+    },
+    {
       "id": "press-b8baa65d8a79",
       "title": "The Best VPN and Security Gifts You Can Buy for Someone Who Values Privacy",
       "url": "https://lifehacker.com/tech/best-vpn-and-security-gifts-to-buy",
@@ -68,34 +96,6 @@
       "imageUrl": "https://lifehacker.com/imagery/articles/01MAHT25NNFEGYVHGG7VM0PKHY/hero-image.png",
       "imageSourceDomain": "lifehacker.com",
       "summary": "From VPN codes to physical 2FA keys, these privacy tools make for great gifts."
-    },
-    {
-      "id": "press-8c12046f3fab",
-      "title": "Meeting the Moment: Reclaiming Control of Your Data",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy",
-      "source": "direct-rss",
-      "sourceLabel": "EFF Deeplinks",
-      "publishedAt": "2026-12-26T13:46:05.000Z",
-      "hotScore": 98,
-      "engagement": {
-        "metric": "EFF Deeplinks · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Distill \"Meeting the Moment: Reclaiming Control of Your Data We know that managi…\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
-      "keywords": [
-        "privacy",
-        "benchmark",
-        "meeting",
-        "moment",
-        "reclaiming"
-      ],
-      "imageUrl": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_privacy.jpg",
-      "imageSourceDomain": "eff.org",
-      "summary": "We know that managing your privacy can feel overwhelming in a world where companies are hungry for every scrap of your information. And the truth is you shouldn’t have to work so hard to protect it on your own. That’s…"
     },
     {
       "id": "press-59cb0a8965e8",
@@ -126,32 +126,32 @@
       "summary": "Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of them are actually good! When the Neo landed in March, the Windows laptops in its price ra…"
     },
     {
-      "id": "press-b674bae6cf69",
-      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+      "id": "press-8c12046f3fab",
+      "title": "Meeting the Moment: Reclaiming Control of Your Data",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy",
       "source": "direct-rss",
-      "sourceLabel": "Ars Technica",
-      "publishedAt": "2026-12-24T13:00:41.000Z",
+      "sourceLabel": "EFF Deeplinks",
+      "publishedAt": "2026-12-26T13:46:05.000Z",
       "hotScore": 95,
       "engagement": {
-        "metric": "Ars Technica · Image ready",
+        "metric": "EFF Deeplinks · Image ready",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "best",
-      "rewriteAngle": "Turn \"The best tech of 2026 wasn't the stuff companies wanted me to buy Cheap…\" into a tiered shortlist (Best Overall, Best Value, Long-Term Pick) scored on our 10-point lab rubric.",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Distill \"Meeting the Moment: Reclaiming Control of Your Data We know that managi…\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
       "keywords": [
-        "hardware",
+        "privacy",
         "benchmark",
-        "tech",
-        "2026",
-        "wasn"
+        "meeting",
+        "moment",
+        "reclaiming"
       ],
-      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-1152x648.jpg",
-      "imageSourceDomain": "cdn.arstechnica.net",
-      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself."
+      "imageUrl": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_privacy.jpg",
+      "imageSourceDomain": "eff.org",
+      "summary": "We know that managing your privacy can feel overwhelming in a world where companies are hungry for every scrap of your information. And the truth is you shouldn’t have to work so hard to protect it on your own. That’s…"
     },
     {
       "id": "press-928e2b992fcd",
@@ -182,6 +182,34 @@
       "summary": "The internet is global, and so is EFF’s work defending people’s rights in the digital age. Free speech and digital privacy aren’t regional perks. They are fundamental rights. Whether you’re a teenager in Sydney, a blo…"
     },
     {
+      "id": "press-b674bae6cf69",
+      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+      "source": "direct-rss",
+      "sourceLabel": "Ars Technica",
+      "publishedAt": "2026-12-24T13:00:41.000Z",
+      "hotScore": 92,
+      "engagement": {
+        "metric": "Ars Technica · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "best",
+      "rewriteAngle": "Turn \"The best tech of 2026 wasn't the stuff companies wanted me to buy Cheap…\" into a tiered shortlist (Best Overall, Best Value, Long-Term Pick) scored on our 10-point lab rubric.",
+      "keywords": [
+        "hardware",
+        "benchmark",
+        "tech",
+        "2026",
+        "wasn"
+      ],
+      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-1152x648.jpg",
+      "imageSourceDomain": "cdn.arstechnica.net",
+      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself."
+    },
+    {
       "id": "press-353fa4bd54d1",
       "title": "Meeting the Moment: A Secure Internet Is a Free Internet",
       "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet",
@@ -208,32 +236,6 @@
       "imageUrl": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_security.jpg",
       "imageSourceDomain": "eff.org",
       "summary": "Even if you’ve only been half-paying attention, you know this has been a landmark year in computer security. We’ve seen days-long outages , the discovery of more critical security bugs than anyone knows what to do wit…"
-    },
-    {
-      "id": "press-278bc9a12e00",
-      "title": "In This Challenge, We All Win",
-      "url": "https://www.eff.org/deeplinks/2026/12/challenge-we-all-win",
-      "source": "direct-rss",
-      "sourceLabel": "EFF Deeplinks",
-      "publishedAt": "2026-12-22T08:06:07.000Z",
-      "hotScore": 92,
-      "engagement": {
-        "metric": "EFF Deeplinks · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Distill \"In This Challenge, We All Win We are at an inflection point of extraord…\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
-      "keywords": [
-        "privacy",
-        "benchmark",
-        "challenge"
-      ],
-      "imageUrl": "https://www.eff.org/files/banner_library/year-end-v1.gif",
-      "imageSourceDomain": "eff.org",
-      "summary": "We are at an inflection point of extraordinary technological possibility and peril— exactly what EFF was purpose-built to tackle. All we need is you on our side. Donate TODAY Join THE MOVEMENT FOR PRIVACY &amp; FREE E…"
     },
     {
       "id": "press-21047be2b005",
@@ -264,28 +266,28 @@
       "summary": "I've had Apple's new Home Collection smart home devices in my hands for under 24 hours, and so far I've been impressed with how easy setup has been. Thanks to a new NFC pairing process, I didn't even need to power on…"
     },
     {
-      "id": "gnews-a8379445cb9d",
-      "title": "Self-hosting a password manager is one exception to my self-hosting obsession",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tRlkwcGlIRlZra19aWjEzYWdnUDh6a3NJUm9IaDlabmdTQ01QakxMaWNNUC0yZXVkWDJZdXN4LXh4VHJseXdiZ3BGMHVMeDhQZ2U3UUpIeGNOaWNvV0NVSXpXWE1zeHc2R0c4eVltWUw?oc=5",
-      "source": "google-news",
-      "sourceLabel": "Google News · MakeUseOf",
-      "publishedAt": "2026-12-26T15:30:16.000Z",
-      "hotScore": 89,
+      "id": "reddit-idx-64d75e0d30a3",
+      "title": "Nice, plush, comfy robes for everyday wear? Budget around $50.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYnJMamRibG5fNGRtSEJvcjltdVE1eFBqRmViY2NWaUZQY0pXSFp5Z3VpOTlnX2JwYWRxSUJvbWJJRWJJS05LSV8yaW9FeHEzNEtlNUlldmdHVEVpU3BQZ29PeHpHTUJrR1ZrNnlWRVhYcm9zZ0hMTG5PYjUyU011WFlWb05NTVBmcWFaOU9nYzJsZkJfZWxMZTNJOHFxS2tnS2xnVkF3?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/BuyItForLife",
+      "publishedAt": "2026-12-27T03:15:12.000Z",
+      "hotScore": 88,
       "engagement": {
-        "metric": "Google News · MakeUseOf",
+        "metric": "Trending thread · r/BuyItForLife",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Turn \"Self-hosting a password manager is one exception to my self-hosting obs…\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
+      "suggestedSilo": "best",
+      "rewriteAngle": "Turn \"Nice, plush, comfy robes for everyday wear? Budget around $50.\" into a tiered shortlist (Best Overall, Best Value, Long-Term Pick) scored on our 10-point lab rubric.",
       "keywords": [
-        "password",
-        "benchmark",
-        "self-hosting",
-        "manager",
-        "exception"
+        "budget",
+        "buyitforlife",
+        "nice",
+        "plush",
+        "comfy"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -313,6 +315,34 @@
         "officechairs",
         "190cm",
         "tall"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-2603328dd614",
+      "title": "Aeron Size C vs. Steelcase Gesture vs. Embody for 6'3\" (long torso)?",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUHFVcnAzaVY2bzBsQXhPTDJuR2JEaE9ITVF2X3B5ZDY1OUhHQ3VPbWZpc1JxM05iTG1zVmZpVzhtUGVLc1JvVTZHZlRYcHJDYTg4enJkTl94Ry1YZ29BOTRHTDJGOXdSb3BnWW5LMnp5VEo5cFZYclVkMzBiM000amx3WWpDS0U4Yjg3Q2JZMnpZYUt2SlhOMmxtUHdDRHo3bVJwVlp3?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/OfficeChairs",
+      "publishedAt": "2026-12-27T04:56:04.000Z",
+      "hotScore": 88,
+      "engagement": {
+        "metric": "Trending thread · r/OfficeChairs",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "versus",
+      "rewriteAngle": "Frame \"Aeron Size C vs. Steelcase Gesture vs. Embody for 6'3\" (long torso)?\" as a head-to-head spec matrix with total 3-year ownership cost, warranty fine print, and a clear winner by buyer type.",
+      "keywords": [
+        "steelcase",
+        "aeron",
+        "gesture",
+        "officechairs",
+        "size"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -369,6 +399,62 @@
         "care",
         "because",
         "nothing"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-14399335badc",
+      "title": "FBI searches of Americans’ data bypassed FISA privacy safeguards",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMGlUdDRkeDdNSGNpS24zZVRva3MxNk9TN240LTV1Tk5ocGROVWFab3VFRXN6cGpHMXdoRU1HMlEwTWxaRmMtcXgyanBDN1lBSHNaMWlEbmQ2TFhDRF8wYjNzSWNXbFVLUV93SFJvNmU0TjNuR1ROUW1ZOHV0WV9iR2FadGEtTFFsbWhiMVEtMEF2amFERUREenpMaw?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/privacy",
+      "publishedAt": "2026-12-25T18:18:42.000Z",
+      "hotScore": 88,
+      "engagement": {
+        "metric": "Trending thread · r/privacy",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Distill \"FBI searches of Americans’ data bypassed FISA privacy safeguards\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
+      "keywords": [
+        "privacy",
+        "searches",
+        "americans",
+        "data",
+        "bypassed"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "gnews-a8379445cb9d",
+      "title": "Self-hosting a password manager is one exception to my self-hosting obsession",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tRlkwcGlIRlZra19aWjEzYWdnUDh6a3NJUm9IaDlabmdTQ01QakxMaWNNUC0yZXVkWDJZdXN4LXh4VHJseXdiZ3BGMHVMeDhQZ2U3UUpIeGNOaWNvV0NVSXpXWE1zeHc2R0c4eVltWUw?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · MakeUseOf",
+      "publishedAt": "2026-12-26T15:30:16.000Z",
+      "hotScore": 86,
+      "engagement": {
+        "metric": "Google News · MakeUseOf",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Turn \"Self-hosting a password manager is one exception to my self-hosting obs…\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
+      "keywords": [
+        "password",
+        "benchmark",
+        "self-hosting",
+        "manager",
+        "exception"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -459,62 +545,6 @@
       "summary": null
     },
     {
-      "id": "reddit-idx-0da5d2de5058",
-      "title": "Why hasn't anyone made a chinese cheap clone of the aeron classic since its patents have expired?",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNnlzYXdyZjExYVdtYmtWMHNPNUQ4WFhuazh4dEZjbjA2Y2dpUHJOVVN2TGxFUXRSQktFdEtDYVpaTWZuR1VoRFZqaVhOR1dNVk5XdmpXbUNhSlpUZ3BET3JTY3hYeFJnNE9ZajQyem1pUnh6bDRiemRUSlFScEhmZ2NIeVpwUjZMbnR3XzFYaXo1bWdYZHNMX3RYZC1MVWJNOFFDSw?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/OfficeChairs",
-      "publishedAt": "2026-12-20T15:47:19.000Z",
-      "hotScore": 85,
-      "engagement": {
-        "metric": "Trending thread · r/OfficeChairs",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Turn \"Why hasn't anyone made a chinese cheap clone of the aeron classic since…\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
-      "keywords": [
-        "aeron",
-        "officechairs",
-        "hasn",
-        "anyone",
-        "made"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-2b00aad96a23",
-      "title": "Cloudflare is now openly banning people for using privacy tools???",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdjdoVktfVUo5OGtUc190dXYzRjJqeVM5WU5aY3BodlhxYWtVWV9wRWgySVhpME5jM3Exd3p0Y2Mya3R5NXJUenltbFY5Zjl2azhXV0hQeXo2ODE4VnluazNZVGpVUy1RaHFLQVZfSldBR1J5RkNKcDg2Zkw1TzlVcF85OGc1bUVLU25RaWRrUnp6RV9lUmdXdVBoaFJGU0xOZmc?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/privacy",
-      "publishedAt": "2026-12-21T13:15:44.000Z",
-      "hotScore": 85,
-      "engagement": {
-        "metric": "Trending thread · r/privacy",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Distill \"Cloudflare is now openly banning people for using privacy tools???\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
-      "keywords": [
-        "privacy",
-        "cloudflare",
-        "openly",
-        "banning",
-        "people"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
       "id": "gnews-8ce9489763e7",
       "title": "These are the best 11 office chairs for back pain that we've tested over the last 7 years",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0NTZuQktqR2o1SDhicTB6dVFvMGtVZ1czLWlFM0lVdndxY0hzQVFrZ0EwdnMxNlQ0RmtvUXNZYTlyTjNidnZsQXZncnl4djlkV241X1FZN2RxVEJaLVJ6ZnpDbG9TRnktc2c0cEoybndEVXdZdExoaDFoS2JrYXc?oc=5",
@@ -599,88 +629,60 @@
       "summary": null
     },
     {
-      "id": "reddit-idx-257d7d7d9596",
-      "title": "Are Steelcase and Herman Miller chairs really worth it in today's market?",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU3YzX29aSlFBcUU4cTNic25JWVhNR0pwdi12ekgzd0s0NUxMc0F5U2VxdFhMVmVQRTlVOGl2SnJWRFJmS0FkUmRmejNacXRGQWlZNmY5MmwzM05DTHUzdnpLVGltTUdxeWtjX0R3ejgyZHBteFB1U3NXTldONjRkbjFmTEFERnFHNHNuY1ZZbTV1ZklocWthYWRBOHVDXzgwYm1N?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/OfficeChairs",
-      "publishedAt": "2026-12-16T08:00:00.000Z",
-      "hotScore": 82,
-      "engagement": {
-        "metric": "Trending thread · r/OfficeChairs",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "reviews",
-      "rewriteAngle": "Rewrite \"Are Steelcase and Herman Miller chairs really worth it in today's marke…\" as a scored hands-on review highlighting failure points, real-world longevity, and dealbreakers.",
-      "keywords": [
-        "herman miller",
-        "steelcase",
-        "worth it",
-        "officechairs",
-        "herman"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "gtrends-gb-26c223256375",
-      "title": "david suchet ludwig christmas special — Ludwig Christmas special review – not even David Suchet can save this weak, will-this-do festive aside",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/ludwig-christmas-special-review-not-even-david-suchet-can-save-it",
+      "id": "gtrends-gb-f4bccd72cfe4",
+      "title": "call the midwife dr turner first wife — Call the Midwife: Sisters in Arms review – the TV equivalent of swapping turkey for trout",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/call-the-midwife-sisters-in-arms-review-bbc",
       "source": "google-trends",
       "sourceLabel": "Google Trends (GB)",
-      "publishedAt": "2026-12-27T02:00:00.000Z",
+      "publishedAt": "2026-12-28T07:00:00.000Z",
       "hotScore": 80,
       "engagement": {
-        "metric": "10000+ searches (GB)",
+        "metric": "2000+ searches (GB)",
         "upvotes": null,
         "comments": null,
-        "approxTraffic": "10000+"
+        "approxTraffic": "2000+"
       },
       "relevance": "niche-match",
       "suggestedSilo": "reviews",
-      "rewriteAngle": "Rewrite \"david suchet ludwig christmas special Ludwig Christmas special review –…\" as a scored hands-on review highlighting failure points, real-world longevity, and dealbreakers.",
+      "rewriteAngle": "Rewrite \"call the midwife dr turner first wife Call the Midwife: Sisters in Arms…\" as a scored hands-on review highlighting failure points, real-world longevity, and dealbreakers.",
       "keywords": [
         "review",
         "gb",
         "trend",
-        "david",
-        "suchet"
+        "call",
+        "midwife"
       ],
-      "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHCehnmplMq4Drn2DoGBxOjcV2dBR5J7GS7a_7TZNGtS7dMyFyXQC9eGlzIa8",
-      "imageSourceDomain": "encrypted-tbn1.gstatic.com",
-      "summary": "Ludwig Christmas special review – not even David Suchet can save this weak, will-this-do festive aside"
+      "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRJ1c27RbBnVAxN22WhrNqFyObL8vBgexML3XvcldL33E6Cgijb2t_qD2f3vY",
+      "imageSourceDomain": "encrypted-tbn3.gstatic.com",
+      "summary": "Call the Midwife: Sisters in Arms review – the TV equivalent of swapping turkey for trout"
     },
     {
-      "id": "gtrends-us-2ee092e90dd8",
-      "title": "snl tonight host — Is SNL New Tonight? (December 26, 2026)? Host, Musical Guest, Episode Details",
-      "url": "https://www.imdb.com/news/ni66168627/?ref_=nm_nwr_1",
+      "id": "gtrends-us-e1e5f5c0bb88",
+      "title": "us attacks cuba — US launches strike on Cuba, Trump says",
+      "url": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk",
       "source": "google-trends",
       "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-27T06:40:00.000Z",
-      "hotScore": 64,
+      "publishedAt": "2026-12-28T07:20:00.000Z",
+      "hotScore": 67,
       "engagement": {
-        "metric": "200+ searches (US)",
+        "metric": "20000+ searches (US)",
         "upvotes": null,
         "comments": null,
-        "approxTraffic": "200+"
+        "approxTraffic": "20000+"
       },
       "relevance": "macro-trend",
       "suggestedSilo": "guides",
-      "rewriteAngle": "Macro search pulse: track \"snl tonight host Is SNL New Tonight? (December 26, 2026)? Host, Musical…\" only if tying into consumer pricing, privacy risk, or hardware demand.",
+      "rewriteAngle": "Macro search pulse: track \"us attacks cuba US launches strike on Cuba, Trump says\" only if tying into consumer pricing, privacy risk, or hardware demand.",
       "keywords": [
         "us",
         "trend",
-        "tonight",
-        "host",
-        "december"
+        "attacks",
+        "cuba",
+        "launches"
       ],
-      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWsKZGWo4GxeriYuV2FXABIpS6ID0mfunLVYLkq5q0SOVQN4E7eNXlbfTIdLk",
-      "imageSourceDomain": "encrypted-tbn0.gstatic.com",
-      "summary": "Is SNL New Tonight? (December 26, 2026)? Host, Musical Guest, Episode Details"
+      "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7bsOisf5L9p3uwuBfl9HQWmi37hGTa5liqbzE8zmmtKk3v3YT5LTlij2mBYg",
+      "imageSourceDomain": "encrypted-tbn1.gstatic.com",
+      "summary": "US launches strike on Cuba, Trump says"
     }
   ]
 }
