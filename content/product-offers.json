@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-28",
   "note": "Official brand product & pricing registry for TrueTally. Swap affiliateUrl when enrolled in an official affiliate program; sync-product-prices.mjs refreshes live public prices politely without bypassing bot walls.",
   "offers": [
     {
@@ -145,7 +145,7 @@
       "formatMode": "annual",
       "minReasonablePrice": 60,
       "maxReasonablePrice": 200,
-      "priceCheckedAt": "2026-12-26",
+      "priceCheckedAt": "2026-12-28",
       "priceSource": "Monarch Money official page (json-ld)",
       "syncStatus": "live-synced",
       "autoSync": true
