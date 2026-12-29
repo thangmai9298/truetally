@@ -1,8 +1,8 @@
 {
   "site": "TrueTally",
   "domain": "truetally.com",
-  "date": "2026-12-28",
-  "scannedAt": "2026-12-28T14:47:29+07:00",
+  "date": "2026-12-29",
+  "scannedAt": "2026-12-29T14:55:02+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
     "total": 23,
@@ -12,7 +12,7 @@
       "google-news": 5,
       "google-trends": 2
     },
-    "nicheMatches": 22,
+    "nicheMatches": 21,
     "withImages": 10
   },
   "sources": {
@@ -42,13 +42,125 @@
   },
   "items": [
     {
+      "id": "press-0dedfcf6a7e4",
+      "title": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "source": "direct-rss",
+      "sourceLabel": "Ars Technica",
+      "publishedAt": "2026-12-28T13:00:38.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Ars Technica · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Distill \"2026 was the year that AI changed security forever The good, the bad, a…\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
+      "keywords": [
+        "security",
+        "benchmark",
+        "2026",
+        "year",
+        "changed"
+      ],
+      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
+      "imageSourceDomain": "cdn.arstechnica.net",
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens."
+    },
+    {
+      "id": "press-44e012955331",
+      "title": "Lifehacker Deals Live Blog: The Best Tech Sales, All in One Place",
+      "url": "https://lifehacker.com/lifehacker-deals-live-blog",
+      "source": "direct-rss",
+      "sourceLabel": "Lifehacker",
+      "publishedAt": "2026-12-28T21:36:34.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Lifehacker · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "best",
+      "rewriteAngle": "Turn \"Lifehacker Deals Live Blog: The Best Tech Sales, All in One Place Keep…\" into a tiered shortlist (Best Overall, Best Value, Long-Term Pick) scored on our 10-point lab rubric.",
+      "keywords": [
+        "security",
+        "benchmark",
+        "lifehacker",
+        "deals",
+        "live"
+      ],
+      "imageUrl": "https://lifehacker.com/imagery/articles/01K6182WX6ZDMX6P1Y4STAJQJ2/hero-image.jpg",
+      "imageSourceDomain": "lifehacker.com",
+      "summary": "Keep up with all of the best deals that Lifehacker publishes, including laptops, speakers, TVs, security cameras, and more."
+    },
+    {
+      "id": "press-f00b78ebbd38",
+      "title": "The Best Sales on Headphones and Earbuds Right Now",
+      "url": "https://lifehacker.com/best-deals-on-earbuds-and-headphones-right-now",
+      "source": "direct-rss",
+      "sourceLabel": "Lifehacker",
+      "publishedAt": "2026-12-28T21:30:00.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Lifehacker · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "best",
+      "rewriteAngle": "Turn \"The Best Sales on Headphones and Earbuds Right Now Find great prices on…\" into a tiered shortlist (Best Overall, Best Value, Long-Term Pick) scored on our 10-point lab rubric.",
+      "keywords": [
+        "headphones",
+        "benchmark",
+        "sales",
+        "earbuds",
+        "right"
+      ],
+      "imageUrl": "https://lifehacker.com/imagery/articles/01HF2HFA1NX2ZENNBGHJ79AMPW/hero-image.png",
+      "imageSourceDomain": "lifehacker.com",
+      "summary": "Find great prices on headphones and earbuds from Bose, Sony, Soundcore, and more."
+    },
+    {
+      "id": "press-7b6c897e4b6d",
+      "title": "The Bose QuietComfort Ultra Headphones Are $110 Off Right Now",
+      "url": "https://lifehacker.com/tech/bose-quietcomfort-ultra-headphones-deal-december-2026",
+      "source": "direct-rss",
+      "sourceLabel": "Lifehacker",
+      "publishedAt": "2026-12-28T18:30:54.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Lifehacker · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Turn \"The Bose QuietComfort Ultra Headphones Are $110 Off Right Now Premium h…\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
+      "keywords": [
+        "headphones",
+        "benchmark",
+        "bose",
+        "quietcomfort",
+        "ultra"
+      ],
+      "imageUrl": "https://lifehacker.com/imagery/articles/01KX6FVWPWA4A3HSWA2NHH43NR/hero-image.png",
+      "imageSourceDomain": "lifehacker.com",
+      "summary": "Premium headphones with ANC and a user-friendly design."
+    },
+    {
       "id": "press-7a33fa1f0d31",
       "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
       "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
       "source": "direct-rss",
       "sourceLabel": "The Verge Reviews",
       "publishedAt": "2026-12-27T14:00:00.000Z",
-      "hotScore": 98,
+      "hotScore": 95,
       "engagement": {
         "metric": "The Verge Reviews · Image ready",
         "upvotes": null,
@@ -68,34 +180,6 @@
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&#038;strip=all&#038;crop=13.6,11.040267362631,68.799993896484,78.639467684466",
       "imageSourceDomain": "platform.theverge.com",
       "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time wi…"
-    },
-    {
-      "id": "press-b8baa65d8a79",
-      "title": "The Best VPN and Security Gifts You Can Buy for Someone Who Values Privacy",
-      "url": "https://lifehacker.com/tech/best-vpn-and-security-gifts-to-buy",
-      "source": "direct-rss",
-      "sourceLabel": "Lifehacker",
-      "publishedAt": "2026-12-23T17:00:00.000Z",
-      "hotScore": 98,
-      "engagement": {
-        "metric": "Lifehacker · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "best",
-      "rewriteAngle": "Turn \"The Best VPN and Security Gifts You Can Buy for Someone Who Values Priv…\" into a tiered shortlist (Best Overall, Best Value, Long-Term Pick) scored on our 10-point lab rubric.",
-      "keywords": [
-        "vpn",
-        "security",
-        "privacy",
-        "benchmark",
-        "gifts"
-      ],
-      "imageUrl": "https://lifehacker.com/imagery/articles/01MAHT25NNFEGYVHGG7VM0PKHY/hero-image.png",
-      "imageSourceDomain": "lifehacker.com",
-      "summary": "From VPN codes to physical 2FA keys, these privacy tools make for great gifts."
     },
     {
       "id": "press-59cb0a8965e8",
@@ -160,7 +244,7 @@
       "source": "direct-rss",
       "sourceLabel": "EFF Deeplinks",
       "publishedAt": "2026-12-25T17:01:59.000Z",
-      "hotScore": 95,
+      "hotScore": 92,
       "engagement": {
         "metric": "EFF Deeplinks · Image ready",
         "upvotes": null,
@@ -180,90 +264,6 @@
       "imageUrl": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_international.jpg",
       "imageSourceDomain": "eff.org",
       "summary": "The internet is global, and so is EFF’s work defending people’s rights in the digital age. Free speech and digital privacy aren’t regional perks. They are fundamental rights. Whether you’re a teenager in Sydney, a blo…"
-    },
-    {
-      "id": "press-b674bae6cf69",
-      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-      "source": "direct-rss",
-      "sourceLabel": "Ars Technica",
-      "publishedAt": "2026-12-24T13:00:41.000Z",
-      "hotScore": 92,
-      "engagement": {
-        "metric": "Ars Technica · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "best",
-      "rewriteAngle": "Turn \"The best tech of 2026 wasn't the stuff companies wanted me to buy Cheap…\" into a tiered shortlist (Best Overall, Best Value, Long-Term Pick) scored on our 10-point lab rubric.",
-      "keywords": [
-        "hardware",
-        "benchmark",
-        "tech",
-        "2026",
-        "wasn"
-      ],
-      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-1152x648.jpg",
-      "imageSourceDomain": "cdn.arstechnica.net",
-      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself."
-    },
-    {
-      "id": "press-353fa4bd54d1",
-      "title": "Meeting the Moment: A Secure Internet Is a Free Internet",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet",
-      "source": "direct-rss",
-      "sourceLabel": "EFF Deeplinks",
-      "publishedAt": "2026-12-23T17:50:27.000Z",
-      "hotScore": 92,
-      "engagement": {
-        "metric": "EFF Deeplinks · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Distill \"Meeting the Moment: A Secure Internet Is a Free Internet Even if you’ve…\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
-      "keywords": [
-        "security",
-        "benchmark",
-        "meeting",
-        "moment",
-        "secure"
-      ],
-      "imageUrl": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_security.jpg",
-      "imageSourceDomain": "eff.org",
-      "summary": "Even if you’ve only been half-paying attention, you know this has been a landmark year in computer security. We’ve seen days-long outages , the discovery of more critical security bugs than anyone knows what to do wit…"
-    },
-    {
-      "id": "press-21047be2b005",
-      "title": "I tried Apple’s new indoor security camera",
-      "url": "https://www.theverge.com/tech/1056241/apple-home-collection-lg-indoor-camera-hands-on",
-      "source": "direct-rss",
-      "sourceLabel": "The Verge Reviews",
-      "publishedAt": "2026-12-15T17:00:20.000Z",
-      "hotScore": 89,
-      "engagement": {
-        "metric": "The Verge Reviews · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "best",
-      "rewriteAngle": "Turn \"I tried Apple’s new indoor security camera I've had Apple's new Home Co…\" into a tiered shortlist (Best Overall, Best Value, Long-Term Pick) scored on our 10-point lab rubric.",
-      "keywords": [
-        "security",
-        "benchmark",
-        "tried",
-        "apple",
-        "indoor"
-      ],
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Indoor-Cam-Shelf.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "imageSourceDomain": "platform.theverge.com",
-      "summary": "I've had Apple's new Home Collection smart home devices in my hands for under 24 hours, and so far I've been impressed with how easy setup has been. Thanks to a new NFC pairing process, I didn't even need to power on…"
     },
     {
       "id": "reddit-idx-64d75e0d30a3",
@@ -288,33 +288,6 @@
         "nice",
         "plush",
         "comfy"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-4c3010b6b1cb",
-      "title": "Chair for a 190cm tall guy",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWXhDTVJ1dW14VmszNW9iQW1TOXlEd3RJNW1pSUVpekswVDlLUUQzRUFyLW5HN3l5SWs1NVQ3QTM3dERRUjlwNnVMVkdWaDRwcm4zT25aQkdpWkNIem4tdUZ3Y2JtQzhqdjlSQ3FkUm42NVBPQmFQUl9Iam5STmFzQVotWFBCN3djdHc?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/OfficeChairs",
-      "publishedAt": "2026-12-25T21:12:55.000Z",
-      "hotScore": 88,
-      "engagement": {
-        "metric": "Trending thread · r/OfficeChairs",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Turn \"Chair for a 190cm tall guy\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
-      "keywords": [
-        "chair",
-        "officechairs",
-        "190cm",
-        "tall"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -349,84 +322,28 @@
       "summary": null
     },
     {
-      "id": "reddit-idx-632680ce4d54",
-      "title": "Sony’s Christmas Eve PlayStation privacy update: AI training and offline logging",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWUlFdENMU0d3LWEtRjNBMXZmRkhaYTNxdTdxS1RjRWRIN0dtbUQ4dVN1eXJUdW9WT0RqV1ctTkJfRTItdG1rUlc3dkJPUFZ4ck03cGZFX3AwY3BSQTVydnh3aEU4SU9ScTZya3M3dVA2b1d0ektDV29WQ2lRM0ZmOE1FMDUtTXlsVEFvU1MwUXhSNHhsZkpQUDlGY1VnUkNaQmc?oc=5",
+      "id": "reddit-idx-9fbfde4c2022",
+      "title": "Chair for wfh under 11k green soul or other options",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMWYtWFJqWG1zdDFXY0toMmxaWG8xRDhfLUFXLTVvVE1EejFtVkpHZVlTQ1RCbVJkZHNwekdhSm9OMTFrMllobTlnbGxGSUh3Zm11U3h2US1SZ2hmV1NvYVgzR2QwTmhjbG41dEF3R29HOTAtTzFlaFdGZDVBZENiVGVlOVFXLU1pVHg2WFNwRE9BMF9JWk1XZElHNk0yaEcy?oc=5",
       "source": "reddit",
-      "sourceLabel": "r/privacy",
-      "publishedAt": "2026-12-25T07:53:51.000Z",
+      "sourceLabel": "r/OfficeChairs",
+      "publishedAt": "2026-12-27T14:42:52.000Z",
       "hotScore": 88,
       "engagement": {
-        "metric": "Trending thread · r/privacy",
+        "metric": "Trending thread · r/OfficeChairs",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Distill \"Sony’s Christmas Eve PlayStation privacy update: AI training and offlin…\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
+      "suggestedSilo": "best",
+      "rewriteAngle": "Turn \"Chair for wfh under 11k green soul or other options\" into a tiered shortlist (Best Overall, Best Value, Long-Term Pick) scored on our 10-point lab rubric.",
       "keywords": [
-        "privacy",
-        "sony",
-        "christmas",
-        "playstation",
-        "update"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-1325683d6b92",
-      "title": "Saying \"I don't care about privacy because I have nothing to hide\" is like saying \"I don't care if someone steals my money because I have nothing to spend it on.\"",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb3dSTVpWR0U1VE8wZEp3ekZpc0Q1bDlQY2lkUGFtTnRHalpLeTJuUTlYSHlVTkt0emhzOG1kSWFDd3NxMkZlLU5BSi1tZGcwakNnTnJDS2pUS2dnQUJxSE1kcHV3Y3JGcWR6VmdXM2xMcnpUOFRPa3AzaDIwSV9US2xvZk5GNFd5NERJSU85UFZicF9XU1ZTT3hIN0Fkc1k?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/privacy",
-      "publishedAt": "2026-12-25T17:45:30.000Z",
-      "hotScore": 88,
-      "engagement": {
-        "metric": "Trending thread · r/privacy",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Distill \"Saying \"I don't care about privacy because I have nothing to hide\" is l…\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
-      "keywords": [
-        "privacy",
-        "saying",
-        "care",
-        "because",
-        "nothing"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-14399335badc",
-      "title": "FBI searches of Americans’ data bypassed FISA privacy safeguards",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMGlUdDRkeDdNSGNpS24zZVRva3MxNk9TN240LTV1Tk5ocGROVWFab3VFRXN6cGpHMXdoRU1HMlEwTWxaRmMtcXgyanBDN1lBSHNaMWlEbmQ2TFhDRF8wYjNzSWNXbFVLUV93SFJvNmU0TjNuR1ROUW1ZOHV0WV9iR2FadGEtTFFsbWhiMVEtMEF2amFERUREenpMaw?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/privacy",
-      "publishedAt": "2026-12-25T18:18:42.000Z",
-      "hotScore": 88,
-      "engagement": {
-        "metric": "Trending thread · r/privacy",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Distill \"FBI searches of Americans’ data bypassed FISA privacy safeguards\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
-      "keywords": [
-        "privacy",
-        "searches",
-        "americans",
-        "data",
-        "bypassed"
+        "chair",
+        "officechairs",
+        "under",
+        "green",
+        "soul"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -461,34 +378,6 @@
       "summary": null
     },
     {
-      "id": "gnews-190192a66eeb",
-      "title": "SuperMoney Review 2027: How It Compares To Rocket Money, Monarch Money, And Credit Karma",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CbWVNbWN4SF9MZHRDNTYxS0g0YWlsZi1OV2ZjOGFZbXJ1ck5PeVhZRjBWandlMU1YWGUwRXp3c0xiQkx2aFE0cTg1X3M4WGV2RVp2RVcyRWhEeDhYWjEwbjdJTWZOUQ?oc=5",
-      "source": "google-news",
-      "sourceLabel": "Google News · The College Investor",
-      "publishedAt": "2026-12-25T08:15:00.000Z",
-      "hotScore": 86,
-      "engagement": {
-        "metric": "Google News · The College Investor",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "reviews",
-      "rewriteAngle": "Rewrite \"SuperMoney Review 2027: How It Compares To Rocket Money, Monarch Money,…\" as a scored hands-on review highlighting failure points, real-world longevity, and dealbreakers.",
-      "keywords": [
-        "monarch",
-        "review",
-        "benchmark",
-        "supermoney",
-        "2027"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
       "id": "reddit-idx-f269f8d822b0",
       "title": "What do you think of this chair for both office and relaxing",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa2hhUUNWUkUwcUxPVEZzN085YVE3anNmcWlDd2I1UmJZOTAwdG5wR2NpRGxOeUtNSm0tQ0dHMDBzZy1EaTkyMkdyZXJjRy1CY0JGRTQwZnE2XzRFZ29XbldJSGZzQzY5MmZMcE5NVmF5UDM0NHhYRUlkeXloVlRKTFJSV0gtVllMS3FSRTRXVEtCTmptMVlJbWYtc3F6a3gwY1pMd29n?oc=5",
@@ -517,28 +406,84 @@
       "summary": null
     },
     {
-      "id": "reddit-idx-87c78d4fa872",
-      "title": "Has anyone found their \"forever\" chair that isn't steelcase or herman?",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYV9zN2NPaGg4a1BuSEZ3ekpkd0x1bmFSNGRRMnl5UEcyeHhoRFBJdXhkbFk3bGVzWlJ5aXNMWGxRbjE3V1BDdVBXY1E0bjJtamd3ZlI5c1J5ZW1jamJWTG5BS3hFdkhNWGZoVjBvZ0dOUzhGUmx0ZC1LZTFmMVNGU2RPeUZhaGVPTDljbzI0NGtTY08xa0kxcmp0Z2NSYTltMXlvcg?oc=5",
+      "id": "reddit-idx-632680ce4d54",
+      "title": "Sony’s Christmas Eve PlayStation privacy update: AI training and offline logging",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWUlFdENMU0d3LWEtRjNBMXZmRkhaYTNxdTdxS1RjRWRIN0dtbUQ4dVN1eXJUdW9WT0RqV1ctTkJfRTItdG1rUlc3dkJPUFZ4ck03cGZFX3AwY3BSQTVydnh3aEU4SU9ScTZya3M3dVA2b1d0ektDV29WQ2lRM0ZmOE1FMDUtTXlsVEFvU1MwUXhSNHhsZkpQUDlGY1VnUkNaQmc?oc=5",
       "source": "reddit",
-      "sourceLabel": "r/OfficeChairs",
-      "publishedAt": "2026-12-21T21:54:06.000Z",
+      "sourceLabel": "r/privacy",
+      "publishedAt": "2026-12-25T07:53:51.000Z",
       "hotScore": 85,
       "engagement": {
-        "metric": "Trending thread · r/OfficeChairs",
+        "metric": "Trending thread · r/privacy",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "guides",
-      "rewriteAngle": "Turn \"Has anyone found their \"forever\" chair that isn't steelcase or herman?\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
+      "rewriteAngle": "Distill \"Sony’s Christmas Eve PlayStation privacy update: AI training and offlin…\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
       "keywords": [
-        "chair",
-        "steelcase",
-        "officechairs",
-        "anyone",
-        "found"
+        "privacy",
+        "sony",
+        "christmas",
+        "playstation",
+        "update"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-5fdb106d5bbd",
+      "title": "PlayStation’s updated Privacy Policy allows personal data to be used for AI training. Where is our right to refuse?",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUTdGOFBaV0dYNUZRUy0wNEdKMXgxVDRhdzYxVUdFNndPa0VUTlRKRmIyTU9rRUJtTXZaaExOSzEyZkt1YmhFeEd4b0xKOERqTXlzLUt2SHNvNTVnZHVsaWhjeDJnSTFNOTBYWTh4QXVydnI3WHJ3UnNIMl9ZcnNIX3NtYUwzcXlvTlhvbFRBZk4yRXE3NTN3QQ?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/privacy",
+      "publishedAt": "2026-12-25T17:39:45.000Z",
+      "hotScore": 85,
+      "engagement": {
+        "metric": "Trending thread · r/privacy",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "reviews",
+      "rewriteAngle": "Rewrite \"PlayStation’s updated Privacy Policy allows personal data to be used fo…\" as a scored hands-on review highlighting failure points, real-world longevity, and dealbreakers.",
+      "keywords": [
+        "privacy",
+        "playstation",
+        "updated",
+        "policy",
+        "allows"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-14399335badc",
+      "title": "FBI searches of Americans’ data bypassed FISA privacy safeguards",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMGlUdDRkeDdNSGNpS24zZVRva3MxNk9TN240LTV1Tk5ocGROVWFab3VFRXN6cGpHMXdoRU1HMlEwTWxaRmMtcXgyanBDN1lBSHNaMWlEbmQ2TFhDRF8wYjNzSWNXbFVLUV93SFJvNmU0TjNuR1ROUW1ZOHV0WV9iR2FadGEtTFFsbWhiMVEtMEF2amFERUREenpMaw?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/privacy",
+      "publishedAt": "2026-12-25T18:18:42.000Z",
+      "hotScore": 85,
+      "engagement": {
+        "metric": "Trending thread · r/privacy",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Distill \"FBI searches of Americans’ data bypassed FISA privacy safeguards\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
+      "keywords": [
+        "privacy",
+        "searches",
+        "americans",
+        "data",
+        "bypassed"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -629,60 +574,116 @@
       "summary": null
     },
     {
-      "id": "gtrends-gb-f4bccd72cfe4",
-      "title": "call the midwife dr turner first wife — Call the Midwife: Sisters in Arms review – the TV equivalent of swapping turkey for trout",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/call-the-midwife-sisters-in-arms-review-bbc",
-      "source": "google-trends",
-      "sourceLabel": "Google Trends (GB)",
-      "publishedAt": "2026-12-28T07:00:00.000Z",
-      "hotScore": 80,
+      "id": "gnews-190192a66eeb",
+      "title": "SuperMoney Review 2027: How It Compares To Rocket Money, Monarch Money, And Credit Karma",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CbWVNbWN4SF9MZHRDNTYxS0g0YWlsZi1OV2ZjOGFZbXJ1ck5PeVhZRjBWandlMU1YWGUwRXp3c0xiQkx2aFE0cTg1X3M4WGV2RVp2RVcyRWhEeDhYWjEwbjdJTWZOUQ?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · The College Investor",
+      "publishedAt": "2026-12-25T08:15:00.000Z",
+      "hotScore": 83,
       "engagement": {
-        "metric": "2000+ searches (GB)",
+        "metric": "Google News · The College Investor",
         "upvotes": null,
         "comments": null,
-        "approxTraffic": "2000+"
+        "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "reviews",
-      "rewriteAngle": "Rewrite \"call the midwife dr turner first wife Call the Midwife: Sisters in Arms…\" as a scored hands-on review highlighting failure points, real-world longevity, and dealbreakers.",
+      "rewriteAngle": "Rewrite \"SuperMoney Review 2027: How It Compares To Rocket Money, Monarch Money,…\" as a scored hands-on review highlighting failure points, real-world longevity, and dealbreakers.",
       "keywords": [
+        "monarch",
         "review",
-        "gb",
-        "trend",
-        "call",
-        "midwife"
+        "benchmark",
+        "supermoney",
+        "2027"
       ],
-      "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRJ1c27RbBnVAxN22WhrNqFyObL8vBgexML3XvcldL33E6Cgijb2t_qD2f3vY",
-      "imageSourceDomain": "encrypted-tbn3.gstatic.com",
-      "summary": "Call the Midwife: Sisters in Arms review – the TV equivalent of swapping turkey for trout"
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
-      "id": "gtrends-us-e1e5f5c0bb88",
-      "title": "us attacks cuba — US launches strike on Cuba, Trump says",
-      "url": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk",
-      "source": "google-trends",
-      "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-28T07:20:00.000Z",
-      "hotScore": 67,
+      "id": "reddit-idx-2b00aad96a23",
+      "title": "Cloudflare is now openly banning people for using privacy tools???",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdjdoVktfVUo5OGtUc190dXYzRjJqeVM5WU5aY3BodlhxYWtVWV9wRWgySVhpME5jM3Exd3p0Y2Mya3R5NXJUenltbFY5Zjl2azhXV0hQeXo2ODE4VnluazNZVGpVUy1RaHFLQVZfSldBR1J5RkNKcDg2Zkw1TzlVcF85OGc1bUVLU25RaWRrUnp6RV9lUmdXdVBoaFJGU0xOZmc?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/privacy",
+      "publishedAt": "2026-12-21T13:15:44.000Z",
+      "hotScore": 82,
       "engagement": {
-        "metric": "20000+ searches (US)",
+        "metric": "Trending thread · r/privacy",
         "upvotes": null,
         "comments": null,
-        "approxTraffic": "20000+"
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Distill \"Cloudflare is now openly banning people for using privacy tools???\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
+      "keywords": [
+        "privacy",
+        "cloudflare",
+        "openly",
+        "banning",
+        "people"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "gtrends-us-3fe2fb734138",
+      "title": "mark ruffalo — Novelist William Kennedy, who made Albany his muse, dies at 98",
+      "url": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
+      "source": "google-trends",
+      "sourceLabel": "Google Trends (US)",
+      "publishedAt": "2026-12-29T07:40:00.000Z",
+      "hotScore": 64,
+      "engagement": {
+        "metric": "100+ searches (US)",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": "100+"
       },
       "relevance": "macro-trend",
       "suggestedSilo": "guides",
-      "rewriteAngle": "Macro search pulse: track \"us attacks cuba US launches strike on Cuba, Trump says\" only if tying into consumer pricing, privacy risk, or hardware demand.",
+      "rewriteAngle": "Macro search pulse: track \"mark ruffalo Novelist William Kennedy, who made Albany his muse, dies a…\" only if tying into consumer pricing, privacy risk, or hardware demand.",
       "keywords": [
         "us",
         "trend",
-        "attacks",
-        "cuba",
-        "launches"
+        "mark",
+        "ruffalo",
+        "novelist"
       ],
-      "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7bsOisf5L9p3uwuBfl9HQWmi37hGTa5liqbzE8zmmtKk3v3YT5LTlij2mBYg",
-      "imageSourceDomain": "encrypted-tbn1.gstatic.com",
-      "summary": "US launches strike on Cuba, Trump says"
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvM-fAynLuyoHL3lPotFjgYYTM9m1S3LndrSn3nnrKiR4QiQWUghafj4kGz2w",
+      "imageSourceDomain": "encrypted-tbn0.gstatic.com",
+      "summary": "Novelist William Kennedy, who made Albany his muse, dies at 98"
+    },
+    {
+      "id": "gtrends-us-dc065bbe58fd",
+      "title": "blue — Blue Star Donuts closes all four Portland locations after 14 years",
+      "url": "https://www.kgw.com/article/money/business/blue-star-donuts-closes-four-portland-locations/283-b55f4cc1-e3d3-45be-a1f2-d5eaaaf9f0fd",
+      "source": "google-trends",
+      "sourceLabel": "Google Trends (US)",
+      "publishedAt": "2026-12-29T07:30:00.000Z",
+      "hotScore": 64,
+      "engagement": {
+        "metric": "500+ searches (US)",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": "500+"
+      },
+      "relevance": "macro-trend",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Macro search pulse: track \"blue Blue Star Donuts closes all four Portland locations after 14 years\" only if tying into consumer pricing, privacy risk, or hardware demand.",
+      "keywords": [
+        "us",
+        "trend",
+        "blue",
+        "star",
+        "donuts"
+      ],
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVCJeQfq_U3rZKo-51hFqzIJtiAFGBNfSAxfxs4w5mZwI0t-57NlTmWg_N2ko",
+      "imageSourceDomain": "encrypted-tbn0.gstatic.com",
+      "summary": "Blue Star Donuts closes all four Portland locations after 14 years"
     }
   ]
 }
