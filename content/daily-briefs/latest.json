@@ -1,8 +1,8 @@
 {
   "site": "TrueTally",
   "domain": "truetally.com",
-  "date": "2026-12-29",
-  "scannedAt": "2026-12-29T14:55:02+07:00",
+  "date": "2026-12-30",
+  "scannedAt": "2026-12-30T14:39:51+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
     "total": 23,
@@ -12,7 +12,7 @@
       "google-news": 5,
       "google-trends": 2
     },
-    "nicheMatches": 21,
+    "nicheMatches": 19,
     "withImages": 10
   },
   "sources": {
@@ -42,40 +42,12 @@
   },
   "items": [
     {
-      "id": "press-0dedfcf6a7e4",
-      "title": "2026 was the year that AI changed security forever",
-      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "source": "direct-rss",
-      "sourceLabel": "Ars Technica",
-      "publishedAt": "2026-12-28T13:00:38.000Z",
-      "hotScore": 98,
-      "engagement": {
-        "metric": "Ars Technica · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Distill \"2026 was the year that AI changed security forever The good, the bad, a…\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
-      "keywords": [
-        "security",
-        "benchmark",
-        "2026",
-        "year",
-        "changed"
-      ],
-      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
-      "imageSourceDomain": "cdn.arstechnica.net",
-      "summary": "The good, the bad, and the hype of AI's role in today's security regimens."
-    },
-    {
       "id": "press-44e012955331",
       "title": "Lifehacker Deals Live Blog: The Best Tech Sales, All in One Place",
       "url": "https://lifehacker.com/lifehacker-deals-live-blog",
       "source": "direct-rss",
       "sourceLabel": "Lifehacker",
-      "publishedAt": "2026-12-28T21:36:34.000Z",
+      "publishedAt": "2026-12-29T22:29:57.000Z",
       "hotScore": 98,
       "engagement": {
         "metric": "Lifehacker · Image ready",
@@ -96,62 +68,6 @@
       "imageUrl": "https://lifehacker.com/imagery/articles/01K6182WX6ZDMX6P1Y4STAJQJ2/hero-image.jpg",
       "imageSourceDomain": "lifehacker.com",
       "summary": "Keep up with all of the best deals that Lifehacker publishes, including laptops, speakers, TVs, security cameras, and more."
-    },
-    {
-      "id": "press-f00b78ebbd38",
-      "title": "The Best Sales on Headphones and Earbuds Right Now",
-      "url": "https://lifehacker.com/best-deals-on-earbuds-and-headphones-right-now",
-      "source": "direct-rss",
-      "sourceLabel": "Lifehacker",
-      "publishedAt": "2026-12-28T21:30:00.000Z",
-      "hotScore": 98,
-      "engagement": {
-        "metric": "Lifehacker · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "best",
-      "rewriteAngle": "Turn \"The Best Sales on Headphones and Earbuds Right Now Find great prices on…\" into a tiered shortlist (Best Overall, Best Value, Long-Term Pick) scored on our 10-point lab rubric.",
-      "keywords": [
-        "headphones",
-        "benchmark",
-        "sales",
-        "earbuds",
-        "right"
-      ],
-      "imageUrl": "https://lifehacker.com/imagery/articles/01HF2HFA1NX2ZENNBGHJ79AMPW/hero-image.png",
-      "imageSourceDomain": "lifehacker.com",
-      "summary": "Find great prices on headphones and earbuds from Bose, Sony, Soundcore, and more."
-    },
-    {
-      "id": "press-7b6c897e4b6d",
-      "title": "The Bose QuietComfort Ultra Headphones Are $110 Off Right Now",
-      "url": "https://lifehacker.com/tech/bose-quietcomfort-ultra-headphones-deal-december-2026",
-      "source": "direct-rss",
-      "sourceLabel": "Lifehacker",
-      "publishedAt": "2026-12-28T18:30:54.000Z",
-      "hotScore": 98,
-      "engagement": {
-        "metric": "Lifehacker · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Turn \"The Bose QuietComfort Ultra Headphones Are $110 Off Right Now Premium h…\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
-      "keywords": [
-        "headphones",
-        "benchmark",
-        "bose",
-        "quietcomfort",
-        "ultra"
-      ],
-      "imageUrl": "https://lifehacker.com/imagery/articles/01KX6FVWPWA4A3HSWA2NHH43NR/hero-image.png",
-      "imageSourceDomain": "lifehacker.com",
-      "summary": "Premium headphones with ANC and a user-friendly design."
     },
     {
       "id": "press-7a33fa1f0d31",
@@ -216,7 +132,7 @@
       "source": "direct-rss",
       "sourceLabel": "EFF Deeplinks",
       "publishedAt": "2026-12-26T13:46:05.000Z",
-      "hotScore": 95,
+      "hotScore": 92,
       "engagement": {
         "metric": "EFF Deeplinks · Image ready",
         "upvotes": null,
@@ -266,60 +182,32 @@
       "summary": "The internet is global, and so is EFF’s work defending people’s rights in the digital age. Free speech and digital privacy aren’t regional perks. They are fundamental rights. Whether you’re a teenager in Sydney, a blo…"
     },
     {
-      "id": "reddit-idx-64d75e0d30a3",
-      "title": "Nice, plush, comfy robes for everyday wear? Budget around $50.",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYnJMamRibG5fNGRtSEJvcjltdVE1eFBqRmViY2NWaUZQY0pXSFp5Z3VpOTlnX2JwYWRxSUJvbWJJRWJJS05LSV8yaW9FeHEzNEtlNUlldmdHVEVpU3BQZ29PeHpHTUJrR1ZrNnlWRVhYcm9zZ0hMTG5PYjUyU011WFlWb05NTVBmcWFaOU9nYzJsZkJfZWxMZTNJOHFxS2tnS2xnVkF3?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/BuyItForLife",
-      "publishedAt": "2026-12-27T03:15:12.000Z",
-      "hotScore": 88,
+      "id": "press-353fa4bd54d1",
+      "title": "Meeting the Moment: A Secure Internet Is a Free Internet",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet",
+      "source": "direct-rss",
+      "sourceLabel": "EFF Deeplinks",
+      "publishedAt": "2026-12-23T17:50:27.000Z",
+      "hotScore": 92,
       "engagement": {
-        "metric": "Trending thread · r/BuyItForLife",
+        "metric": "EFF Deeplinks · Image ready",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "best",
-      "rewriteAngle": "Turn \"Nice, plush, comfy robes for everyday wear? Budget around $50.\" into a tiered shortlist (Best Overall, Best Value, Long-Term Pick) scored on our 10-point lab rubric.",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Distill \"Meeting the Moment: A Secure Internet Is a Free Internet Even if you’ve…\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
       "keywords": [
-        "budget",
-        "buyitforlife",
-        "nice",
-        "plush",
-        "comfy"
+        "security",
+        "benchmark",
+        "meeting",
+        "moment",
+        "secure"
       ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-2603328dd614",
-      "title": "Aeron Size C vs. Steelcase Gesture vs. Embody for 6'3\" (long torso)?",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUHFVcnAzaVY2bzBsQXhPTDJuR2JEaE9ITVF2X3B5ZDY1OUhHQ3VPbWZpc1JxM05iTG1zVmZpVzhtUGVLc1JvVTZHZlRYcHJDYTg4enJkTl94Ry1YZ29BOTRHTDJGOXdSb3BnWW5LMnp5VEo5cFZYclVkMzBiM000amx3WWpDS0U4Yjg3Q2JZMnpZYUt2SlhOMmxtUHdDRHo3bVJwVlp3?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/OfficeChairs",
-      "publishedAt": "2026-12-27T04:56:04.000Z",
-      "hotScore": 88,
-      "engagement": {
-        "metric": "Trending thread · r/OfficeChairs",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "versus",
-      "rewriteAngle": "Frame \"Aeron Size C vs. Steelcase Gesture vs. Embody for 6'3\" (long torso)?\" as a head-to-head spec matrix with total 3-year ownership cost, warranty fine print, and a clear winner by buyer type.",
-      "keywords": [
-        "steelcase",
-        "aeron",
-        "gesture",
-        "officechairs",
-        "size"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
+      "imageUrl": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_security.jpg",
+      "imageSourceDomain": "eff.org",
+      "summary": "Even if you’ve only been half-paying attention, you know this has been a landmark year in computer security. We’ve seen days-long outages , the discovery of more critical security bugs than anyone knows what to do wit…"
     },
     {
       "id": "reddit-idx-9fbfde4c2022",
@@ -350,40 +238,68 @@
       "summary": null
     },
     {
-      "id": "gnews-a8379445cb9d",
-      "title": "Self-hosting a password manager is one exception to my self-hosting obsession",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tRlkwcGlIRlZra19aWjEzYWdnUDh6a3NJUm9IaDlabmdTQ01QakxMaWNNUC0yZXVkWDJZdXN4LXh4VHJseXdiZ3BGMHVMeDhQZ2U3UUpIeGNOaWNvV0NVSXpXWE1zeHc2R0c4eVltWUw?oc=5",
-      "source": "google-news",
-      "sourceLabel": "Google News · MakeUseOf",
-      "publishedAt": "2026-12-26T15:30:16.000Z",
-      "hotScore": 86,
+      "id": "reddit-idx-64d75e0d30a3",
+      "title": "Nice, plush, comfy robes for everyday wear? Budget around $50.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYnJMamRibG5fNGRtSEJvcjltdVE1eFBqRmViY2NWaUZQY0pXSFp5Z3VpOTlnX2JwYWRxSUJvbWJJRWJJS05LSV8yaW9FeHEzNEtlNUlldmdHVEVpU3BQZ29PeHpHTUJrR1ZrNnlWRVhYcm9zZ0hMTG5PYjUyU011WFlWb05NTVBmcWFaOU9nYzJsZkJfZWxMZTNJOHFxS2tnS2xnVkF3?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/BuyItForLife",
+      "publishedAt": "2026-12-27T03:15:12.000Z",
+      "hotScore": 85,
       "engagement": {
-        "metric": "Google News · MakeUseOf",
+        "metric": "Trending thread · r/BuyItForLife",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Turn \"Self-hosting a password manager is one exception to my self-hosting obs…\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
+      "suggestedSilo": "best",
+      "rewriteAngle": "Turn \"Nice, plush, comfy robes for everyday wear? Budget around $50.\" into a tiered shortlist (Best Overall, Best Value, Long-Term Pick) scored on our 10-point lab rubric.",
       "keywords": [
-        "password",
-        "benchmark",
-        "self-hosting",
-        "manager",
-        "exception"
+        "budget",
+        "buyitforlife",
+        "nice",
+        "plush",
+        "comfy"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "reddit-idx-f269f8d822b0",
-      "title": "What do you think of this chair for both office and relaxing",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa2hhUUNWUkUwcUxPVEZzN085YVE3anNmcWlDd2I1UmJZOTAwdG5wR2NpRGxOeUtNSm0tQ0dHMDBzZy1EaTkyMkdyZXJjRy1CY0JGRTQwZnE2XzRFZ29XbldJSGZzQzY5MmZMcE5NVmF5UDM0NHhYRUlkeXloVlRKTFJSV0gtVllMS3FSRTRXVEtCTmptMVlJbWYtc3F6a3gwY1pMd29n?oc=5",
+      "id": "reddit-idx-2603328dd614",
+      "title": "Aeron Size C vs. Steelcase Gesture vs. Embody for 6'3\" (long torso)?",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUHFVcnAzaVY2bzBsQXhPTDJuR2JEaE9ITVF2X3B5ZDY1OUhHQ3VPbWZpc1JxM05iTG1zVmZpVzhtUGVLc1JvVTZHZlRYcHJDYTg4enJkTl94Ry1YZ29BOTRHTDJGOXdSb3BnWW5LMnp5VEo5cFZYclVkMzBiM000amx3WWpDS0U4Yjg3Q2JZMnpZYUt2SlhOMmxtUHdDRHo3bVJwVlp3?oc=5",
       "source": "reddit",
       "sourceLabel": "r/OfficeChairs",
-      "publishedAt": "2026-12-23T03:26:07.000Z",
+      "publishedAt": "2026-12-27T04:56:04.000Z",
+      "hotScore": 85,
+      "engagement": {
+        "metric": "Trending thread · r/OfficeChairs",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "versus",
+      "rewriteAngle": "Frame \"Aeron Size C vs. Steelcase Gesture vs. Embody for 6'3\" (long torso)?\" as a head-to-head spec matrix with total 3-year ownership cost, warranty fine print, and a clear winner by buyer type.",
+      "keywords": [
+        "steelcase",
+        "aeron",
+        "gesture",
+        "officechairs",
+        "size"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-77478f8d96cc",
+      "title": "Help me decide if this is a defect. Steelcase Amia brand new - see short video",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWS0yZlFwM0ZjdEdENmFSOUc1U3A3eHo4anhhUzZxWHg4RXdkRU1oU3ZOaVJyUkRzRU9ZeGUxSi16cVVMckpyVFhDQU5qREpUaVh3Z2Y3WGhObVFYbkZxVVo5WWt0SWZpaUZaSjh2SlN0bER4am8xNUxNa3N1TEd3YVRaWWFfV3Zsc3BwSktmUHZxZ2cybHkzZ1B6X3FoSll2ZjFqZ0dyeHU?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/OfficeChairs",
+      "publishedAt": "2026-12-26T19:51:49.000Z",
       "hotScore": 85,
       "engagement": {
         "metric": "Trending thread · r/OfficeChairs",
@@ -393,41 +309,13 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "guides",
-      "rewriteAngle": "Turn \"What do you think of this chair for both office and relaxing\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
+      "rewriteAngle": "Turn \"Help me decide if this is a defect. Steelcase Amia brand new - see shor…\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
       "keywords": [
-        "chair",
+        "steelcase",
         "officechairs",
-        "think",
-        "both",
-        "office"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-632680ce4d54",
-      "title": "Sony’s Christmas Eve PlayStation privacy update: AI training and offline logging",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWUlFdENMU0d3LWEtRjNBMXZmRkhaYTNxdTdxS1RjRWRIN0dtbUQ4dVN1eXJUdW9WT0RqV1ctTkJfRTItdG1rUlc3dkJPUFZ4ck03cGZFX3AwY3BSQTVydnh3aEU4SU9ScTZya3M3dVA2b1d0ektDV29WQ2lRM0ZmOE1FMDUtTXlsVEFvU1MwUXhSNHhsZkpQUDlGY1VnUkNaQmc?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/privacy",
-      "publishedAt": "2026-12-25T07:53:51.000Z",
-      "hotScore": 85,
-      "engagement": {
-        "metric": "Trending thread · r/privacy",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Distill \"Sony’s Christmas Eve PlayStation privacy update: AI training and offlin…\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
-      "keywords": [
-        "privacy",
-        "sony",
-        "christmas",
-        "playstation",
-        "update"
+        "help",
+        "decide",
+        "defect"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -462,12 +350,12 @@
       "summary": null
     },
     {
-      "id": "reddit-idx-14399335badc",
-      "title": "FBI searches of Americans’ data bypassed FISA privacy safeguards",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMGlUdDRkeDdNSGNpS24zZVRva3MxNk9TN240LTV1Tk5ocGROVWFab3VFRXN6cGpHMXdoRU1HMlEwTWxaRmMtcXgyanBDN1lBSHNaMWlEbmQ2TFhDRF8wYjNzSWNXbFVLUV93SFJvNmU0TjNuR1ROUW1ZOHV0WV9iR2FadGEtTFFsbWhiMVEtMEF2amFERUREenpMaw?oc=5",
+      "id": "reddit-idx-632680ce4d54",
+      "title": "Sony’s Christmas Eve PlayStation privacy update: AI training and offline logging",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWUlFdENMU0d3LWEtRjNBMXZmRkhaYTNxdTdxS1RjRWRIN0dtbUQ4dVN1eXJUdW9WT0RqV1ctTkJfRTItdG1rUlc3dkJPUFZ4ck03cGZFX3AwY3BSQTVydnh3aEU4SU9ScTZya3M3dVA2b1d0ektDV29WQ2lRM0ZmOE1FMDUtTXlsVEFvU1MwUXhSNHhsZkpQUDlGY1VnUkNaQmc?oc=5",
       "source": "reddit",
       "sourceLabel": "r/privacy",
-      "publishedAt": "2026-12-25T18:18:42.000Z",
+      "publishedAt": "2026-12-25T07:53:51.000Z",
       "hotScore": 85,
       "engagement": {
         "metric": "Trending thread · r/privacy",
@@ -477,13 +365,13 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "guides",
-      "rewriteAngle": "Distill \"FBI searches of Americans’ data bypassed FISA privacy safeguards\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
+      "rewriteAngle": "Distill \"Sony’s Christmas Eve PlayStation privacy update: AI training and offlin…\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
       "keywords": [
         "privacy",
-        "searches",
-        "americans",
-        "data",
-        "bypassed"
+        "sony",
+        "christmas",
+        "playstation",
+        "update"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -518,28 +406,28 @@
       "summary": null
     },
     {
-      "id": "gnews-bcd58404aac0",
-      "title": "1Password Review 2026: A Powerful Lockbox for Your Data",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RU3QydFRzUEhOdTluc05TMHp6RU9ieW42U2VjTTlfQlRrZFlWcjkyZV9hbVp1TG5YSTZBMHJWdmNmSW9wRURQX1ZPeWY2QVRtdUg0TnQ0NA?oc=5",
+      "id": "gnews-a8379445cb9d",
+      "title": "Self-hosting a password manager is one exception to my self-hosting obsession",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tRlkwcGlIRlZra19aWjEzYWdnUDh6a3NJUm9IaDlabmdTQ01QakxMaWNNUC0yZXVkWDJZdXN4LXh4VHJseXdiZ3BGMHVMeDhQZ2U3UUpIeGNOaWNvV0NVSXpXWE1zeHc2R0c4eVltWUw?oc=5",
       "source": "google-news",
-      "sourceLabel": "Google News · All About Cookies",
-      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "sourceLabel": "Google News · MakeUseOf",
+      "publishedAt": "2026-12-26T15:30:16.000Z",
       "hotScore": 83,
       "engagement": {
-        "metric": "Google News · All About Cookies",
+        "metric": "Google News · MakeUseOf",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "reviews",
-      "rewriteAngle": "Rewrite \"1Password Review 2026: A Powerful Lockbox for Your Data\" as a scored hands-on review highlighting failure points, real-world longevity, and dealbreakers.",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Turn \"Self-hosting a password manager is one exception to my self-hosting obs…\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
       "keywords": [
-        "1password",
-        "review",
+        "password",
         "benchmark",
-        "2026",
-        "powerful"
+        "self-hosting",
+        "manager",
+        "exception"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -602,6 +490,34 @@
       "summary": null
     },
     {
+      "id": "reddit-idx-f269f8d822b0",
+      "title": "What do you think of this chair for both office and relaxing",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa2hhUUNWUkUwcUxPVEZzN085YVE3anNmcWlDd2I1UmJZOTAwdG5wR2NpRGxOeUtNSm0tQ0dHMDBzZy1EaTkyMkdyZXJjRy1CY0JGRTQwZnE2XzRFZ29XbldJSGZzQzY5MmZMcE5NVmF5UDM0NHhYRUlkeXloVlRKTFJSV0gtVllMS3FSRTRXVEtCTmptMVlJbWYtc3F6a3gwY1pMd29n?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/OfficeChairs",
+      "publishedAt": "2026-12-23T03:26:07.000Z",
+      "hotScore": 82,
+      "engagement": {
+        "metric": "Trending thread · r/OfficeChairs",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Turn \"What do you think of this chair for both office and relaxing\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
+      "keywords": [
+        "chair",
+        "officechairs",
+        "think",
+        "both",
+        "office"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
       "id": "reddit-idx-2b00aad96a23",
       "title": "Cloudflare is now openly banning people for using privacy tools???",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdjdoVktfVUo5OGtUc190dXYzRjJqeVM5WU5aY3BodlhxYWtVWV9wRWgySVhpME5jM3Exd3p0Y2Mya3R5NXJUenltbFY5Zjl2azhXV0hQeXo2ODE4VnluazNZVGpVUy1RaHFLQVZfSldBR1J5RkNKcDg2Zkw1TzlVcF85OGc1bUVLU25RaWRrUnp6RV9lUmdXdVBoaFJGU0xOZmc?oc=5",
@@ -630,60 +546,144 @@
       "summary": null
     },
     {
-      "id": "gtrends-us-3fe2fb734138",
-      "title": "mark ruffalo — Novelist William Kennedy, who made Albany his muse, dies at 98",
-      "url": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
-      "source": "google-trends",
-      "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-29T07:40:00.000Z",
-      "hotScore": 64,
+      "id": "gnews-edd87b9c67c5",
+      "title": "NordPass vs 1Password 2026: Password manager comparison",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00RVdaRXUzaWFFdFNTR0xERUdjNE01cVBYbm5uNm04OEs4TmhWWm1lUHFaaVhNMmF3bU8zRXFMclAwd3U0S2ZMd3N5Rl9pLUdodm82dDlfM0ZLRnRFbUdRbUtTek1ySmZ6azRIelhqYw?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · Cybernews",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "hotScore": 80,
       "engagement": {
-        "metric": "100+ searches (US)",
+        "metric": "Google News · Cybernews",
         "upvotes": null,
         "comments": null,
-        "approxTraffic": "100+"
+        "approxTraffic": null
       },
-      "relevance": "macro-trend",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Macro search pulse: track \"mark ruffalo Novelist William Kennedy, who made Albany his muse, dies a…\" only if tying into consumer pricing, privacy risk, or hardware demand.",
+      "relevance": "niche-match",
+      "suggestedSilo": "versus",
+      "rewriteAngle": "Frame \"NordPass vs 1Password 2026: Password manager comparison\" as a head-to-head spec matrix with total 3-year ownership cost, warranty fine print, and a clear winner by buyer type.",
       "keywords": [
-        "us",
-        "trend",
-        "mark",
-        "ruffalo",
-        "novelist"
+        "password",
+        "1password",
+        "comparison",
+        "benchmark",
+        "nordpass"
       ],
-      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvM-fAynLuyoHL3lPotFjgYYTM9m1S3LndrSn3nnrKiR4QiQWUghafj4kGz2w",
-      "imageSourceDomain": "encrypted-tbn0.gstatic.com",
-      "summary": "Novelist William Kennedy, who made Albany his muse, dies at 98"
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
     },
     {
-      "id": "gtrends-us-dc065bbe58fd",
-      "title": "blue — Blue Star Donuts closes all four Portland locations after 14 years",
-      "url": "https://www.kgw.com/article/money/business/blue-star-donuts-closes-four-portland-locations/283-b55f4cc1-e3d3-45be-a1f2-d5eaaaf9f0fd",
-      "source": "google-trends",
-      "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-29T07:30:00.000Z",
-      "hotScore": 64,
+      "id": "press-611435744743",
+      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+      "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+      "source": "direct-rss",
+      "sourceLabel": "The Verge Reviews",
+      "publishedAt": "2026-12-29T14:00:00.000Z",
+      "hotScore": 78,
       "engagement": {
-        "metric": "500+ searches (US)",
+        "metric": "The Verge Reviews · Image ready",
         "upvotes": null,
         "comments": null,
-        "approxTraffic": "500+"
+        "approxTraffic": null
       },
       "relevance": "macro-trend",
       "suggestedSilo": "guides",
-      "rewriteAngle": "Macro search pulse: track \"blue Blue Star Donuts closes all four Portland locations after 14 years\" only if tying into consumer pricing, privacy risk, or hardware demand.",
+      "rewriteAngle": "Macro search pulse: track \"The Aeon Pro is an elite controller for the gamer who has everything el…\" only if tying into consumer pricing, privacy risk, or hardware demand.",
+      "keywords": [
+        "benchmark",
+        "aeon",
+        "elite",
+        "controller",
+        "gamer"
+      ],
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Steelseries-Aeon-Pro-Review-2.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "imageSourceDomain": "platform.theverge.com",
+      "summary": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for…"
+    },
+    {
+      "id": "press-27fc28df5362",
+      "title": "Politics overrules personal experience: partisanship and antidepressants",
+      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+      "source": "direct-rss",
+      "sourceLabel": "Ars Technica",
+      "publishedAt": "2026-12-29T20:41:40.000Z",
+      "hotScore": 78,
+      "engagement": {
+        "metric": "Ars Technica · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "macro-trend",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Macro search pulse: track \"Politics overrules personal experience: partisanship and antidepressant…\" only if tying into consumer pricing, privacy risk, or hardware demand.",
+      "keywords": [
+        "benchmark",
+        "politics",
+        "overrules",
+        "personal",
+        "experience"
+      ],
+      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2301676134-1024x648.jpg",
+      "imageSourceDomain": "cdn.arstechnica.net",
+      "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse."
+    },
+    {
+      "id": "gtrends-us-1e26ac14845b",
+      "title": "wendy's — Court to consider sale of 215 Meritage restaurants",
+      "url": "https://www.woodtv.com/news/grand-rapids/court-to-consider-sale-of-215-meritage-restaurants/",
+      "source": "google-trends",
+      "sourceLabel": "Google Trends (US)",
+      "publishedAt": "2026-12-30T07:20:00.000Z",
+      "hotScore": 64,
+      "engagement": {
+        "metric": "2000+ searches (US)",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": "2000+"
+      },
+      "relevance": "macro-trend",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Macro search pulse: track \"wendy's Court to consider sale of 215 Meritage restaurants\" only if tying into consumer pricing, privacy risk, or hardware demand.",
       "keywords": [
         "us",
         "trend",
-        "blue",
-        "star",
-        "donuts"
+        "wendy",
+        "court",
+        "consider"
       ],
-      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVCJeQfq_U3rZKo-51hFqzIJtiAFGBNfSAxfxs4w5mZwI0t-57NlTmWg_N2ko",
+      "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfMC38aB7ysLg_VHtlBSX2b5SKUORRan1KsGvkBFlckxsGWohtGZJ-V9mGDsg",
+      "imageSourceDomain": "encrypted-tbn3.gstatic.com",
+      "summary": "Court to consider sale of 215 Meritage restaurants"
+    },
+    {
+      "id": "gtrends-us-f72efb74877d",
+      "title": "malin akerman — 9 Years Later, CBS' Canceled 138-Episode Series Hits Half a Billion Minutes Viewed",
+      "url": "https://movieweb.com/2-broke-girls-nielsen-streaming-ratings/",
+      "source": "google-trends",
+      "sourceLabel": "Google Trends (US)",
+      "publishedAt": "2026-12-30T07:20:00.000Z",
+      "hotScore": 64,
+      "engagement": {
+        "metric": "200+ searches (US)",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": "200+"
+      },
+      "relevance": "macro-trend",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Macro search pulse: track \"malin akerman 9 Years Later, CBS' Canceled 138-Episode Series Hits Half…\" only if tying into consumer pricing, privacy risk, or hardware demand.",
+      "keywords": [
+        "us",
+        "trend",
+        "malin",
+        "akerman",
+        "years"
+      ],
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNXClPioYIhPuAwlU02H-grLZvbVwabGqJB1L0zbQz0RibhJuX5WJg6D0p5TI",
       "imageSourceDomain": "encrypted-tbn0.gstatic.com",
-      "summary": "Blue Star Donuts closes all four Portland locations after 14 years"
+      "summary": "9 Years Later, CBS' Canceled 138-Episode Series Hits Half a Billion Minutes Viewed"
     }
   ]
 }
