@@ -1,8 +1,8 @@
 {
   "site": "TrueTally",
   "domain": "truetally.com",
-  "date": "2026-12-30",
-  "scannedAt": "2026-12-30T14:39:51+07:00",
+  "date": "2026-12-31",
+  "scannedAt": "2026-12-31T14:43:54+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
     "total": 23,
@@ -12,7 +12,7 @@
       "google-news": 5,
       "google-trends": 2
     },
-    "nicheMatches": 19,
+    "nicheMatches": 20,
     "withImages": 10
   },
   "sources": {
@@ -42,12 +42,68 @@
   },
   "items": [
     {
+      "id": "press-43df610a2608",
+      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+      "source": "direct-rss",
+      "sourceLabel": "Ars Technica",
+      "publishedAt": "2026-12-30T13:00:27.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Ars Technica · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Turn \"Customers paid the price for smart gadget companies’ growing pains in 2…\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
+      "keywords": [
+        "software",
+        "gadget",
+        "benchmark",
+        "customers",
+        "paid"
+      ],
+      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-1152x648.webp",
+      "imageSourceDomain": "cdn.arstechnica.net",
+      "summary": "Op-ed: A fridge should keep food cold, even without the latest software."
+    },
+    {
+      "id": "press-637a5fb1331b",
+      "title": "The Best Fitness Devices I Tested in 2026, From New Ideas to the Most Promising",
+      "url": "https://lifehacker.com/health/best-fitness-devices-i-tested-in-2026",
+      "source": "direct-rss",
+      "sourceLabel": "Lifehacker",
+      "publishedAt": "2026-12-30T21:09:41.000Z",
+      "hotScore": 98,
+      "engagement": {
+        "metric": "Lifehacker · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "best",
+      "rewriteAngle": "Turn \"The Best Fitness Devices I Tested in 2026, From New Ideas to the Most P…\" into a tiered shortlist (Best Overall, Best Value, Long-Term Pick) scored on our 10-point lab rubric.",
+      "keywords": [
+        "tested",
+        "benchmark",
+        "fitness",
+        "devices",
+        "2026"
+      ],
+      "imageUrl": "https://lifehacker.com/imagery/articles/01MB4AVSZ0EF01BXZZ2Q3B4GWB/hero-image.png",
+      "imageSourceDomain": "lifehacker.com",
+      "summary": "Some of my favorites were low-tech or surprisingly affordable."
+    },
+    {
       "id": "press-44e012955331",
       "title": "Lifehacker Deals Live Blog: The Best Tech Sales, All in One Place",
       "url": "https://lifehacker.com/lifehacker-deals-live-blog",
       "source": "direct-rss",
       "sourceLabel": "Lifehacker",
-      "publishedAt": "2026-12-29T22:29:57.000Z",
+      "publishedAt": "2026-12-30T20:27:34.000Z",
       "hotScore": 98,
       "engagement": {
         "metric": "Lifehacker · Image ready",
@@ -76,7 +132,7 @@
       "source": "direct-rss",
       "sourceLabel": "The Verge Reviews",
       "publishedAt": "2026-12-27T14:00:00.000Z",
-      "hotScore": 95,
+      "hotScore": 92,
       "engagement": {
         "metric": "The Verge Reviews · Image ready",
         "upvotes": null,
@@ -104,7 +160,7 @@
       "source": "direct-rss",
       "sourceLabel": "The Verge Reviews",
       "publishedAt": "2026-12-23T13:30:00.000Z",
-      "hotScore": 95,
+      "hotScore": 92,
       "engagement": {
         "metric": "The Verge Reviews · Image ready",
         "upvotes": null,
@@ -182,69 +238,40 @@
       "summary": "The internet is global, and so is EFF’s work defending people’s rights in the digital age. Free speech and digital privacy aren’t regional perks. They are fundamental rights. Whether you’re a teenager in Sydney, a blo…"
     },
     {
-      "id": "press-353fa4bd54d1",
-      "title": "Meeting the Moment: A Secure Internet Is a Free Internet",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet",
-      "source": "direct-rss",
-      "sourceLabel": "EFF Deeplinks",
-      "publishedAt": "2026-12-23T17:50:27.000Z",
-      "hotScore": 92,
+      "id": "reddit-idx-4e2f78b1301f",
+      "title": "Dishes shaped like this that are BIFL?",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUTBmb2ZQdUt1TUdOSGt5ajRnYjEwT0c3ekhDS3lLZWlFeUl5NGtfQUhOUHRkM2Y2eUdwY2ppZVAzbW5NNThHbVBqaWk2aHRUTDZQMWlRRE9TcUhxeW96N2o5dTRPLVNGWEQ4TktFR1M2TVVUMk8zSUlkTERFNnBXMXh2WTZWenFnTVBiUmdvWmNfRF9td2VTMA?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/BuyItForLife",
+      "publishedAt": "2026-12-30T19:54:33.000Z",
+      "hotScore": 91,
       "engagement": {
-        "metric": "EFF Deeplinks · Image ready",
+        "metric": "Trending thread · r/BuyItForLife",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "guides",
-      "rewriteAngle": "Distill \"Meeting the Moment: A Secure Internet Is a Free Internet Even if you’ve…\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
+      "rewriteAngle": "Turn \"Dishes shaped like this that are BIFL?\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
       "keywords": [
-        "security",
-        "benchmark",
-        "meeting",
-        "moment",
-        "secure"
-      ],
-      "imageUrl": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_security.jpg",
-      "imageSourceDomain": "eff.org",
-      "summary": "Even if you’ve only been half-paying attention, you know this has been a landmark year in computer security. We’ve seen days-long outages , the discovery of more critical security bugs than anyone knows what to do wit…"
-    },
-    {
-      "id": "reddit-idx-9fbfde4c2022",
-      "title": "Chair for wfh under 11k green soul or other options",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMWYtWFJqWG1zdDFXY0toMmxaWG8xRDhfLUFXLTVvVE1EejFtVkpHZVlTQ1RCbVJkZHNwekdhSm9OMTFrMllobTlnbGxGSUh3Zm11U3h2US1SZ2hmV1NvYVgzR2QwTmhjbG41dEF3R29HOTAtTzFlaFdGZDVBZENiVGVlOVFXLU1pVHg2WFNwRE9BMF9JWk1XZElHNk0yaEcy?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/OfficeChairs",
-      "publishedAt": "2026-12-27T14:42:52.000Z",
-      "hotScore": 88,
-      "engagement": {
-        "metric": "Trending thread · r/OfficeChairs",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "best",
-      "rewriteAngle": "Turn \"Chair for wfh under 11k green soul or other options\" into a tiered shortlist (Best Overall, Best Value, Long-Term Pick) scored on our 10-point lab rubric.",
-      "keywords": [
-        "chair",
-        "officechairs",
-        "under",
-        "green",
-        "soul"
+        "bifl",
+        "buyitforlife",
+        "dishes",
+        "shaped"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "reddit-idx-64d75e0d30a3",
-      "title": "Nice, plush, comfy robes for everyday wear? Budget around $50.",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYnJMamRibG5fNGRtSEJvcjltdVE1eFBqRmViY2NWaUZQY0pXSFp5Z3VpOTlnX2JwYWRxSUJvbWJJRWJJS05LSV8yaW9FeHEzNEtlNUlldmdHVEVpU3BQZ29PeHpHTUJrR1ZrNnlWRVhYcm9zZ0hMTG5PYjUyU011WFlWb05NTVBmcWFaOU9nYzJsZkJfZWxMZTNJOHFxS2tnS2xnVkF3?oc=5",
+      "id": "reddit-idx-f6c13a3b46b0",
+      "title": "Best durable and good quality washing machine?",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZlZGWVBXSFktc3BvWHdTT3h6ZlR1a01aanpiLVk4QjRQN0hHSEtIS1F2UjBGNWJiTzFIanNjcnlvTkIxaW9TbWJ1S0NObmdmU25XeFppUFFsWXdnZHBIR2JwaU5lNFh1MnpuTXVqdzNrdGZqLVRXMzJ1ZW1HTU9ZNjQzaTQzY0gwQm8zel9ERmt1cDNDVVN2dWN6Vk1iaEl1cW1V?oc=5",
       "source": "reddit",
       "sourceLabel": "r/BuyItForLife",
-      "publishedAt": "2026-12-27T03:15:12.000Z",
-      "hotScore": 85,
+      "publishedAt": "2026-12-30T18:44:39.000Z",
+      "hotScore": 91,
       "engagement": {
         "metric": "Trending thread · r/BuyItForLife",
         "upvotes": null,
@@ -253,13 +280,152 @@
       },
       "relevance": "niche-match",
       "suggestedSilo": "best",
-      "rewriteAngle": "Turn \"Nice, plush, comfy robes for everyday wear? Budget around $50.\" into a tiered shortlist (Best Overall, Best Value, Long-Term Pick) scored on our 10-point lab rubric.",
+      "rewriteAngle": "Turn \"Best durable and good quality washing machine?\" into a tiered shortlist (Best Overall, Best Value, Long-Term Pick) scored on our 10-point lab rubric.",
       "keywords": [
-        "budget",
+        "durable",
         "buyitforlife",
-        "nice",
-        "plush",
-        "comfy"
+        "good",
+        "quality",
+        "washing"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-4f64759e7e93",
+      "title": "Herman Miller Embody and Libernovo Maxis cost the same - which one to choose",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSDdETG1OOXI3MkdFamMxbzhtM0tnMi1GWDhMbGtPY1I5ekZxT2lfQU9tdFpWWFZMQ1lhV0FkMkZQUkp6cXhHTjg2NkdreWxRVFRYYlFybldMTXNBcmZBclVWVzRyR29mZDdVSkU4Tm16OUc3bHJlY3BuZGctM0FMMDNHNGZGZUlzZFQtZlllbGVleGNINE5LWDdfWExaU3U2cDBPczBaZm0?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/OfficeChairs",
+      "publishedAt": "2026-12-30T11:40:06.000Z",
+      "hotScore": 91,
+      "engagement": {
+        "metric": "Trending thread · r/OfficeChairs",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Turn \"Herman Miller Embody and Libernovo Maxis cost the same - which one to c…\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
+      "keywords": [
+        "herman miller",
+        "officechairs",
+        "herman",
+        "miller",
+        "embody"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-e51c15ee093e",
+      "title": "r/privacy on Reddit: Searching Reddit username on Google",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWGNPYXU2TUN1LTZXbzdUb2hqckg3cExhU25XNlRMTjcyREhvMWEtVEs0MzdxNzJ1aUtSRTh1QWd6amM4MDdmQkZQU3hWZzhDXzFFVkFldkNKOW93M0FRTWFnRlFpRmh5aC1xQ2M0ZWJrNS1GYXlQeThKM1ktcUhIVU5mdDAtVFFQRGNyTE9scw?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/privacy",
+      "publishedAt": "2026-12-30T22:21:17.000Z",
+      "hotScore": 91,
+      "engagement": {
+        "metric": "Trending thread · r/privacy",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Distill \"r/privacy on Reddit: Searching Reddit username on Google\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
+      "keywords": [
+        "privacy",
+        "searching",
+        "username",
+        "google"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-977e43bc8370",
+      "title": "Anyone know where I can get 1.5 inch chair clamps?",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc0t3T1dsaDJOZUNUbmpBOEZndUVxVnc1RzJEVW0zdC1ndjhkczA3WlZqdjVMaFU2ZzlMa2k1ekJzVmFsXzVXM1otQ3hvRlpPbHhZWDNWQW96NWtYVmdxaWZvUUY3U1VlT2NZaTNLWHJDcmh3MVJ5bGZfTF93THQ3YnRaeUtmZzRoVDlscFYwVzRrdkgwaFVyNTRZajgyTC11WHF6eTg4MA?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/OfficeChairs",
+      "publishedAt": "2026-12-29T19:58:58.000Z",
+      "hotScore": 88,
+      "engagement": {
+        "metric": "Trending thread · r/OfficeChairs",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Turn \"Anyone know where I can get 1.5 inch chair clamps?\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
+      "keywords": [
+        "chair",
+        "officechairs",
+        "anyone",
+        "know",
+        "inch"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-3f7a7efbc105",
+      "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbWFjVG5CZWxubmtydzhsWHo0dXRvYXpyZ3M0MFlPanc5YWxaSkthUXRUeUlHLUh4V3E2bG53bi1JaHVBbWdKeUkyYkxVNFpjOGpEMGw5aU9NQVc4aDJMUy11alMxdDFqaVVDNTJQSkhTdXBvVEZPdlRQLXFxMFVfU2ZtUVVwb2FKMkM4dEszMEItWENubE9yNG9malZReE0?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/privacy",
+      "publishedAt": "2026-12-29T21:00:29.000Z",
+      "hotScore": 88,
+      "engagement": {
+        "metric": "Trending thread · r/privacy",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Distill \"Anthropic ends Claude data collection test from desktops after privacy…\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
+      "keywords": [
+        "privacy",
+        "anthropic",
+        "ends",
+        "claude",
+        "data"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-2407bae430e2",
+      "title": "What’s a BIFL item that your bored of but can’t bring yourself to replace it?",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNktCZ0E1VWFKSjJXZHlqTUtlbTEzcmVnRmdWYzJMZ08wVzdKTGQyZWd3QTIzamJGdEpNT0xYZ29ZVWtKc1pLaHB5MndzZks2cXZLbFkwSmFkTGwzZ1plRmZaYTFVWVRjcFNuNDJKVDY3aTFsX2NMeFBqaXBJdXQ1UnJobkI5REREbHNxREpTcVlLdXlSbUwwWXVjM3RobFRDaThJ?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/BuyItForLife",
+      "publishedAt": "2026-12-27T01:25:13.000Z",
+      "hotScore": 85,
+      "engagement": {
+        "metric": "Trending thread · r/BuyItForLife",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Turn \"What’s a BIFL item that your bored of but can’t bring yourself to repla…\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
+      "keywords": [
+        "bifl",
+        "buyitforlife",
+        "item",
+        "bored",
+        "bring"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -294,112 +460,28 @@
       "summary": null
     },
     {
-      "id": "reddit-idx-77478f8d96cc",
-      "title": "Help me decide if this is a defect. Steelcase Amia brand new - see short video",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWS0yZlFwM0ZjdEdENmFSOUc1U3A3eHo4anhhUzZxWHg4RXdkRU1oU3ZOaVJyUkRzRU9ZeGUxSi16cVVMckpyVFhDQU5qREpUaVh3Z2Y3WGhObVFYbkZxVVo5WWt0SWZpaUZaSjh2SlN0bER4am8xNUxNa3N1TEd3YVRaWWFfV3Zsc3BwSktmUHZxZ2cybHkzZ1B6X3FoSll2ZjFqZ0dyeHU?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/OfficeChairs",
-      "publishedAt": "2026-12-26T19:51:49.000Z",
-      "hotScore": 85,
-      "engagement": {
-        "metric": "Trending thread · r/OfficeChairs",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Turn \"Help me decide if this is a defect. Steelcase Amia brand new - see shor…\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
-      "keywords": [
-        "steelcase",
-        "officechairs",
-        "help",
-        "decide",
-        "defect"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-5fdb106d5bbd",
-      "title": "PlayStation’s updated Privacy Policy allows personal data to be used for AI training. Where is our right to refuse?",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUTdGOFBaV0dYNUZRUy0wNEdKMXgxVDRhdzYxVUdFNndPa0VUTlRKRmIyTU9rRUJtTXZaaExOSzEyZkt1YmhFeEd4b0xKOERqTXlzLUt2SHNvNTVnZHVsaWhjeDJnSTFNOTBYWTh4QXVydnI3WHJ3UnNIMl9ZcnNIX3NtYUwzcXlvTlhvbFRBZk4yRXE3NTN3QQ?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/privacy",
-      "publishedAt": "2026-12-25T17:39:45.000Z",
-      "hotScore": 85,
-      "engagement": {
-        "metric": "Trending thread · r/privacy",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "reviews",
-      "rewriteAngle": "Rewrite \"PlayStation’s updated Privacy Policy allows personal data to be used fo…\" as a scored hands-on review highlighting failure points, real-world longevity, and dealbreakers.",
-      "keywords": [
-        "privacy",
-        "playstation",
-        "updated",
-        "policy",
-        "allows"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-632680ce4d54",
-      "title": "Sony’s Christmas Eve PlayStation privacy update: AI training and offline logging",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWUlFdENMU0d3LWEtRjNBMXZmRkhaYTNxdTdxS1RjRWRIN0dtbUQ4dVN1eXJUdW9WT0RqV1ctTkJfRTItdG1rUlc3dkJPUFZ4ck03cGZFX3AwY3BSQTVydnh3aEU4SU9ScTZya3M3dVA2b1d0ektDV29WQ2lRM0ZmOE1FMDUtTXlsVEFvU1MwUXhSNHhsZkpQUDlGY1VnUkNaQmc?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/privacy",
-      "publishedAt": "2026-12-25T07:53:51.000Z",
-      "hotScore": 85,
-      "engagement": {
-        "metric": "Trending thread · r/privacy",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Distill \"Sony’s Christmas Eve PlayStation privacy update: AI training and offlin…\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
-      "keywords": [
-        "privacy",
-        "sony",
-        "christmas",
-        "playstation",
-        "update"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "gnews-8ce9489763e7",
-      "title": "These are the best 11 office chairs for back pain that we've tested over the last 7 years",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0NTZuQktqR2o1SDhicTB6dVFvMGtVZ1czLWlFM0lVdndxY0hzQVFrZ0EwdnMxNlQ0RmtvUXNZYTlyTjNidnZsQXZncnl4djlkV241X1FZN2RxVEJaLVJ6ZnpDbG9TRnktc2c0cEoybndEVXdZdExoaDFoS2JrYXc?oc=5",
+      "id": "gnews-77aaf4e6c541",
+      "title": "Herman Miller Sayl Chair by Yves Béhar: 3D Intelligent Back, Specs and Price",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPY2JTcGdORUxSeXo3bmhrNGE1Zkoyck5mV2JaYnNjbVZ6eUJHRTBqUnRpczVyS3VWSkpOUW9iWGdvQ2tNdzRybzBGN2ZzdENxa1VqYWI3UmhKRlA2N085d3V4em1LTDFxLTJZTmdRaF9SM3Q3bWdKVzJnVmZHYWlPWkI2MTRVYUlOYWd4dW0wQloxcUZfNlRqNHdZOVhCVWlkYnJ5ZC00dHhWbWNHa0hOdXNUc1lZeVpjSWJTa3BUSzJyN2YtRXVfQmNVNWhUN0JrRk9FWG0yd0lTNlBWeU03VTJNZw?oc=5",
       "source": "google-news",
-      "sourceLabel": "Google News · Creative Bloq",
-      "publishedAt": "2026-12-23T17:08:35.000Z",
+      "sourceLabel": "Google News · stupidDOPE",
+      "publishedAt": "2026-12-26T00:44:56.000Z",
       "hotScore": 83,
       "engagement": {
-        "metric": "Google News · Creative Bloq",
+        "metric": "Google News · stupidDOPE",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "best",
-      "rewriteAngle": "Turn \"These are the best 11 office chairs for back pain that we've tested ove…\" into a tiered shortlist (Best Overall, Best Value, Long-Term Pick) scored on our 10-point lab rubric.",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Turn \"Herman Miller Sayl Chair by Yves Béhar: 3D Intelligent Back, Specs and…\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
       "keywords": [
-        "tested",
+        "chair",
+        "herman miller",
         "benchmark",
-        "these",
-        "office",
-        "chairs"
+        "herman",
+        "miller"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -434,34 +516,6 @@
       "summary": null
     },
     {
-      "id": "gnews-90b65b82a5c2",
-      "title": "Monarch Money's new AI assistant could help you save more in 2027",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLWROMEhreVFQY08wRVRuRi01SXhzNFZDazhjM0hSN291Smd6T2JkRXYxcFpQVzhlTlNuQmZzQTNmWjRyUm1QMlhnVmx4S09qVl9ZelZGNDl4YTdmbzV2UHZBMXdmeE1waDlVU0VOaE83SGhWUTBLSlJWMXkwLXlTcWlSWDJ2N0VERjV5OVRuTlg2aGFLUDlxUHRCUFFUOWQ3QXc0RWpEelM3bzgwOGdSVHZJaWRfWEJqYy1r?oc=5",
-      "source": "google-news",
-      "sourceLabel": "Google News · USA Today",
-      "publishedAt": "2026-12-23T21:37:00.000Z",
-      "hotScore": 83,
-      "engagement": {
-        "metric": "Google News · USA Today",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Turn \"Monarch Money's new AI assistant could help you save more in 2027\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
-      "keywords": [
-        "monarch",
-        "benchmark",
-        "money",
-        "assistant",
-        "could"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
       "id": "gnews-190192a66eeb",
       "title": "SuperMoney Review 2027: How It Compares To Rocket Money, Monarch Money, And Credit Karma",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CbWVNbWN4SF9MZHRDNTYxS0g0YWlsZi1OV2ZjOGFZbXJ1ck5PeVhZRjBWandlMU1YWGUwRXp3c0xiQkx2aFE0cTg1X3M4WGV2RVp2RVcyRWhEeDhYWjEwbjdJTWZOUQ?oc=5",
@@ -490,56 +544,28 @@
       "summary": null
     },
     {
-      "id": "reddit-idx-f269f8d822b0",
-      "title": "What do you think of this chair for both office and relaxing",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa2hhUUNWUkUwcUxPVEZzN085YVE3anNmcWlDd2I1UmJZOTAwdG5wR2NpRGxOeUtNSm0tQ0dHMDBzZy1EaTkyMkdyZXJjRy1CY0JGRTQwZnE2XzRFZ29XbldJSGZzQzY5MmZMcE5NVmF5UDM0NHhYRUlkeXloVlRKTFJSV0gtVllMS3FSRTRXVEtCTmptMVlJbWYtc3F6a3gwY1pMd29n?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/OfficeChairs",
-      "publishedAt": "2026-12-23T03:26:07.000Z",
-      "hotScore": 82,
+      "id": "gnews-8ce9489763e7",
+      "title": "These are the best 11 office chairs for back pain that we've tested over the last 7 years",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0NTZuQktqR2o1SDhicTB6dVFvMGtVZ1czLWlFM0lVdndxY0hzQVFrZ0EwdnMxNlQ0RmtvUXNZYTlyTjNidnZsQXZncnl4djlkV241X1FZN2RxVEJaLVJ6ZnpDbG9TRnktc2c0cEoybndEVXdZdExoaDFoS2JrYXc?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · Creative Bloq",
+      "publishedAt": "2026-12-23T17:08:35.000Z",
+      "hotScore": 80,
       "engagement": {
-        "metric": "Trending thread · r/OfficeChairs",
+        "metric": "Google News · Creative Bloq",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Turn \"What do you think of this chair for both office and relaxing\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
+      "suggestedSilo": "best",
+      "rewriteAngle": "Turn \"These are the best 11 office chairs for back pain that we've tested ove…\" into a tiered shortlist (Best Overall, Best Value, Long-Term Pick) scored on our 10-point lab rubric.",
       "keywords": [
-        "chair",
-        "officechairs",
-        "think",
-        "both",
-        "office"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-2b00aad96a23",
-      "title": "Cloudflare is now openly banning people for using privacy tools???",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdjdoVktfVUo5OGtUc190dXYzRjJqeVM5WU5aY3BodlhxYWtVWV9wRWgySVhpME5jM3Exd3p0Y2Mya3R5NXJUenltbFY5Zjl2azhXV0hQeXo2ODE4VnluazNZVGpVUy1RaHFLQVZfSldBR1J5RkNKcDg2Zkw1TzlVcF85OGc1bUVLU25RaWRrUnp6RV9lUmdXdVBoaFJGU0xOZmc?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/privacy",
-      "publishedAt": "2026-12-21T13:15:44.000Z",
-      "hotScore": 82,
-      "engagement": {
-        "metric": "Trending thread · r/privacy",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Distill \"Cloudflare is now openly banning people for using privacy tools???\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
-      "keywords": [
-        "privacy",
-        "cloudflare",
-        "openly",
-        "banning",
-        "people"
+        "tested",
+        "benchmark",
+        "these",
+        "office",
+        "chairs"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -574,12 +600,12 @@
       "summary": null
     },
     {
-      "id": "press-611435744743",
-      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
-      "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+      "id": "press-ad66a668ea47",
+      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
       "source": "direct-rss",
       "sourceLabel": "The Verge Reviews",
-      "publishedAt": "2026-12-29T14:00:00.000Z",
+      "publishedAt": "2026-12-30T14:00:00.000Z",
       "hotScore": 78,
       "engagement": {
         "metric": "The Verge Reviews · Image ready",
@@ -589,81 +615,25 @@
       },
       "relevance": "macro-trend",
       "suggestedSilo": "guides",
-      "rewriteAngle": "Macro search pulse: track \"The Aeon Pro is an elite controller for the gamer who has everything el…\" only if tying into consumer pricing, privacy risk, or hardware demand.",
+      "rewriteAngle": "Macro search pulse: track \"SwitchBot’s new AI Art Frame made me rethink color E Ink Ihave never be…\" only if tying into consumer pricing, privacy risk, or hardware demand.",
       "keywords": [
         "benchmark",
-        "aeon",
-        "elite",
-        "controller",
-        "gamer"
+        "switchbot",
+        "frame",
+        "made",
+        "rethink"
       ],
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Steelseries-Aeon-Pro-Review-2.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "imageSourceDomain": "platform.theverge.com",
-      "summary": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for…"
+      "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-ge…"
     },
     {
-      "id": "press-27fc28df5362",
-      "title": "Politics overrules personal experience: partisanship and antidepressants",
-      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
-      "source": "direct-rss",
-      "sourceLabel": "Ars Technica",
-      "publishedAt": "2026-12-29T20:41:40.000Z",
-      "hotScore": 78,
-      "engagement": {
-        "metric": "Ars Technica · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "macro-trend",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Macro search pulse: track \"Politics overrules personal experience: partisanship and antidepressant…\" only if tying into consumer pricing, privacy risk, or hardware demand.",
-      "keywords": [
-        "benchmark",
-        "politics",
-        "overrules",
-        "personal",
-        "experience"
-      ],
-      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2301676134-1024x648.jpg",
-      "imageSourceDomain": "cdn.arstechnica.net",
-      "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse."
-    },
-    {
-      "id": "gtrends-us-1e26ac14845b",
-      "title": "wendy's — Court to consider sale of 215 Meritage restaurants",
-      "url": "https://www.woodtv.com/news/grand-rapids/court-to-consider-sale-of-215-meritage-restaurants/",
+      "id": "gtrends-us-b0363a3d262f",
+      "title": "lake tahoe snow storm — ‘Extreme’ Avalanche Threat in California Prompts Resort Closures Around Lake Tahoe",
+      "url": "https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html",
       "source": "google-trends",
       "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-30T07:20:00.000Z",
-      "hotScore": 64,
-      "engagement": {
-        "metric": "2000+ searches (US)",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": "2000+"
-      },
-      "relevance": "macro-trend",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Macro search pulse: track \"wendy's Court to consider sale of 215 Meritage restaurants\" only if tying into consumer pricing, privacy risk, or hardware demand.",
-      "keywords": [
-        "us",
-        "trend",
-        "wendy",
-        "court",
-        "consider"
-      ],
-      "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfMC38aB7ysLg_VHtlBSX2b5SKUORRan1KsGvkBFlckxsGWohtGZJ-V9mGDsg",
-      "imageSourceDomain": "encrypted-tbn3.gstatic.com",
-      "summary": "Court to consider sale of 215 Meritage restaurants"
-    },
-    {
-      "id": "gtrends-us-f72efb74877d",
-      "title": "malin akerman — 9 Years Later, CBS' Canceled 138-Episode Series Hits Half a Billion Minutes Viewed",
-      "url": "https://movieweb.com/2-broke-girls-nielsen-streaming-ratings/",
-      "source": "google-trends",
-      "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2026-12-30T07:20:00.000Z",
+      "publishedAt": "2026-12-31T07:30:00.000Z",
       "hotScore": 64,
       "engagement": {
         "metric": "200+ searches (US)",
@@ -673,17 +643,45 @@
       },
       "relevance": "macro-trend",
       "suggestedSilo": "guides",
-      "rewriteAngle": "Macro search pulse: track \"malin akerman 9 Years Later, CBS' Canceled 138-Episode Series Hits Half…\" only if tying into consumer pricing, privacy risk, or hardware demand.",
+      "rewriteAngle": "Macro search pulse: track \"lake tahoe snow storm ‘Extreme’ Avalanche Threat in California Prompts…\" only if tying into consumer pricing, privacy risk, or hardware demand.",
       "keywords": [
         "us",
         "trend",
-        "malin",
-        "akerman",
-        "years"
+        "lake",
+        "tahoe",
+        "snow"
       ],
-      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNXClPioYIhPuAwlU02H-grLZvbVwabGqJB1L0zbQz0RibhJuX5WJg6D0p5TI",
-      "imageSourceDomain": "encrypted-tbn0.gstatic.com",
-      "summary": "9 Years Later, CBS' Canceled 138-Episode Series Hits Half a Billion Minutes Viewed"
+      "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSb1exkP52tLxMFocEN8euuNNsuajjnQwxMne-Bhnzab5DuYBlOVknLh1CHVzo",
+      "imageSourceDomain": "encrypted-tbn2.gstatic.com",
+      "summary": "‘Extreme’ Avalanche Threat in California Prompts Resort Closures Around Lake Tahoe"
+    },
+    {
+      "id": "gtrends-us-e8f9b2093a79",
+      "title": "bar — What Happened When a Gay Bar Aired the New ‘Harry Potter’ Series",
+      "url": "https://www.nytimes.com/2026/12/30/nyregion/harry-potter-phoenix-bar-nyc-lgbtq.html",
+      "source": "google-trends",
+      "sourceLabel": "Google Trends (US)",
+      "publishedAt": "2026-12-31T07:30:00.000Z",
+      "hotScore": 64,
+      "engagement": {
+        "metric": "200+ searches (US)",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": "200+"
+      },
+      "relevance": "macro-trend",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Macro search pulse: track \"bar What Happened When a Gay Bar Aired the New ‘Harry Potter’ Series\" only if tying into consumer pricing, privacy risk, or hardware demand.",
+      "keywords": [
+        "us",
+        "trend",
+        "happened",
+        "aired",
+        "harry"
+      ],
+      "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREcC5eHD3dfg69frygqYIQKwslzP93wK_FRVm-ob3YTVhMui2nRYIqk2Dv7bo",
+      "imageSourceDomain": "encrypted-tbn3.gstatic.com",
+      "summary": "What Happened When a Gay Bar Aired the New ‘Harry Potter’ Series"
     }
   ]
 }
