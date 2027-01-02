@@ -1,8 +1,8 @@
 {
   "site": "TrueTally",
   "domain": "truetally.com",
-  "date": "2027-01-01",
-  "scannedAt": "2027-01-01T14:54:01+07:00",
+  "date": "2027-01-02",
+  "scannedAt": "2027-01-02T14:33:40+07:00",
   "timezone": "Asia/Ho_Chi_Minh",
   "summary": {
     "total": 23,
@@ -12,7 +12,7 @@
       "google-news": 5,
       "google-trends": 2
     },
-    "nicheMatches": 19,
+    "nicheMatches": 18,
     "withImages": 10
   },
   "sources": {
@@ -41,34 +41,6 @@
     }
   },
   "items": [
-    {
-      "id": "press-43df610a2608",
-      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
-      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
-      "source": "direct-rss",
-      "sourceLabel": "Ars Technica",
-      "publishedAt": "2026-12-30T13:00:27.000Z",
-      "hotScore": 98,
-      "engagement": {
-        "metric": "Ars Technica · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Turn \"Customers paid the price for smart gadget companies’ growing pains in 2…\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
-      "keywords": [
-        "software",
-        "gadget",
-        "benchmark",
-        "customers",
-        "paid"
-      ],
-      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-1152x648.webp",
-      "imageSourceDomain": "cdn.arstechnica.net",
-      "summary": "Op-ed: A fridge should keep food cold, even without the latest software."
-    },
     {
       "id": "press-637a5fb1331b",
       "title": "The Best Fitness Devices I Tested in 2026, From New Ideas to the Most Promising",
@@ -188,7 +160,7 @@
       "source": "direct-rss",
       "sourceLabel": "EFF Deeplinks",
       "publishedAt": "2026-12-25T17:01:59.000Z",
-      "hotScore": 92,
+      "hotScore": 89,
       "engagement": {
         "metric": "EFF Deeplinks · Image ready",
         "upvotes": null,
@@ -208,34 +180,6 @@
       "imageUrl": "https://www.eff.org/files/banner_library/2027-year-review-banners-meetingthemoment1_international.jpg",
       "imageSourceDomain": "eff.org",
       "summary": "The internet is global, and so is EFF’s work defending people’s rights in the digital age. Free speech and digital privacy aren’t regional perks. They are fundamental rights. Whether you’re a teenager in Sydney, a blo…"
-    },
-    {
-      "id": "reddit-idx-22453f2ca7e3",
-      "title": "Darn Tough Warranty Haul - 15 Pairs",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQjRjeF9IWU1sYUJPSGdUanBMMEo1M3ZTQnE2SGZqVHNIUW44ckIxb0NKQmRzeFJTbFJORFZPa1VtV2hXTUhkWG9SNmhsZ0JwOXhJSEZEUU1lOUJzaW9LSmJIQ3BOblUtblFGQ1gxREk4UXJIbDY3SmhqU2VXMzkwMG5kZFhQMUM3OGhhVG54V2dYYkk?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/BuyItForLife",
-      "publishedAt": "2026-12-31T19:03:04.000Z",
-      "hotScore": 91,
-      "engagement": {
-        "metric": "Trending thread · r/BuyItForLife",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "reviews",
-      "rewriteAngle": "Rewrite \"Darn Tough Warranty Haul - 15 Pairs\" as a scored hands-on review highlighting failure points, real-world longevity, and dealbreakers.",
-      "keywords": [
-        "warranty",
-        "buyitforlife",
-        "darn",
-        "tough",
-        "haul"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
     },
     {
       "id": "reddit-idx-4e2f78b1301f",
@@ -259,6 +203,34 @@
         "buyitforlife",
         "dishes",
         "shaped"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "reddit-idx-2e821f8a8c74",
+      "title": "Ergonomic home office chair",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONkk3V2Q4ZFRmZHpWbTliUzlxZGZkZVIxRGVjc204cU93Mmp3RXVIa0EwY3ltMXJsS3ZxUkI2by02X0w3YXJxNnU1M0h6RWhhbGZxNWFjbUR5aUtEZTU1eHFwaFRheEg5UEMwdWpzWV9EMmlTZGFIODU3bEZydnkxd2FpejRxaXhmNldr?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/OfficeChairs",
+      "publishedAt": "2026-12-31T09:52:04.000Z",
+      "hotScore": 88,
+      "engagement": {
+        "metric": "Trending thread · r/OfficeChairs",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Turn \"Ergonomic home office chair\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
+      "keywords": [
+        "chair",
+        "ergonomic",
+        "officechairs",
+        "home",
+        "office"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -292,28 +264,56 @@
       "summary": null
     },
     {
-      "id": "reddit-idx-3f7a7efbc105",
-      "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbWFjVG5CZWxubmtydzhsWHo0dXRvYXpyZ3M0MFlPanc5YWxaSkthUXRUeUlHLUh4V3E2bG53bi1JaHVBbWdKeUkyYkxVNFpjOGpEMGw5aU9NQVc4aDJMUy11alMxdDFqaVVDNTJQSkhTdXBvVEZPdlRQLXFxMFVfU2ZtUVVwb2FKMkM4dEszMEItWENubE9yNG9malZReE0?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/privacy",
-      "publishedAt": "2026-12-29T21:00:29.000Z",
-      "hotScore": 88,
+      "id": "gnews-829aa34b1a62",
+      "title": "Best office chairs of 2027: All-day comfort and ergonomic support for every budget",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BZk02VG1jSldGbkVOZ3ZsZWdsR25HVy1ndUZSbm0xUUhkcGRZeUNTNW43ZnI5aEpVaEhIWkVIRkFKZ0hOQXlicUpRRF9JNEVldlZIbUJTZTAzLUMyZEE?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · TechRadar",
+      "publishedAt": "2026-12-31T08:00:00.000Z",
+      "hotScore": 86,
       "engagement": {
-        "metric": "Trending thread · r/privacy",
+        "metric": "Google News · TechRadar",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Distill \"Anthropic ends Claude data collection test from desktops after privacy…\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
+      "suggestedSilo": "best",
+      "rewriteAngle": "Turn \"Best office chairs of 2027: All-day comfort and ergonomic support for e…\" into a tiered shortlist (Best Overall, Best Value, Long-Term Pick) scored on our 10-point lab rubric.",
       "keywords": [
-        "privacy",
-        "anthropic",
-        "ends",
-        "claude",
-        "data"
+        "ergonomic",
+        "budget",
+        "benchmark",
+        "office",
+        "chairs"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "gnews-79bf941af99e",
+      "title": "The best free budgeting tools of 2027",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtOFB1dFNKODkxR1Y4ek8yc3N6SmlBdGM2Mml0dERsT2VhOW9NSkwtbU5ZS2dTZEpobjdEZFVVS3FjbkFqVV9JMTA4cUF6VFJRbmY1ZFlTNWRYLV9BZUdJdUsyc0LSAWpBVV95cUxQMWNodjRuejg4ZG04dmxmdDR4NTBZY0ZmYlJzRjJRZkNXb1pXMG1sMzZ0OUJlVVp6aEpiR2JBdk9rcnk5clljUWQ4SWNFcHR0MGtmeWtzOERHZjRIUlZGLXNXMHZ5bklSS3pn?oc=5",
+      "source": "google-news",
+      "sourceLabel": "Google News · CNBC",
+      "publishedAt": "2026-12-30T08:00:00.000Z",
+      "hotScore": 86,
+      "engagement": {
+        "metric": "Google News · CNBC",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "best",
+      "rewriteAngle": "Turn \"The best free budgeting tools of 2027\" into a tiered shortlist (Best Overall, Best Value, Long-Term Pick) scored on our 10-point lab rubric.",
+      "keywords": [
+        "budgeting",
+        "benchmark",
+        "free",
+        "tools",
+        "2027"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -376,83 +376,28 @@
       "summary": null
     },
     {
-      "id": "reddit-idx-77478f8d96cc",
-      "title": "Help me decide if this is a defect. Steelcase Amia brand new - see short video",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWS0yZlFwM0ZjdEdENmFSOUc1U3A3eHo4anhhUzZxWHg4RXdkRU1oU3ZOaVJyUkRzRU9ZeGUxSi16cVVMckpyVFhDQU5qREpUaVh3Z2Y3WGhObVFYbkZxVVo5WWt0SWZpaUZaSjh2SlN0bER4am8xNUxNa3N1TEd3YVRaWWFfV3Zsc3BwSktmUHZxZ2cybHkzZ1B6X3FoSll2ZjFqZ0dyeHU?oc=5",
+      "id": "reddit-idx-39215a3d2cd7",
+      "title": "PlayStation Privacy Policy Update Allows Sony to Develop and Train AI With Users' Personal Information",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONm1QdnhtVHdLeDZXcXV6VkdXZ0l5NHR2N3dpMno1aEVsWWpJcFNOR1Npbm5MWmpRc240eUUzS3BNWTZneXF0ZE4wXzBoV0htaFlhMGJ5a0J4LWZlYzNKSkZRTlQzVUVOUmlpR1gxOUV5d1B0QXBxeHlmQnpvUU02QVRkd3hzSW5KUEZSYWlMeVU0Y2pnVXhxREFjLUVUTFdr?oc=5",
       "source": "reddit",
-      "sourceLabel": "r/OfficeChairs",
-      "publishedAt": "2026-12-26T19:51:49.000Z",
+      "sourceLabel": "r/privacy",
+      "publishedAt": "2026-12-28T22:05:09.000Z",
       "hotScore": 85,
       "engagement": {
-        "metric": "Trending thread · r/OfficeChairs",
+        "metric": "Trending thread · r/privacy",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "guides",
-      "rewriteAngle": "Turn \"Help me decide if this is a defect. Steelcase Amia brand new - see shor…\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
+      "rewriteAngle": "Distill \"PlayStation Privacy Policy Update Allows Sony to Develop and Train AI W…\" into a step-by-step buying or inspection checklist tailored to US/UK/CA/AU consumers.",
       "keywords": [
-        "steelcase",
-        "officechairs",
-        "help",
-        "decide",
-        "defect"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "reddit-idx-d50b0428b85e",
-      "title": "Advice on buying a chair",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcUZOdFNhWjhRa2xOVGdQMlM2b0RWWUNlcUQ1RWlCX1VZN2R0VC1ObGJjMF9GYU5GanBMSTBCVFEyeVA2UkpCX2NlZEhiTElQWmtEZUgxY1BHdTRJOHpxaWJzNnkzempKSWxaZkdrOXdMbXl0VXJyRU9ocnBzMG1hdUppMkg4YzA?oc=5",
-      "source": "reddit",
-      "sourceLabel": "r/OfficeChairs",
-      "publishedAt": "2026-12-25T10:16:17.000Z",
-      "hotScore": 85,
-      "engagement": {
-        "metric": "Trending thread · r/OfficeChairs",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Turn \"Advice on buying a chair\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
-      "keywords": [
-        "chair",
-        "officechairs",
-        "advice",
-        "buying"
-      ],
-      "imageUrl": null,
-      "imageSourceDomain": null,
-      "summary": null
-    },
-    {
-      "id": "gnews-77aaf4e6c541",
-      "title": "Herman Miller Sayl Chair by Yves Béhar: 3D Intelligent Back, Specs and Price",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPY2JTcGdORUxSeXo3bmhrNGE1Zkoyck5mV2JaYnNjbVZ6eUJHRTBqUnRpczVyS3VWSkpOUW9iWGdvQ2tNdzRybzBGN2ZzdENxa1VqYWI3UmhKRlA2N085d3V4em1LTDFxLTJZTmdRaF9SM3Q3bWdKVzJnVmZHYWlPWkI2MTRVYUlOYWd4dW0wQloxcUZfNlRqNHdZOVhCVWlkYnJ5ZC00dHhWbWNHa0hOdXNUc1lZeVpjSWJTa3BUSzJyN2YtRXVfQmNVNWhUN0JrRk9FWG0yd0lTNlBWeU03VTJNZw?oc=5",
-      "source": "google-news",
-      "sourceLabel": "Google News · stupidDOPE",
-      "publishedAt": "2026-12-26T00:44:56.000Z",
-      "hotScore": 83,
-      "engagement": {
-        "metric": "Google News · stupidDOPE",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "niche-match",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Turn \"Herman Miller Sayl Chair by Yves Béhar: 3D Intelligent Back, Specs and…\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
-      "keywords": [
-        "chair",
-        "herman miller",
-        "benchmark",
-        "herman",
-        "miller"
+        "privacy",
+        "playstation",
+        "policy",
+        "update",
+        "allows"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
@@ -515,96 +460,67 @@
       "summary": null
     },
     {
-      "id": "gnews-8ce9489763e7",
-      "title": "These are the best 11 office chairs for back pain that we've tested over the last 7 years",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0NTZuQktqR2o1SDhicTB6dVFvMGtVZ1czLWlFM0lVdndxY0hzQVFrZ0EwdnMxNlQ0RmtvUXNZYTlyTjNidnZsQXZncnl4djlkV241X1FZN2RxVEJaLVJ6ZnpDbG9TRnktc2c0cEoybndEVXdZdExoaDFoS2JrYXc?oc=5",
+      "id": "gnews-c87fba92d690",
+      "title": "Best Budgeting Apps of 2026",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04dlB4Wi02SXFBRWpIZUdoQjBscm9zMF9hd3B2Wk5lMDNWd0xCQ1ZTdU5KSDFLWTRNWF9hZl92bEg0NlJ0aUtVOE1GSGxRNGZQR29XbHJRNFBfdERUdm5KdXF5dXJXQ1BWemt5MA?oc=5",
       "source": "google-news",
-      "sourceLabel": "Google News · Creative Bloq",
-      "publishedAt": "2026-12-23T08:00:00.000Z",
-      "hotScore": 80,
+      "sourceLabel": "Google News · SmartAsset",
+      "publishedAt": "2026-12-29T08:00:00.000Z",
+      "hotScore": 83,
       "engagement": {
-        "metric": "Google News · Creative Bloq",
+        "metric": "Google News · SmartAsset",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
       "suggestedSilo": "best",
-      "rewriteAngle": "Turn \"These are the best 11 office chairs for back pain that we've tested ove…\" into a tiered shortlist (Best Overall, Best Value, Long-Term Pick) scored on our 10-point lab rubric.",
+      "rewriteAngle": "Turn \"Best Budgeting Apps of 2026\" into a tiered shortlist (Best Overall, Best Value, Long-Term Pick) scored on our 10-point lab rubric.",
       "keywords": [
-        "tested",
+        "budgeting",
         "benchmark",
-        "these",
-        "office",
-        "chairs"
+        "apps",
+        "2026"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "gnews-bcd58404aac0",
-      "title": "1Password Review 2026: A Powerful Lockbox for Your Data",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RU3QydFRzUEhOdTluc05TMHp6RU9ieW42U2VjTTlfQlRrZFlWcjkyZV9hbVp1TG5YSTZBMHJWdmNmSW9wRURQX1ZPeWY2QVRtdUg0TnQ0NA?oc=5",
-      "source": "google-news",
-      "sourceLabel": "Google News · All About Cookies",
-      "publishedAt": "2026-12-22T08:00:00.000Z",
-      "hotScore": 80,
+      "id": "reddit-idx-85c939b72e9c",
+      "title": "Darn Tough Sock Lifespan Tracker Spreadsheet",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV2U5R2FXQVNHR1VCVlRsZXJ2TXVNeUR1aGpPbUcwbzU5V1pxeTBVOGlaQ1A2eV96aF82MHk2dmw4VlNrVTNIMkFhNjcwT3Yybmg2WDQ0Z19EcmhUbmhST1NjUE56dndYRjRiZ3BsYy1PX1hUdUZzUW8wYU9BNnozb2hUd256RGp0THZKYzVDZi1OdndNLWxZLVhXTEdNS3VZbkE?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/BuyItForLife",
+      "publishedAt": "2027-01-01T23:36:24.000Z",
+      "hotScore": 81,
       "engagement": {
-        "metric": "Google News · All About Cookies",
+        "metric": "Trending thread · r/BuyItForLife",
         "upvotes": null,
         "comments": null,
         "approxTraffic": null
       },
       "relevance": "niche-match",
-      "suggestedSilo": "reviews",
-      "rewriteAngle": "Rewrite \"1Password Review 2026: A Powerful Lockbox for Your Data\" as a scored hands-on review highlighting failure points, real-world longevity, and dealbreakers.",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Turn \"Darn Tough Sock Lifespan Tracker Spreadsheet\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
       "keywords": [
-        "1password",
-        "review",
-        "benchmark",
-        "2026",
-        "powerful"
+        "buyitforlife",
+        "darn",
+        "tough",
+        "sock",
+        "lifespan"
       ],
       "imageUrl": null,
       "imageSourceDomain": null,
       "summary": null
     },
     {
-      "id": "press-3f1565351946",
-      "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
-      "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
-      "source": "direct-rss",
-      "sourceLabel": "The Verge Reviews",
-      "publishedAt": "2026-12-31T12:00:00.000Z",
-      "hotScore": 78,
-      "engagement": {
-        "metric": "The Verge Reviews · Image ready",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": null
-      },
-      "relevance": "macro-trend",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Macro search pulse: track \"Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns…\" only if tying into consumer pricing, privacy risk, or hardware demand.",
-      "keywords": [
-        "benchmark",
-        "mercedes-amg",
-        "sounds",
-        "shifts",
-        "supercar"
-      ],
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/mercedes-amg-gt-63-4-door-coupe-manufaktur-sunny-lime-magno-european-model-shown-22.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "imageSourceDomain": "platform.theverge.com",
-      "summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, th…"
-    },
-    {
-      "id": "press-697064f7e36e",
-      "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
-      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+      "id": "press-d69c4eb4108d",
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
       "source": "direct-rss",
       "sourceLabel": "Ars Technica",
-      "publishedAt": "2026-12-31T13:00:55.000Z",
+      "publishedAt": "2027-01-01T19:01:50.000Z",
       "hotScore": 78,
       "engagement": {
         "metric": "Ars Technica · Image ready",
@@ -614,25 +530,109 @@
       },
       "relevance": "macro-trend",
       "suggestedSilo": "guides",
-      "rewriteAngle": "Macro search pulse: track \"Amazon's “indigenous breads,” thought to be a fungus, were actually bre…\" only if tying into consumer pricing, privacy risk, or hardware demand.",
+      "rewriteAngle": "Macro search pulse: track \"Exotic quantum vortexes can be modeled with soap bubbles Math describin…\" only if tying into consumer pricing, privacy risk, or hardware demand.",
       "keywords": [
         "benchmark",
-        "amazon",
-        "indigenous",
-        "breads",
-        "thought"
+        "exotic",
+        "quantum",
+        "vortexes",
+        "modeled"
       ],
-      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235-1152x648.jpg",
+      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg",
       "imageSourceDomain": "cdn.arstechnica.net",
-      "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil."
+      "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior."
     },
     {
-      "id": "gtrends-us-da2fb1455813",
-      "title": "west coast new years countdown — What Are You Doing New Year’s Eve?",
-      "url": "https://www.nytimes.com/2026/12/31/nyregion/new-years-eve-activities-nyc.html",
+      "id": "press-4f8e4f7bf4bd",
+      "title": "Bacterial debris can reset cells' internal clocks",
+      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "source": "direct-rss",
+      "sourceLabel": "Ars Technica",
+      "publishedAt": "2027-01-01T17:01:02.000Z",
+      "hotScore": 78,
+      "engagement": {
+        "metric": "Ars Technica · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "macro-trend",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Macro search pulse: track \"Bacterial debris can reset cells' internal clocks Different cells respo…\" only if tying into consumer pricing, privacy risk, or hardware demand.",
+      "keywords": [
+        "benchmark",
+        "bacterial",
+        "debris",
+        "reset",
+        "cells"
+      ],
+      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-1152x648.jpg",
+      "imageSourceDomain": "cdn.arstechnica.net",
+      "summary": "Different cells respond differently, and we don't know what mediates the effect."
+    },
+    {
+      "id": "press-8631616d2d3d",
+      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+      "source": "direct-rss",
+      "sourceLabel": "Ars Technica",
+      "publishedAt": "2027-01-01T16:21:15.000Z",
+      "hotScore": 78,
+      "engagement": {
+        "metric": "Ars Technica · Image ready",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "macro-trend",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Macro search pulse: track \"Meet the NSA's top secret hidden figures: the Queens of Code Eileen Buc…\" only if tying into consumer pricing, privacy risk, or hardware demand.",
+      "keywords": [
+        "benchmark",
+        "meet",
+        "secret",
+        "hidden",
+        "figures"
+      ],
+      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/codequeensTOP-1152x648.jpg",
+      "imageSourceDomain": "cdn.arstechnica.net",
+      "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s"
+    },
+    {
+      "id": "reddit-idx-440bd506711f",
+      "title": "Good quality clothes in spain?",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeUZSR0JWbzROZ2hkRVV6cFQ3eEtVN0RDblFHOG53R1l1WENBelpRSUE0d2JpWEpoUGhQUVo0SFNrMl9oZmJmdG51UjFZQXlqZ000eEFYZmdvMWNqWnpzeDdmTVBhZ1l4eEJna0k0MGdhX1l3NHNVdk5vcGJqV00yVW95cU1WbTNXUjFNdjBB?oc=5",
+      "source": "reddit",
+      "sourceLabel": "r/BuyItForLife",
+      "publishedAt": "2026-12-30T21:25:18.000Z",
+      "hotScore": 78,
+      "engagement": {
+        "metric": "Trending thread · r/BuyItForLife",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": null
+      },
+      "relevance": "niche-match",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Turn \"Good quality clothes in spain?\" into an objective benchmark brief with clear pros, cons, and verified pricing context.",
+      "keywords": [
+        "buyitforlife",
+        "good",
+        "quality",
+        "clothes",
+        "spain"
+      ],
+      "imageUrl": null,
+      "imageSourceDomain": null,
+      "summary": null
+    },
+    {
+      "id": "gtrends-us-492fd54d7c4a",
+      "title": "cairns taipans — Basketball coach faces lengthy ban after 'impending violence' threat",
+      "url": "https://www.bbc.com/sport/basketball/articles/cm7006wplwjyo",
       "source": "google-trends",
       "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2027-01-01T07:40:00.000Z",
+      "publishedAt": "2027-01-02T07:20:00.000Z",
       "hotScore": 64,
       "engagement": {
         "metric": "200+ searches (US)",
@@ -642,45 +642,45 @@
       },
       "relevance": "macro-trend",
       "suggestedSilo": "guides",
-      "rewriteAngle": "Macro search pulse: track \"west coast new years countdown What Are You Doing New Year’s Eve?\" only if tying into consumer pricing, privacy risk, or hardware demand.",
+      "rewriteAngle": "Macro search pulse: track \"cairns taipans Basketball coach faces lengthy ban after 'impending viol…\" only if tying into consumer pricing, privacy risk, or hardware demand.",
       "keywords": [
         "us",
         "trend",
-        "west",
-        "coast",
-        "years"
+        "cairns",
+        "taipans",
+        "basketball"
       ],
-      "imageUrl": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5m9vF8nUDWd_xtdN77xmYtPVpDgNT2vuNG8_zIMOjcjWDfQ6cmm1rZNmRHIU",
-      "imageSourceDomain": "encrypted-tbn3.gstatic.com",
-      "summary": "What Are You Doing New Year’s Eve?"
-    },
-    {
-      "id": "gtrends-us-beb3adcd93e1",
-      "title": "california new years countdown live — How to Watch Disneyland’s New Year’s Eve Fireworks Live Stream 2026–2027",
-      "url": "https://parade.com/news/how-to-watch-disneylands-new-years-eve-fireworks-live-stream",
-      "source": "google-trends",
-      "sourceLabel": "Google Trends (US)",
-      "publishedAt": "2027-01-01T07:40:00.000Z",
-      "hotScore": 64,
-      "engagement": {
-        "metric": "200+ searches (US)",
-        "upvotes": null,
-        "comments": null,
-        "approxTraffic": "200+"
-      },
-      "relevance": "macro-trend",
-      "suggestedSilo": "guides",
-      "rewriteAngle": "Macro search pulse: track \"california new years countdown live How to Watch Disneyland’s New Year’…\" only if tying into consumer pricing, privacy risk, or hardware demand.",
-      "keywords": [
-        "us",
-        "trend",
-        "california",
-        "years",
-        "countdown"
-      ],
-      "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7ZfmPOQYiuPFFFFi-ZTN8MeBKyrtvUAD429V0wAeV0_i_eAxo6xy2PFHut1Y",
+      "imageUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRiqt06ylyB31ozkz4nxG80p6thPQWBhxwaCprxMpBS729t5HPzuDaLn-_j_U",
       "imageSourceDomain": "encrypted-tbn1.gstatic.com",
-      "summary": "How to Watch Disneyland’s New Year’s Eve Fireworks Live Stream 2026–2027"
+      "summary": "Basketball coach faces lengthy ban after 'impending violence' threat"
+    },
+    {
+      "id": "gtrends-us-cb1e2e110bfa",
+      "title": "maria timofeeva — January 2, 2027: Caroline Dolehide vs Oksana Selekhmeteva Tennis Prediction Market",
+      "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/5c08389f-92f4-4ae4-bddd-f8c651e6e730/",
+      "source": "google-trends",
+      "sourceLabel": "Google Trends (US)",
+      "publishedAt": "2027-01-02T07:20:00.000Z",
+      "hotScore": 64,
+      "engagement": {
+        "metric": "100+ searches (US)",
+        "upvotes": null,
+        "comments": null,
+        "approxTraffic": "100+"
+      },
+      "relevance": "macro-trend",
+      "suggestedSilo": "guides",
+      "rewriteAngle": "Macro search pulse: track \"maria timofeeva January 2, 2027: Caroline Dolehide vs Oksana Selekhmete…\" only if tying into consumer pricing, privacy risk, or hardware demand.",
+      "keywords": [
+        "us",
+        "trend",
+        "maria",
+        "timofeeva",
+        "january"
+      ],
+      "imageUrl": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFljESHhpQ0tk7yytTT2la7x09A1-I8Cq8YBWq98SmtO3RJN3XaahOwI8V6zY",
+      "imageSourceDomain": "encrypted-tbn2.gstatic.com",
+      "summary": "January 2, 2027: Caroline Dolehide vs Oksana Selekhmeteva Tennis Prediction Market"
     }
   ]
 }
